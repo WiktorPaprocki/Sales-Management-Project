@@ -199,7 +199,7 @@
             "gridlineStyle": {
               "expr": {
                 "Literal": {
-                  "Value": "'solid'"
+                  "Value": "'dashed'"
                 }
               }
             },
@@ -226,6 +226,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "gridlineThickness": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
                 }
               }
             }

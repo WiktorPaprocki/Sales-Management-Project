@@ -1,0 +1,48 @@
+table Parameter
+	lineageTag: b8f276e4-936e-4506-ad8a-3204c515b2f1
+
+	column Parameter
+		lineageTag: fd19f7d4-2614-4a31-af90-e86a224ea651
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Parameter Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Parameter Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Parameter Fields'
+		isHidden
+		lineageTag: 00160528-4fd0-4aaa-9b3c-cb094e239ca8
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Parameter Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Parameter Order'
+		isHidden
+		formatString: 0
+		lineageTag: bacbb7d0-2d28-435b-a19a-2c7e13167165
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parameter = calculated
+		mode: import
+		source =
+				{
+				    ("by Number of Sales", NAMEOF('_Measures'[Number of Sales]), 0),
+				    ("by Value of Sales", NAMEOF('_Measures'[Total Sales Value]), 1)
+				}
+
+	annotation PBI_Id = a1373ea8b50c495ababc2b18e91bf1fa
+

@@ -36,22 +36,34 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Fact_Internet_Sales"
-                        }
-                      },
-                      "Property": "CustomerKey"
+                    "SourceRef": {
+                      "Entity": "_Measures"
                     }
                   },
-                  "Function": 5
+                  "Property": "Number of Sales"
                 }
               },
-              "queryRef": "CountNonNull(Fact_Internet_Sales.CustomerKey)",
-              "nativeQueryRef": "Count of CustomerKey"
+              "queryRef": "_Measures.Number of Sales",
+              "nativeQueryRef": "by Number of Sales",
+              "displayName": "by Number of Sales"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Parameter"
+                    }
+                  },
+                  "Property": "Parameter"
+                }
+              },
+              "index": 0,
+              "length": 1
             }
           ]
         }
@@ -60,18 +72,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "Fact_Internet_Sales"
-                      }
-                    },
-                    "Property": "CustomerKey"
+                  "SourceRef": {
+                    "Entity": "_Measures"
                   }
                 },
-                "Function": 5
+                "Property": "Number of Sales"
               }
             },
             "direction": "Descending"
@@ -110,18 +117,13 @@
                   "expr": {
                     "FillRule": {
                       "Input": {
-                        "Aggregation": {
+                        "Measure": {
                           "Expression": {
-                            "Column": {
-                              "Expression": {
-                                "SourceRef": {
-                                  "Entity": "Fact_Internet_Sales"
-                                }
-                              },
-                              "Property": "CustomerKey"
+                            "SourceRef": {
+                              "Entity": "_Measures"
                             }
                           },
-                          "Function": 5
+                          "Property": "Gradient value"
                         }
                       },
                       "FillRule": {
@@ -199,7 +201,7 @@
             "gridlineStyle": {
               "expr": {
                 "Literal": {
-                  "Value": "'solid'"
+                  "Value": "'dashed'"
                 }
               }
             },
@@ -232,7 +234,7 @@
             "gridlineThickness": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "2D"
                 }
               }
             }

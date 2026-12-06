@@ -23,6 +23,7 @@ ref table Fact_Internet_Sales
 ref table LocalDateTable_08954fda-66cb-4d04-a49c-1be8c31b4ba7
 ref table LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b
 ref table _Measures
+ref table Parameter
 
 ref cultureInfo en-US
 

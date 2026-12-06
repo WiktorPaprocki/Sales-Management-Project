@@ -40,7 +40,7 @@
           "expanded": {
             "expr": {
               "Literal": {
-                "Value": "false"
+                "Value": "true"
               }
             }
           }
@@ -73,11 +73,6 @@
           "type": "CustomTheme"
         },
         {
-          "name": "customer7674818362506681.png",
-          "path": "customer7674818362506681.png",
-          "type": "Image"
-        },
-        {
           "name": "income4829004106514454.png",
           "path": "income4829004106514454.png",
           "type": "Image"
@@ -88,13 +83,18 @@
           "type": "Image"
         },
         {
-          "name": "orders1699057745934882.png",
-          "path": "orders1699057745934882.png",
+          "name": "multy-user9689762570814179.png",
+          "path": "multy-user9689762570814179.png",
           "type": "Image"
         },
         {
           "name": "pngtree-budget-line-icon-png-i4003679184373905.png",
           "path": "pngtree-budget-line-icon-png-i4003679184373905.png",
+          "type": "Image"
+        },
+        {
+          "name": "purchase-order-completed-shopp48778051200443207.png",
+          "path": "purchase-order-completed-shopp48778051200443207.png",
           "type": "Image"
         },
         {
@@ -111,6 +111,9 @@
     "defaultDrillFilterOtherVisuals": true,
     "allowChangeFilterTypes": true,
     "useEnhancedTooltips": true,
-    "useDefaultAggregateDisplayName": true
+    "useDefaultAggregateDisplayName": true,
+    "queryLimitOption": "None",
+    "customMemoryLimit": "1048576",
+    "customTimeoutLimit": "225"
   }
 }
