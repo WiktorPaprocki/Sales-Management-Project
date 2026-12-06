@@ -1,0 +1,47 @@
+table Budget
+	lineageTag: c08f4e4e-8ba9-4596-b5f7-72d7c131a11b
+
+	measure Budget_Amount = SUM(Budget[Budget])
+		formatString: #,0
+		lineageTag: 35b6d5f1-4a0b-4acc-884f-a7eeb52ba421
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 0361e50e-f96f-48d6-853d-8b863c5d2341
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: f026565d-6da3-493a-8fbe-5bdf84b74358
+			defaultHierarchy: LocalDateTable_1f35b77f-5425-4fec-bab0-3b12b21561a8.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Budget
+		dataType: int64
+		formatString: #,0.00
+		lineageTag: 53af8905-fc36-4eee-915b-37269426f775
+		summarizeBy: sum
+		sourceColumn: Budget
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Budget-d67c679a-e5b9-4203-8669-d16e0ac83cdd = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\wikto\OneDrive\Pulpit\Wiktor\Praca\Data analytics\Projekty\Management Sales - nowy\Epsiode 3 - Sent Over Data - SalesBudget.xlsx"), null, true),
+				    Budget_Sheet = Source{[Item="Budget",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(Budget_Sheet, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Date", type date}, {"Budget", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

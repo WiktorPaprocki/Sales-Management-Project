@@ -1,0 +1,38 @@
+relationship f026565d-6da3-493a-8fbe-5bdf84b74358
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Budget.Date
+	toColumn: LocalDateTable_1f35b77f-5425-4fec-bab0-3b12b21561a8.Date
+
+relationship 05934867-d660-4758-8b06-97c97cc891db
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dim_Customer.DateFirstPurchase
+	toColumn: LocalDateTable_cc21b63b-562a-402b-9d7f-5b7bb3291157.Date
+
+relationship b329f63c-f8cd-4e06-b4a0-11f0172a7e64
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Fact_Internet_Sales.DueDateKey
+	toColumn: LocalDateTable_08954fda-66cb-4d04-a49c-1be8c31b4ba7.Date
+
+relationship 1224edbc-a1ea-4167-91e3-951603adc92a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Fact_Internet_Sales.ShipDate
+	toColumn: LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b.Date
+
+relationship 631db521-9333-c297-9551-d64907803e87
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: Dim_Calendar.Date
+	toColumn: Budget.Date
+
+relationship 08d658b6-9a0d-9b3e-1513-2cceaefbc9d3
+	fromColumn: Fact_Internet_Sales.OrderDateKey
+	toColumn: Dim_Calendar.Date
+
+relationship 6c033c0f-178d-cd61-50ba-660b6e2b6678
+	fromColumn: Fact_Internet_Sales.CustomerKey
+	toColumn: Dim_Customer.CustomerKey
+
+relationship b70cf0d1-dace-c27d-76eb-d89b80d060d0
+	fromColumn: Fact_Internet_Sales.ProductKey
+	toColumn: Dim_Products.ProductKey
+

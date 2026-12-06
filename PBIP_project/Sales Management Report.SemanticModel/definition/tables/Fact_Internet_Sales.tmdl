@@ -1,0 +1,106 @@
+table Fact_Internet_Sales
+	lineageTag: 00bdfcb5-c4c1-4144-9ccf-34244cf3991b
+
+	column ProductKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 203a2dab-2986-46f8-a044-3ce11f037cca
+		summarizeBy: none
+		sourceColumn: ProductKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderDateKey
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7266855c-1e41-4e35-897a-a00ef763e811
+		summarizeBy: none
+		sourceColumn: OrderDateKey
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DueDateKey
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: c8db7e1d-4a5c-4435-86e9-7621b5e4323b
+		summarizeBy: none
+		sourceColumn: DueDateKey
+
+		variation Variation
+			isDefault
+			relationship: b329f63c-f8cd-4e06-b4a0-11f0172a7e64
+			defaultHierarchy: LocalDateTable_08954fda-66cb-4d04-a49c-1be8c31b4ba7.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ShipDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 192a1da1-4f3b-4b37-8f4c-5d85b886305c
+		summarizeBy: none
+		sourceColumn: ShipDate
+
+		variation Variation
+			isDefault
+			relationship: 1224edbc-a1ea-4167-91e3-951603adc92a
+			defaultHierarchy: LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CustomerKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 06b5c580-fe6f-4444-a4a0-9d912d68155c
+		summarizeBy: none
+		sourceColumn: CustomerKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesOrderNumber
+		dataType: string
+		lineageTag: 9f686c44-83a6-4b95-a392-8911c92d7a6a
+		summarizeBy: none
+		sourceColumn: SalesOrderNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesAmount
+		dataType: double
+		lineageTag: a5ea9b89-702e-45c0-909f-040e693c62ff
+		summarizeBy: sum
+		sourceColumn: SalesAmount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Fact_Internet_Sales = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("WIKTOR\SQLEXPRESS", "AdventureWorksDW2019", [Query="SELECT #(lf)#(tab)ProductKey, #(lf)#(tab)OrderDateKey, #(lf)#(tab)DueDateKey, #(lf)#(tab)ShipDateKey, #(lf)#(tab)CustomerKey, #(lf)#(tab)SalesOrderNumber, #(lf)#(tab)SalesAmount#(lf)FROM #(lf)#(tab)FactInternetSales#(lf)WHERE #(lf)#(tab)LEFT(OrderDateKey, 4) >= YEAR(GETDATE()) - 2#(lf)ORDER BY #(lf)#(tab)OrderDateKey #(lf)"]),
+				    #"Duplicated Column" = Table.DuplicateColumn(Source, "OrderDateKey", "OrderDateKey - Copy"),
+				    #"Changed Type with Locale" = Table.TransformColumnTypes(#"Duplicated Column", {{"OrderDateKey - Copy", type date}}, "YYYYMMDD"),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type with Locale",{"OrderDateKey - Copy"}),
+				    #"Inserted Date" = Table.AddColumn(#"Removed Columns", "Date", each Date.From(Text.From([OrderDateKey], "pl-PL")), type date),
+				    #"Renamed Columns" = Table.RenameColumns(#"Inserted Date",{{"Date", "OrderDate"}}),
+				    #"Inserted Date1" = Table.AddColumn(#"Renamed Columns", "Date", each Date.From(Text.From([DueDateKey], "pl-PL")), type date),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Inserted Date1",{{"Date", "DueDate"}}),
+				    #"Inserted Date2" = Table.AddColumn(#"Renamed Columns1", "Date", each Date.From(Text.From([ShipDateKey], "pl-PL")), type date),
+				    #"Renamed Columns2" = Table.RenameColumns(#"Inserted Date2",{{"Date", "ShipDate"}}),
+				    #"Removed Columns1" = Table.RemoveColumns(#"Renamed Columns2",{"OrderDateKey", "DueDateKey", "ShipDateKey"}),
+				    #"Reordered Columns" = Table.ReorderColumns(#"Removed Columns1",{"ProductKey", "OrderDate", "DueDate", "ShipDate", "CustomerKey", "SalesOrderNumber", "SalesAmount"}),
+				    #"Renamed Columns3" = Table.RenameColumns(#"Reordered Columns",{{"DueDate", "DueDateKey"}, {"OrderDate", "OrderDateKey"}, {"SalesAmount", "SalesAmount"}})
+				in
+				    #"Renamed Columns3"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

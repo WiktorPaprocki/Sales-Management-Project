@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY23SU04",
+      "reportVersionAtImport": {
+        "visual": "1.8.81",
+        "report": "2.0.81",
+        "page": "1.3.81"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Accessible_City_park7025946080206791.json",
+      "reportVersionAtImport": {
+        "visual": "1.8.89",
+        "report": "2.0.89",
+        "page": "1.3.89"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "BBED0A4D4D8D44CE93CF2DAFADEE466C"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY23SU04",
+          "path": "BaseThemes/CY23SU04.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Accessible_City_park7025946080206791.json",
+          "path": "Accessible_City_park7025946080206791.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "customer7674818362506681.png",
+          "path": "customer7674818362506681.png",
+          "type": "Image"
+        },
+        {
+          "name": "income4829004106514454.png",
+          "path": "income4829004106514454.png",
+          "type": "Image"
+        },
+        {
+          "name": "LOGO4439955470050756.png",
+          "path": "LOGO4439955470050756.png",
+          "type": "Image"
+        },
+        {
+          "name": "orders1699057745934882.png",
+          "path": "orders1699057745934882.png",
+          "type": "Image"
+        },
+        {
+          "name": "pngtree-budget-line-icon-png-i4003679184373905.png",
+          "path": "pngtree-budget-line-icon-png-i4003679184373905.png",
+          "type": "Image"
+        },
+        {
+          "name": "Sales24941849360818358.png",
+          "path": "Sales24941849360818358.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

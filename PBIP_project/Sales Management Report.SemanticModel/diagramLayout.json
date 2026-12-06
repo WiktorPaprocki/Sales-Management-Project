@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 524.2,
+            "y": 0
+          },
+          "nodeIndex": "Dim_Customer",
+          "nodeLineageTag": "0e45ffc9-cbb3-4c3f-b023-6bf50c947a65",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 1023.65,
+            "y": 87.5
+          },
+          "nodeIndex": "Dim_Products",
+          "nodeLineageTag": "93ec00d8-ead8-4dbc-8356-de1569213a5b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 549.59999999999991,
+            "y": 434
+          },
+          "nodeIndex": "Fact_Internet_Sales",
+          "nodeLineageTag": "61b4eec7-df8a-408a-bdd0-0a2023482381",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 151.20000000000005,
+            "y": 0
+          },
+          "nodeIndex": "Budget",
+          "nodeLineageTag": "c08f4e4e-8ba9-4596-b5f7-72d7c131a11b",
+          "size": {
+            "height": 251.75,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 166.74999847412118,
+            "y": 420.25
+          },
+          "nodeIndex": "Dim_Calendar",
+          "nodeLineageTag": "24443d9d-60c8-41c5-b5c9-df11d3f0da07",
+          "size": {
+            "height": 312.5,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1156.45,
+            "y": 314.375
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "b4004f13-c73a-4677-a1a7-0df7e11cc8dc",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 80,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

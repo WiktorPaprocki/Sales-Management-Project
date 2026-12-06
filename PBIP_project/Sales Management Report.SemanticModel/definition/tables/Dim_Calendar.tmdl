@@ -1,0 +1,85 @@
+table Dim_Calendar
+	lineageTag: 24443d9d-60c8-41c5-b5c9-df11d3f0da07
+
+	column Date
+		formatString: Short Date
+		lineageTag: b4307cc3-76fd-48dc-aa68-75a655611b88
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year = YEAR(Dim_Calendar[Date])
+		formatString: 0
+		lineageTag: 16ca2330-78fe-407d-befb-7004873541cc
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month = MONTH(Dim_Calendar[Date])
+		formatString: 0
+		lineageTag: 407d506b-271e-429e-b366-89e02308d0d1
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_name = FORMAT(Dim_Calendar[Date], "MMMM")
+		lineageTag: 18d02bb3-7622-4e5e-a14d-27eb8087206a
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_Month = Dim_Calendar[Year] & " " & Dim_Calendar[Month_name]
+		lineageTag: 96f9d41f-2077-43af-adeb-7562c359c8b1
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_Month_Short = Dim_Calendar[Year] & " " & FORMAT(Dim_Calendar[Date], "MMM")
+		lineageTag: a31d3d73-dbc6-45c1-8d4d-06f23a6e1275
+		summarizeBy: none
+		sortByColumn: Year_month_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_month_sort = Dim_Calendar[Year] & FORMAT(Dim_Calendar[Date], "MM")
+		lineageTag: 6ca7f9ae-d39c-48f3-a33d-381460f086dd
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter = "Qtr " & QUARTER(Dim_Calendar[Date])
+		lineageTag: 4cba3744-70c2-4e7e-a4fa-8ffa300dff54
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_short = FORMAT(Dim_Calendar[Date], "MMM")
+		lineageTag: 2c408b04-b6d7-44ed-a833-66d724330d20
+		summarizeBy: none
+		sortByColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Date Hierarchy'
+		lineageTag: f99549db-dcd7-4eb3-9e5c-ee2cb1ccd456
+
+		level Year
+			lineageTag: d4bc6b9d-62de-42aa-bdac-857ff89d681a
+			column: Year
+
+		level Quarter
+			lineageTag: 8e0e4009-5c79-463b-8ca5-1b12f0f6bbb0
+			column: Quarter
+
+		level Month
+			lineageTag: 0a43826b-ad8f-4d0e-b97c-4774ad6326ce
+			column: Month
+
+	partition Dim_Calendar = calculated
+		mode: import
+		source = CALENDAR(MIN(Fact_Internet_Sales[OrderDateKey]), MAX(Fact_Internet_Sales[OrderDateKey]))
+
+	annotation PBI_Id = eda9e19bb4d542549fbf14778c73346d
+
