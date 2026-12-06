@@ -1,0 +1,29 @@
+table _Measures
+	lineageTag: b4004f13-c73a-4677-a1a7-0df7e11cc8dc
+
+	measure 'Total Budget' = SUM(Budget[Budget])
+		formatString: 0
+		lineageTag: a014e6ee-00d2-4de2-98bf-1d2346af47da
+
+	measure 'Total Sales' = SUM(Fact_Internet_Sales[SalesAmount])
+		lineageTag: c98c2e45-eb35-43b2-8315-2549453a8c83
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Income = [Total Sales] - [Total Budget]
+		lineageTag: 003286d6-be00-4ab6-8cf4-49b592f13e39
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Measure = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Measure", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Measure"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

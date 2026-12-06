@@ -1,0 +1,89 @@
+table Dim_Customer
+	lineageTag: 1df2caee-097e-4017-95a3-e26e46e050da
+
+	column CustomerKey
+		dataType: double
+		lineageTag: 01c10e6f-9b71-42ae-a4b6-e7a8622b8757
+		summarizeBy: none
+		sourceColumn: CustomerKey
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'First Name'
+		dataType: string
+		lineageTag: b122171b-9d8e-4097-b31d-d723b0cf4f87
+		summarizeBy: none
+		sourceColumn: First Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Last Name'
+		dataType: string
+		lineageTag: cc553b70-693a-402f-a044-3b7ec2c61efc
+		summarizeBy: none
+		sourceColumn: Last Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Full Name'
+		dataType: string
+		lineageTag: 4e747ad1-4316-4bd4-8e4a-4cbf1a480888
+		summarizeBy: none
+		sourceColumn: Full Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column DateFirstPurchase
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: a84c4e63-15b0-4394-a19c-3f810fe2662e
+		summarizeBy: none
+		sourceColumn: DateFirstPurchase
+
+		variation Variation
+			isDefault
+			relationship: 05934867-d660-4758-8b06-97c97cc891db
+			defaultHierarchy: LocalDateTable_cc21b63b-562a-402b-9d7f-5b7bb3291157.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearlyIncome
+		dataType: double
+		lineageTag: c53a4a02-0653-4d0e-b5e9-f89a15696994
+		summarizeBy: sum
+		sourceColumn: YearlyIncome
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CommuteDistance
+		dataType: string
+		lineageTag: 71418749-32b4-4798-85fc-24f85eb8d62c
+		summarizeBy: none
+		sourceColumn: CommuteDistance
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer City'
+		dataType: string
+		lineageTag: d17e2bf7-e166-4bdd-8198-a42c37225a0e
+		summarizeBy: none
+		sourceColumn: Customer City
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Customer = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("WIKTOR\SQLEXPRESS", "AdventureWorksDW2019", [Query="SELECT #(lf)#(tab)cust.customerkey AS CustomerKey, #(lf)#(tab)cust.firstname AS [First Name], #(lf)#(tab)cust.lastname AS [Last Name], #(lf)#(tab)cust.firstname + ' ' + cust.lastname AS [Full Name], #(lf)#(tab)cust.datefirstpurchase AS DateFirstPurchase, #(lf)#(tab)YearlyIncome,#(lf)#(tab)CommuteDistance,#(lf)#(tab)geo.city AS [Customer City]#(lf)FROM #(lf)#(tab)DimCustomerCleaned AS cust#(lf)LEFT JOIN #(lf)#(tab)DimGeography AS geo ON cust.geographyKey = geo.geographyKey#(lf)ORDER BY #(lf)#(tab)CustomerKey "])
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
