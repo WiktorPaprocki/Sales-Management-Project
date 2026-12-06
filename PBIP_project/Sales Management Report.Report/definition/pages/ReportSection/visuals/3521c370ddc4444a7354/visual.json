@@ -36,22 +36,34 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Fact_Internet_Sales"
-                        }
-                      },
-                      "Property": "SalesAmount"
+                    "SourceRef": {
+                      "Entity": "_Measures"
                     }
                   },
-                  "Function": 5
+                  "Property": "Number of Sales"
                 }
               },
-              "queryRef": "Sum(Fact_Internet_Sales.SalesAmount)",
-              "nativeQueryRef": "Count of SalesAmount"
+              "queryRef": "_Measures.Number of Sales",
+              "nativeQueryRef": "by Number of Sales",
+              "displayName": "by Number of Sales"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Parameter"
+                    }
+                  },
+                  "Property": "Parameter"
+                }
+              },
+              "index": 0,
+              "length": 1
             }
           ]
         }
@@ -60,18 +72,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "Fact_Internet_Sales"
-                      }
-                    },
-                    "Property": "SalesAmount"
+                  "SourceRef": {
+                    "Entity": "_Measures"
                   }
                 },
-                "Function": 5
+                "Property": "Number of Sales"
               }
             },
             "direction": "Descending"
@@ -367,8 +374,13 @@
             },
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'Sales Quantity by Product Category'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Donut chart title"
                 }
               }
             }
@@ -377,6 +389,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "isHidden": true
+  }
 }

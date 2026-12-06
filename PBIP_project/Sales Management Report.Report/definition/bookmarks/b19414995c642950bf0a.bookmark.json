@@ -86,7 +86,7 @@
                           "Entity": "Dim_Products"
                         }
                       },
-                      "Property": "Sub Catergory"
+                      "Property": "Subcatergory"
                     }
                   },
                   "howCreated": 0
@@ -121,7 +121,7 @@
                           "Entity": "Dim_Products"
                         }
                       },
-                      "Property": "Sub Catergory"
+                      "Property": "Subcatergory"
                     }
                   }
                 ]
@@ -493,7 +493,7 @@
                           "Entity": "_Measures"
                         }
                       },
-                      "Property": "Total Sales"
+                      "Property": "Total Sales Value"
                     }
                   },
                   "howCreated": 0

@@ -36,23 +36,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Fact_Internet_Sales"
-                        }
-                      },
-                      "Property": "SalesAmount"
+                    "SourceRef": {
+                      "Entity": "_Measures"
                     }
                   },
-                  "Function": 0
+                  "Property": "Total Sales Value"
                 }
               },
-              "queryRef": "Sum(Fact_Internet_Sales.SalesAmount)",
-              "nativeQueryRef": "Sales",
-              "displayName": "Sales"
+              "queryRef": "_Measures.Total Sales Value",
+              "nativeQueryRef": "Total Sales Value"
             },
             {
               "field": {
@@ -97,7 +91,7 @@
             "gridlineStyle": {
               "expr": {
                 "Literal": {
-                  "Value": "'solid'"
+                  "Value": "'dashed'"
                 }
               }
             },
@@ -112,6 +106,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "gridlineThickness": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
                 }
               }
             }
@@ -145,6 +146,20 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "lineStyle": {
+              "expr": {
+                "Literal": {
+                  "Value": "'solid'"
+                }
+              }
+            },
+            "lineChartType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'smooth'"
                 }
               }
             }
@@ -212,7 +227,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Sales and Budget by Month'"
+                  "Value": "'Sales Value and Budget by Month'"
                 }
               }
             },

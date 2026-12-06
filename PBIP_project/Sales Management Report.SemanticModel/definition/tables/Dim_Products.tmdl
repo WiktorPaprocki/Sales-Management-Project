@@ -66,11 +66,11 @@ table Dim_Products
 
 		annotation SummarizationSetBy = Automatic
 
-	column 'Sub Catergory'
+	column Subcatergory
 		dataType: string
 		lineageTag: 78afe432-2e55-439a-965c-9a7c56fa50fa
 		summarizeBy: none
-		sourceColumn: Sub Catergory
+		sourceColumn: Subcatergory
 
 		annotation SummarizationSetBy = Automatic
 
@@ -94,9 +94,10 @@ table Dim_Products
 		mode: import
 		source =
 				let
-				    Source = Sql.Database("WIKTOR\SQLEXPRESS", "AdventureWorksDW2019", [Query="SELECT #(lf)#(tab)prod.ProductKey, #(lf)#(tab)prod.ProductAlternateKey AS [Product Code], #(lf)#(tab)prod.EnglishProductName AS [Product Name],#(lf)#(tab)prod.Color AS [Product Color], #(lf)#(tab)prod.Size AS [Product Size], #(lf)#(tab)prod.ProductLine AS [Product Line],#(lf)#(tab)prod.ModelName AS [Product Model Name], #(lf)#(tab)prod.EnglishDescription AS [Product Description],#(lf)#(tab)sub.EnglishProductSubcategoryName AS [Sub Catergory],#(lf)#(tab)cat.EnglishProductCategoryName AS  [Product Category],#(lf)#(tab)ISNULL (prod.Status, 'Outdated') AS [Product Status]#(lf)FROM #(lf)#(tab)DimProduct AS prod#(lf)LEFT JOIN #(lf)#(tab)DimProductSubcategory AS sub ON prod.ProductSubcategoryKey = sub.ProductSubcategoryKey#(lf)LEFT JOIN #(lf)#(tab)DimProductCategory AS cat ON sub.ProductCategoryKey = cat.ProductCategoryKey#(lf)ORDER BY #(lf)#(tab)prod.ProductKey"])
+				    Source = Sql.Database("WIKTOR\SQLEXPRESS", "AdventureWorksDW2019", [Query="SELECT #(lf)#(tab)prod.ProductKey, #(lf)#(tab)prod.ProductAlternateKey AS [Product Code], #(lf)#(tab)prod.EnglishProductName AS [Product Name],#(lf)#(tab)prod.Color AS [Product Color], #(lf)#(tab)prod.Size AS [Product Size], #(lf)#(tab)prod.ProductLine AS [Product Line],#(lf)#(tab)prod.ModelName AS [Product Model Name], #(lf)#(tab)prod.EnglishDescription AS [Product Description],#(lf)#(tab)sub.EnglishProductSubcategoryName AS [Sub Catergory],#(lf)#(tab)cat.EnglishProductCategoryName AS  [Product Category],#(lf)#(tab)ISNULL (prod.Status, 'Outdated') AS [Product Status]#(lf)FROM #(lf)#(tab)DimProduct AS prod#(lf)LEFT JOIN #(lf)#(tab)DimProductSubcategory AS sub ON prod.ProductSubcategoryKey = sub.ProductSubcategoryKey#(lf)LEFT JOIN #(lf)#(tab)DimProductCategory AS cat ON sub.ProductCategoryKey = cat.ProductCategoryKey#(lf)ORDER BY #(lf)#(tab)prod.ProductKey"]),
+				    #"Renamed Columns" = Table.RenameColumns(Source,{{"Sub Catergory", "Subcatergory"}})
 				in
-				    Source
+				    #"Renamed Columns"
 
 	annotation PBI_NavigationStepName = Navigation
 

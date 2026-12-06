@@ -36,22 +36,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Fact_Internet_Sales"
-                        }
-                      },
-                      "Property": "CustomerKey"
+                    "SourceRef": {
+                      "Entity": "_Measures"
                     }
                   },
-                  "Function": 5
+                  "Property": "Number of Sales"
                 }
               },
-              "queryRef": "CountNonNull(Fact_Internet_Sales.CustomerKey)",
-              "nativeQueryRef": "Count of CustomerKey"
+              "queryRef": "_Measures.Number of Sales",
+              "nativeQueryRef": "Number of Sales"
             }
           ]
         }
@@ -60,18 +55,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "Fact_Internet_Sales"
-                      }
-                    },
-                    "Property": "CustomerKey"
+                  "SourceRef": {
+                    "Entity": "_Measures"
                   }
                 },
-                "Function": 5
+                "Property": "Number of Sales"
               }
             },
             "direction": "Descending"
@@ -97,6 +87,13 @@
                   "Value": "'InsideEnd'"
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
             }
           }
         }
@@ -114,7 +111,7 @@
             "gridlineStyle": {
               "expr": {
                 "Literal": {
-                  "Value": "'solid'"
+                  "Value": "'dashed'"
                 }
               }
             },
@@ -129,6 +126,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "gridlineThickness": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
                 }
               }
             }
@@ -164,18 +168,13 @@
                   "expr": {
                     "FillRule": {
                       "Input": {
-                        "Aggregation": {
+                        "Measure": {
                           "Expression": {
-                            "Column": {
-                              "Expression": {
-                                "SourceRef": {
-                                  "Entity": "Fact_Internet_Sales"
-                                }
-                              },
-                              "Property": "CustomerKey"
+                            "SourceRef": {
+                              "Entity": "_Measures"
                             }
                           },
-                          "Function": 5
+                          "Property": "Number of Sales"
                         }
                       },
                       "FillRule": {
@@ -255,7 +254,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Top 10 Most Ofteen Purchasing Customers'"
+                  "Value": "'Top 10 Most Often Purchasing Customers'"
                 }
               }
             },
@@ -407,8 +406,8 @@
                         "Type": 0
                       },
                       {
-                        "Name": "f",
-                        "Entity": "Fact_Internet_Sales",
+                        "Name": "_",
+                        "Entity": "_Measures",
                         "Type": 0
                       }
                     ],
@@ -429,18 +428,13 @@
                       {
                         "Direction": 2,
                         "Expression": {
-                          "Aggregation": {
+                          "Measure": {
                             "Expression": {
-                              "Column": {
-                                "Expression": {
-                                  "SourceRef": {
-                                    "Source": "f"
-                                  }
-                                },
-                                "Property": "CustomerKey"
+                              "SourceRef": {
+                                "Source": "_"
                               }
                             },
-                            "Function": 5
+                            "Property": "Number of Sales"
                           }
                         }
                       }
@@ -485,52 +479,18 @@
         }
       },
       {
-        "name": "Filter4283ace184b3d415adf1",
-        "type": "Exclude",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "d",
-              "Entity": "Dim_Customer",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "Not": {
-                  "Expression": {
-                    "In": {
-                      "Expressions": [
-                        {
-                          "Column": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "d"
-                              }
-                            },
-                            "Property": "Full Name"
-                          }
-                        }
-                      ],
-                      "Values": [
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Ryan Thompson'"
-                            }
-                          }
-                        ]
-                      ]
-                    }
-                  }
-                }
+        "name": "72dc0d9548cc3f1a6f62",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
               }
-            }
-          ]
+            },
+            "Property": "Number of Sales"
+          }
         },
-        "howCreated": "Exclude"
+        "type": "Advanced"
       }
     ]
   }

@@ -36,22 +36,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Fact_Internet_Sales"
-                        }
-                      },
-                      "Property": "SalesAmount"
+                    "SourceRef": {
+                      "Entity": "_Measures"
                     }
                   },
-                  "Function": 0
+                  "Property": "Total Sales Value"
                 }
               },
-              "queryRef": "Sum(Fact_Internet_Sales.SalesAmount)",
-              "nativeQueryRef": "Sum of SalesAmount"
+              "queryRef": "_Measures.Total Sales Value",
+              "nativeQueryRef": "Total Sales Value"
             }
           ]
         }
@@ -60,18 +55,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "Fact_Internet_Sales"
-                      }
-                    },
-                    "Property": "SalesAmount"
+                  "SourceRef": {
+                    "Entity": "_Measures"
                   }
                 },
-                "Function": 0
+                "Property": "Total Sales Value"
               }
             },
             "direction": "Descending"
@@ -97,6 +87,13 @@
                   "Value": "'InsideEnd'"
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
             }
           }
         }
@@ -114,7 +111,7 @@
             "gridlineStyle": {
               "expr": {
                 "Literal": {
-                  "Value": "'solid'"
+                  "Value": "'dashed'"
                 }
               }
             },
@@ -129,6 +126,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "gridlineThickness": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
                 }
               }
             }
@@ -164,18 +168,13 @@
                   "expr": {
                     "FillRule": {
                       "Input": {
-                        "Aggregation": {
+                        "Measure": {
                           "Expression": {
-                            "Column": {
-                              "Expression": {
-                                "SourceRef": {
-                                  "Entity": "Fact_Internet_Sales"
-                                }
-                              },
-                              "Property": "SalesAmount"
+                            "SourceRef": {
+                              "Entity": "_Measures"
                             }
                           },
-                          "Function": 0
+                          "Property": "Total Sales Value"
                         }
                       },
                       "FillRule": {
@@ -255,7 +254,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Top 10 Sales Value by Customer'"
+                  "Value": "'Top 10 Customers with Highest Sales Value'"
                 }
               }
             },
@@ -531,6 +530,20 @@
           ]
         },
         "howCreated": "Exclude"
+      },
+      {
+        "name": "7dbc553c1f2235a985fe",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Total Sales Value"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

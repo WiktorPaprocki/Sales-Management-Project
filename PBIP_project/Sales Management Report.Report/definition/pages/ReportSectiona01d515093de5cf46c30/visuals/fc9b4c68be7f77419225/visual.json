@@ -23,7 +23,7 @@
                       "Entity": "Dim_Products"
                     }
                   },
-                  "Property": "Sub Catergory"
+                  "Property": "Subcatergory"
                 }
               },
               "queryRef": "Dim_Products.Sub Catergory",
@@ -146,7 +146,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Sub Category'"
+                  "Value": "'Subcategory'"
                 }
               }
             },
@@ -194,5 +194,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "88c9e4c0a228516c5e41",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Products"
+              }
+            },
+            "Property": "Subcatergory"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }
