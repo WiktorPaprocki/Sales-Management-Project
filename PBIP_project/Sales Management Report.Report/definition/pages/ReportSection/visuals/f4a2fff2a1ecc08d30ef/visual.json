@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
-  "name": "bec7323c36f7a6d6d520",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "f4a2fff2a1ecc08d30ef",
   "position": {
-    "x": 15.837262504430386,
-    "y": 326.30308320514371,
-    "z": 13002,
-    "height": 34.314068759599174,
-    "width": 271.87300632605496,
-    "tabOrder": 13002
+    "x": 1067.7777777777778,
+    "y": 244.44444444444443,
+    "z": 19000,
+    "height": 380,
+    "width": 11.111111111111111,
+    "tabOrder": 19000
   },
   "visual": {
     "visualType": "shape",
@@ -34,6 +34,13 @@
                   "Value": "0L"
                 }
               }
+            },
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "90D"
+                }
+              }
             }
           }
         }
@@ -50,6 +57,13 @@
                       "Percent": -0.1
                     }
                   }
+                }
+              }
+            },
+            "weight": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
                 }
               }
             }

@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c258f9de1ac032464bf0",
   "position": {
-    "x": 315,
-    "y": 626.25,
-    "z": 7000,
-    "height": 441.25,
-    "width": 802.5,
+    "x": 265.43838529302565,
+    "y": 218.43367123071903,
+    "z": 8000,
+    "height": 436.86734246143806,
+    "width": 801.84512223934826,
     "tabOrder": 6000
   },
   "visual": {
@@ -46,7 +46,8 @@
                 }
               },
               "queryRef": "_Measures.Total Sales Value",
-              "nativeQueryRef": "Total Sales Value"
+              "nativeQueryRef": "Sales Value",
+              "displayName": "Sales Value"
             },
             {
               "field": {
@@ -60,8 +61,8 @@
                 }
               },
               "queryRef": "Budget.Budget_Amount",
-              "nativeQueryRef": "Budget",
-              "displayName": "Budget"
+              "nativeQueryRef": "Sales Value Budget",
+              "displayName": "Sales Value Budget"
             }
           ]
         }
@@ -179,7 +180,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "11D"
                 }
               }
             }
@@ -237,6 +238,13 @@
                   "Value": "'center'"
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
             }
           }
         }
@@ -247,7 +255,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -279,7 +287,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -332,8 +340,67 @@
             }
           }
         }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "45f5facfaabd0475b87e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Calendar"
+              }
+            },
+            "Property": "Year_Month_Short"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a6b5585502b31508c245",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Total Sales Value"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1bed5e138dbaf94966e4",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Budget"
+              }
+            },
+            "Property": "Budget_Amount"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

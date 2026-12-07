@@ -41,7 +41,7 @@ table Parameter
 		source =
 				{
 				    ("by Number of Sales", NAMEOF('_Measures'[Number of Sales]), 0),
-				    ("by Value of Sales", NAMEOF('_Measures'[Total Sales Value]), 1)
+				    ("by Sales Value", NAMEOF('_Measures'[Total Sales Value]), 1)
 				}
 
 	annotation PBI_Id = a1373ea8b50c495ababc2b18e91bf1fa

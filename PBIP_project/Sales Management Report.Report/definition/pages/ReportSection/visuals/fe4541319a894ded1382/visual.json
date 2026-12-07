@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "fe4541319a894ded1382",
   "position": {
-    "x": 0,
-    "y": 765,
-    "z": 3000,
-    "height": 86.25,
-    "width": 302.5,
+    "x": 6.3636363636363633,
+    "y": 756.36363636363626,
+    "z": 4000,
+    "height": 92.72727272727272,
+    "width": 249.99999999999997,
     "tabOrder": 2000
   },
   "visual": {
@@ -195,23 +195,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "4626880c91a7647a41a4",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Dim_Products"
-              }
-            },
-            "Property": "Subcatergory"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

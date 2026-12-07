@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
-  "name": "fc9b4c68be7f77419225",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "0d70ac7f551f157475c2",
   "position": {
-    "x": 0,
-    "y": 765,
-    "z": 7000,
-    "height": 86.25,
-    "width": 302.5,
-    "tabOrder": 7000
+    "x": 6.3636363636363633,
+    "y": 478.18181818181813,
+    "z": 6000,
+    "height": 92.72727272727272,
+    "width": 249.99999999999997,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "slicer",
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Products"
+                      "Entity": "Dim_Customer"
                     }
                   },
-                  "Property": "Subcatergory"
+                  "Property": "Customer City"
                 }
               },
-              "queryRef": "Dim_Products.Sub Catergory",
-              "nativeQueryRef": "Sub Catergory",
+              "queryRef": "Dim_Customer.Customer City",
+              "nativeQueryRef": "Customer City",
               "active": true
             }
           ]
@@ -54,7 +54,7 @@
             "orientation": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "0D"
                 }
               }
             }
@@ -64,17 +64,17 @@
       "header": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
             "textSize": {
               "expr": {
                 "Literal": {
                   "Value": "10D"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -116,6 +116,19 @@
             }
           }
         }
+      ],
+      "selection": [
+        {
+          "properties": {
+            "singleSelect": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -129,10 +142,10 @@
                 }
               }
             },
-            "titleWrap": {
+            "text": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "'Customer City'"
                 }
               }
             },
@@ -143,10 +156,10 @@
                 }
               }
             },
-            "text": {
+            "bold": {
               "expr": {
                 "Literal": {
-                  "Value": "'Subcategory'"
+                  "Value": "true"
                 }
               }
             },
@@ -159,13 +172,6 @@
                       "Percent": 0
                     }
                   }
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
                 }
               }
             }
@@ -181,36 +187,11 @@
                   "Value": "false"
                 }
               }
-            },
-            "transparency": {
-              "expr": {
-                "Literal": {
-                  "Value": "0D"
-                }
-              }
             }
           }
         }
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "88c9e4c0a228516c5e41",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Dim_Products"
-              }
-            },
-            "Property": "Subcatergory"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }
