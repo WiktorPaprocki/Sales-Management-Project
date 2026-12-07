@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
-  "name": "3a7a9f550166486e5529",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "515512c5053afe731e63",
   "position": {
-    "x": 0,
-    "y": 567.5,
-    "z": 9000,
-    "height": 86.25,
-    "width": 302.5,
-    "tabOrder": 9000
+    "x": 6.3636363636363633,
+    "y": 663.63636363636363,
+    "z": 8000,
+    "height": 92.72727272727272,
+    "width": 249.09090909090907,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "slicer",
@@ -23,11 +23,11 @@
                       "Entity": "Dim_Products"
                     }
                   },
-                  "Property": "Product Name"
+                  "Property": "Product Category"
                 }
               },
-              "queryRef": "Dim_Products.Product Name",
-              "nativeQueryRef": "Product Name",
+              "queryRef": "Dim_Products.Product Category",
+              "nativeQueryRef": "Product Category",
               "active": true
             }
           ]
@@ -146,7 +146,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Product Name'"
+                  "Value": "'Product Category'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             },
@@ -159,13 +166,6 @@
                       "Percent": 0
                     }
                   }
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
                 }
               }
             }
@@ -194,5 +194,57 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filter4aef6b5f47d9dd041672",
+        "type": "Exclude",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "Dim_Products",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "d"
+                              }
+                            },
+                            "Property": "Product Category"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'NULL'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "Exclude"
+      }
+    ]
   }
 }

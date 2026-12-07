@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
   "displayName": "by Quantity",
   "name": "b19414995c642950bf0a",
   "options": {
@@ -508,7 +508,7 @@
                           "Entity": "_Measures"
                         }
                       },
-                      "Property": "Income"
+                      "Property": "Sales vs Budget"
                     }
                   },
                   "howCreated": 0
@@ -1112,177 +1112,6 @@
             "singleVisual": {
               "visualType": "image",
               "objects": {}
-            }
-          },
-          "8da60f3082f1a2b14566": {
-            "filters": {
-              "byExpr": [
-                {
-                  "name": "ed8494f4eac5151dfaa6",
-                  "type": "TopN",
-                  "filter": {
-                    "Version": 2,
-                    "From": [
-                      {
-                        "Name": "subquery",
-                        "Expression": {
-                          "Subquery": {
-                            "Query": {
-                              "Version": 2,
-                              "From": [
-                                {
-                                  "Name": "d",
-                                  "Entity": "Dim_Products",
-                                  "Type": 0
-                                },
-                                {
-                                  "Name": "f",
-                                  "Entity": "Fact_Internet_Sales",
-                                  "Type": 0
-                                }
-                              ],
-                              "Select": [
-                                {
-                                  "Column": {
-                                    "Expression": {
-                                      "SourceRef": {
-                                        "Source": "d"
-                                      }
-                                    },
-                                    "Property": "Product Name"
-                                  },
-                                  "Name": "field"
-                                }
-                              ],
-                              "OrderBy": [
-                                {
-                                  "Direction": 2,
-                                  "Expression": {
-                                    "Aggregation": {
-                                      "Expression": {
-                                        "Column": {
-                                          "Expression": {
-                                            "SourceRef": {
-                                              "Source": "f"
-                                            }
-                                          },
-                                          "Property": "SalesAmount"
-                                        }
-                                      },
-                                      "Function": 0
-                                    }
-                                  }
-                                }
-                              ],
-                              "Top": 10
-                            }
-                          }
-                        },
-                        "Type": 2
-                      },
-                      {
-                        "Name": "d",
-                        "Entity": "Dim_Products",
-                        "Type": 0
-                      }
-                    ],
-                    "Where": [
-                      {
-                        "Condition": {
-                          "In": {
-                            "Expressions": [
-                              {
-                                "Column": {
-                                  "Expression": {
-                                    "SourceRef": {
-                                      "Source": "d"
-                                    }
-                                  },
-                                  "Property": "Product Name"
-                                }
-                              }
-                            ],
-                            "Table": {
-                              "SourceRef": {
-                                "Source": "subquery"
-                              }
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  "expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Dim_Products"
-                        }
-                      },
-                      "Property": "Product Name"
-                    }
-                  },
-                  "howCreated": 0
-                },
-                {
-                  "name": "28bb8536f331c0f784da",
-                  "type": "Advanced",
-                  "expression": {
-                    "Aggregation": {
-                      "Expression": {
-                        "Column": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Entity": "Fact_Internet_Sales"
-                            }
-                          },
-                          "Property": "SalesAmount"
-                        }
-                      },
-                      "Function": 0
-                    }
-                  },
-                  "howCreated": 0
-                }
-              ]
-            },
-            "singleVisual": {
-              "visualType": "columnChart",
-              "objects": {},
-              "orderBy": [
-                {
-                  "Direction": 2,
-                  "Expression": {
-                    "Aggregation": {
-                      "Expression": {
-                        "Column": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Entity": "Fact_Internet_Sales"
-                            }
-                          },
-                          "Property": "SalesAmount"
-                        }
-                      },
-                      "Function": 0
-                    }
-                  }
-                }
-              ],
-              "activeProjections": {
-                "Category": [
-                  {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Dim_Products"
-                        }
-                      },
-                      "Property": "Product Name"
-                    }
-                  }
-                ]
-              }
             }
           },
           "3521c370ddc4444a7354": {

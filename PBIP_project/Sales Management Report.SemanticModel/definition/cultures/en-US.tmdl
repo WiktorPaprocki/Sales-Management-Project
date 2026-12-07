@@ -516,7 +516,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Budget": {
+			          "Sales Value Budget": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -2846,6 +2846,12 @@ cultureInfo en-US
 			          }
 			        },
 			        {
+			          "income": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
 			          "yearly revenue": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -2866,6 +2872,26 @@ cultureInfo en-US
 			          }
 			        },
 			        {
+			          "revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "salary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
 			          "yearly pay": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -2873,6 +2899,16 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "pay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
 			          }
 			        }
 			      ]
@@ -4183,7 +4219,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "dim_product.sub_catergory": {
+			    "dim_product.subcatergory": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Dim_Products",
@@ -4193,18 +4229,8 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "sub catergory": {
+			          "subcatergory": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "SubCatergory": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -6610,48 +6636,58 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "entity__measure.income": {
+			    "entity__measure.sales_vs_budget": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "_Measures",
-			          "ConceptualProperty": "Income"
+			          "ConceptualProperty": "Sales vs Budget"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "income": {
+			          "sales vs budget": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "revenue": {
+			          "sale vs account": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.491
+			            "Weight": 0.739
 			          }
 			        },
 			        {
-			          "salary": {
+			          "sale vs cost": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.491
+			            "Weight": 0.739
 			          }
 			        },
 			        {
-			          "pay": {
+			          "sale vs finance": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.476
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sale vs budget": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
 			          }
 			        }
 			      ]
@@ -7544,174 +7580,797 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "entity__measure.top_10_products_title": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "top 10 products Title"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top 10 products title": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "products title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "10 products title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "top 10 product designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "10 product designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "product designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "top 10 product name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "top 10 product award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "top 10 product call": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "top 10 product heading": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "top 10 product label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "10 product name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "10 product award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.selected_metric_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Selected Metric Value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "selected metric value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "metric value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "selected metric assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "metric assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "selected metric worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "selected metric price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "selected metric cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "selected metric charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "selected metric rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "metric worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "metric price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.product_rank": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Product Rank"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "product rank": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "artifact rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "item rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "merchandise rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "produce rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.customer_rank": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Customer Rank"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer rank": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "client rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "consumer rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "user rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "buyer rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "patron rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "purchaser rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "shopper rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.top_n_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Top N Value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top n value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "n value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "best n value": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "first n value": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "leading n value": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "maximum n value": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "peak n value": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "upper n value": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "top n assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "n assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "top n worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "top n price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.top_10_customers_title": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Top 10 Customers title"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top 10 customers title": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "customers title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "10 customers title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "top 10 customer designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "10 customer designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "customer designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "top 10 customer name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "top 10 customer award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "top 10 customer call": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "top 10 customer heading": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "top 10 customer label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "10 customer name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "10 customer award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "entity__measure.map_title": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Map title"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "map title": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "map designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "map name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "map award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "map call": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "map heading": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "map label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "call": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "heading": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
-			    "fact_internet_sale_due_date_key_date_hierarchy_has_fact_internet_sale_due_date_key_year": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Internet_Sales"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_internet_sale.due_date_key.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_internet_sale.due_date_key.date_hierarchy"
-			          }
-			        },
-			        "fact_internet_sale.due_date_key.year": {
-			          "Target": {
-			            "Entity": "fact_internet_sale.due_date_key.year"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_internet_sale.due_date_key.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_internet_sale.due_date_key.year"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "due_date_hierarchy_key_have_due_year_key"
-			        }
-			      ]
-			    },
-			    "fact_internet_sale_due_date_key_has_date_hierarchy": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Internet_Sales"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_internet_sale.due_date_key": {
-			          "Target": {
-			            "Entity": "fact_internet_sale.due_date_key"
-			          }
-			        },
-			        "fact_internet_sale.due_date_key.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_internet_sale.due_date_key.date_hierarchy"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_internet_sale.due_date_key"
-			            },
-			            "Object": {
-			              "Role": "fact_internet_sale.due_date_key.date_hierarchy"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "due_date_key_have_due_date_hierarchy_key"
-			        }
-			      ]
-			    },
-			    "dim_customer_date_first_purchase_date_hierarchy_has_dim_customer_date_first_purchase_day": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Customer"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_customer.date_first_purchase.date_hierarchy": {
-			          "Target": {
-			            "Entity": "dim_customer.date_first_purchase.date_hierarchy"
-			          }
-			        },
-			        "dim_customer.date_first_purchase.day": {
-			          "Target": {
-			            "Entity": "dim_customer.date_first_purchase.day"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_customer.date_first_purchase.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "dim_customer.date_first_purchase.day"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "date_hierarchy_first_purchase_have_day_first_purchase"
-			        }
-			      ]
-			    },
-			    "dim_customer_date_first_purchase_date_hierarchy_has_dim_customer_date_first_purchase_month": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Customer"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_customer.date_first_purchase.date_hierarchy": {
-			          "Target": {
-			            "Entity": "dim_customer.date_first_purchase.date_hierarchy"
-			          }
-			        },
-			        "dim_customer.date_first_purchase.month": {
-			          "Target": {
-			            "Entity": "dim_customer.date_first_purchase.month"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_customer.date_first_purchase.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "dim_customer.date_first_purchase.month"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "date_hierarchy_first_purchase_have_month_first_purchase"
-			        }
-			      ]
-			    },
-			    "dim_customer_date_first_purchase_date_hierarchy_has_dim_customer_date_first_purchase_quarter": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Customer"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_customer.date_first_purchase.date_hierarchy": {
-			          "Target": {
-			            "Entity": "dim_customer.date_first_purchase.date_hierarchy"
-			          }
-			        },
-			        "dim_customer.date_first_purchase.quarter": {
-			          "Target": {
-			            "Entity": "dim_customer.date_first_purchase.quarter"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_customer.date_first_purchase.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "dim_customer.date_first_purchase.quarter"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "date_hierarchy_first_purchase_have_quarter_first_purchase"
-			        }
-			      ]
-			    },
 			    "dim_customer_date_first_purchase_date_hierarchy_has_dim_customer_date_first_purchase_year": {
 			      "Binding": {
 			        "ConceptualEntity": "Dim_Customer"
@@ -8246,6 +8905,303 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
+			    "parameter_has_entity__measure_map_title": {
+			      "Binding": {
+			        "ConceptualEntity": "Parameter"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "parameter": {
+			          "Target": {
+			            "Entity": "parameter"
+			          }
+			        },
+			        "entity__measure.map_title": {
+			          "Target": {
+			            "Entity": "entity__measure.map_title"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "parameter"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.map_title"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "parameters_have_map_title"
+			        }
+			      ]
+			    },
+			    "parameter_has_entity__measure_top_10_customers_title": {
+			      "Binding": {
+			        "ConceptualEntity": "Parameter"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "parameter": {
+			          "Target": {
+			            "Entity": "parameter"
+			          }
+			        },
+			        "entity__measure.top_10_customers_title": {
+			          "Target": {
+			            "Entity": "entity__measure.top_10_customers_title"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "parameter"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.top_10_customers_title"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "parameters_have_top_10_customers_title"
+			        }
+			      ]
+			    },
+			    "parameter_has_entity__measure_top_n_value": {
+			      "Binding": {
+			        "ConceptualEntity": "Parameter"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "parameter": {
+			          "Target": {
+			            "Entity": "parameter"
+			          }
+			        },
+			        "entity__measure.top_n_value": {
+			          "Target": {
+			            "Entity": "entity__measure.top_n_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "parameter"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.top_n_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "parameters_have_top_n_value"
+			        }
+			      ]
+			    },
+			    "fact_internet_sale_has_entity__measure_top_n_value": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Internet_Sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_internet_sale": {
+			          "Target": {
+			            "Entity": "fact_internet_sale"
+			          }
+			        },
+			        "entity__measure.top_n_value": {
+			          "Target": {
+			            "Entity": "entity__measure.top_n_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_internet_sale"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.top_n_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_internet_sales_have_top_n_value"
+			        }
+			      ]
+			    },
+			    "entity__measure_has_customer_rank": {
+			      "Binding": {
+			        "ConceptualEntity": "_Measures"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__measure": {
+			          "Target": {
+			            "Entity": "entity__measure"
+			          }
+			        },
+			        "entity__measure.customer_rank": {
+			          "Target": {
+			            "Entity": "entity__measure.customer_rank"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__measure"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.customer_rank"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_measures_have_customer_rank"
+			        }
+			      ]
+			    },
+			    "entity__measure_has_product_rank": {
+			      "Binding": {
+			        "ConceptualEntity": "_Measures"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__measure": {
+			          "Target": {
+			            "Entity": "entity__measure"
+			          }
+			        },
+			        "entity__measure.product_rank": {
+			          "Target": {
+			            "Entity": "entity__measure.product_rank"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__measure"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.product_rank"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_measures_have_product_rank"
+			        }
+			      ]
+			    },
+			    "parameter_has_entity__measure_selected_metric_value": {
+			      "Binding": {
+			        "ConceptualEntity": "Parameter"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "parameter": {
+			          "Target": {
+			            "Entity": "parameter"
+			          }
+			        },
+			        "entity__measure.selected_metric_value": {
+			          "Target": {
+			            "Entity": "entity__measure.selected_metric_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "parameter"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.selected_metric_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "parameters_have_selected_metric_value"
+			        }
+			      ]
+			    },
+			    "fact_internet_sale_has_entity__measure_selected_metric_value": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Internet_Sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_internet_sale": {
+			          "Target": {
+			            "Entity": "fact_internet_sale"
+			          }
+			        },
+			        "entity__measure.selected_metric_value": {
+			          "Target": {
+			            "Entity": "entity__measure.selected_metric_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_internet_sale"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.selected_metric_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_internet_sales_have_selected_metric_value"
+			        }
+			      ]
+			    },
+			    "parameter_has_entity__measure_top_10_products_title": {
+			      "Binding": {
+			        "ConceptualEntity": "Parameter"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "parameter": {
+			          "Target": {
+			            "Entity": "parameter"
+			          }
+			        },
+			        "entity__measure.top_10_products_title": {
+			          "Target": {
+			            "Entity": "entity__measure.top_10_products_title"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "parameter"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.top_10_products_title"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "parameters_have_top_10_products_title"
+			        }
+			      ]
+			    },
 			    "parameter_has_parameter": {
 			      "Binding": {
 			        "ConceptualEntity": "Parameter"
@@ -8457,7 +9413,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_internet_sale_has_entity__measure_income": {
+			    "fact_internet_sale_has_entity__measure_sales_vs_budget": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_Internet_Sales"
 			      },
@@ -8468,9 +9424,9 @@ cultureInfo en-US
 			            "Entity": "fact_internet_sale"
 			          }
 			        },
-			        "entity__measure.income": {
+			        "entity__measure.sales_vs_budget": {
 			          "Target": {
-			            "Entity": "entity__measure.income"
+			            "Entity": "entity__measure.sales_vs_budget"
 			          }
 			        }
 			      },
@@ -8481,16 +9437,16 @@ cultureInfo en-US
 			              "Role": "fact_internet_sale"
 			            },
 			            "Object": {
-			              "Role": "entity__measure.income"
+			              "Role": "entity__measure.sales_vs_budget"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "fact_internet_sales_have_income"
+			          "ID": "fact_internet_sales_have_sales_vs_budget"
 			        }
 			      ]
 			    },
-			    "budget_has_entity__measure_income": {
+			    "budget_has_entity__measure_sales_vs_budget": {
 			      "Binding": {
 			        "ConceptualEntity": "Budget"
 			      },
@@ -8501,9 +9457,9 @@ cultureInfo en-US
 			            "Entity": "budget"
 			          }
 			        },
-			        "entity__measure.income": {
+			        "entity__measure.sales_vs_budget": {
 			          "Target": {
-			            "Entity": "entity__measure.income"
+			            "Entity": "entity__measure.sales_vs_budget"
 			          }
 			        }
 			      },
@@ -8514,12 +9470,12 @@ cultureInfo en-US
 			              "Role": "budget"
 			            },
 			            "Object": {
-			              "Role": "entity__measure.income"
+			              "Role": "entity__measure.sales_vs_budget"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "budgets_have_income"
+			          "ID": "budgets_have_sales_vs_budget"
 			        }
 			      ]
 			    },
@@ -8820,7 +9776,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "dim_product_has_sub_catergory": {
+			    "dim_product_has_subcatergory": {
 			      "Binding": {
 			        "ConceptualEntity": "Dim_Products"
 			      },
@@ -8831,9 +9787,9 @@ cultureInfo en-US
 			            "Entity": "dim_product"
 			          }
 			        },
-			        "dim_product.sub_catergory": {
+			        "dim_product.subcatergory": {
 			          "Target": {
-			            "Entity": "dim_product.sub_catergory"
+			            "Entity": "dim_product.subcatergory"
 			          }
 			        }
 			      },
@@ -8844,12 +9800,12 @@ cultureInfo en-US
 			              "Role": "dim_product"
 			            },
 			            "Object": {
-			              "Role": "dim_product.sub_catergory"
+			              "Role": "dim_product.subcatergory"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "dim_products_have_sub_catergories"
+			          "ID": "dim_products_have_subcatergories"
 			        }
 			      ]
 			    },
@@ -9933,6 +10889,171 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.9,
 			          "ID": "fact_internet_sales_are_shipped_on_ship_dates"
+			        }
+			      ]
+			    },
+			    "dim_customer_date_first_purchase_date_hierarchy_has_dim_customer_date_first_purchase_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Customer"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_customer.date_first_purchase.date_hierarchy": {
+			          "Target": {
+			            "Entity": "dim_customer.date_first_purchase.date_hierarchy"
+			          }
+			        },
+			        "dim_customer.date_first_purchase.quarter": {
+			          "Target": {
+			            "Entity": "dim_customer.date_first_purchase.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_customer.date_first_purchase.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "dim_customer.date_first_purchase.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchy_first_purchase_have_quarter_first_purchase"
+			        }
+			      ]
+			    },
+			    "dim_customer_date_first_purchase_date_hierarchy_has_dim_customer_date_first_purchase_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Customer"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_customer.date_first_purchase.date_hierarchy": {
+			          "Target": {
+			            "Entity": "dim_customer.date_first_purchase.date_hierarchy"
+			          }
+			        },
+			        "dim_customer.date_first_purchase.month": {
+			          "Target": {
+			            "Entity": "dim_customer.date_first_purchase.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_customer.date_first_purchase.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "dim_customer.date_first_purchase.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchy_first_purchase_have_month_first_purchase"
+			        }
+			      ]
+			    },
+			    "dim_customer_date_first_purchase_date_hierarchy_has_dim_customer_date_first_purchase_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Customer"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_customer.date_first_purchase.date_hierarchy": {
+			          "Target": {
+			            "Entity": "dim_customer.date_first_purchase.date_hierarchy"
+			          }
+			        },
+			        "dim_customer.date_first_purchase.day": {
+			          "Target": {
+			            "Entity": "dim_customer.date_first_purchase.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_customer.date_first_purchase.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "dim_customer.date_first_purchase.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchy_first_purchase_have_day_first_purchase"
+			        }
+			      ]
+			    },
+			    "fact_internet_sale_due_date_key_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Internet_Sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_internet_sale.due_date_key": {
+			          "Target": {
+			            "Entity": "fact_internet_sale.due_date_key"
+			          }
+			        },
+			        "fact_internet_sale.due_date_key.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_internet_sale.due_date_key.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_internet_sale.due_date_key"
+			            },
+			            "Object": {
+			              "Role": "fact_internet_sale.due_date_key.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "due_date_key_have_due_date_hierarchy_key"
+			        }
+			      ]
+			    },
+			    "fact_internet_sale_due_date_key_date_hierarchy_has_fact_internet_sale_due_date_key_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Internet_Sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_internet_sale.due_date_key.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_internet_sale.due_date_key.date_hierarchy"
+			          }
+			        },
+			        "fact_internet_sale.due_date_key.year": {
+			          "Target": {
+			            "Entity": "fact_internet_sale.due_date_key.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_internet_sale.due_date_key.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_internet_sale.due_date_key.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "due_date_hierarchy_key_have_due_year_key"
 			        }
 			      ]
 			    },

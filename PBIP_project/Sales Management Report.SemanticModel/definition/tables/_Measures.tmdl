@@ -3,24 +3,28 @@ table _Measures
 
 	measure 'Total Budget' = SUM(Budget[Budget])
 		formatString: 0
+		displayFolder: Sales
 		lineageTag: a014e6ee-00d2-4de2-98bf-1d2346af47da
 
 	measure 'Total Sales Value' = SUM(Fact_Internet_Sales[SalesAmount])
+		formatString: #,0.00
+		displayFolder: Sales
 		lineageTag: c98c2e45-eb35-43b2-8315-2549453a8c83
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
-	measure Income = [Total Sales Value] - [Total Budget]
+	measure 'Sales vs Budget' = [Total Sales Value] - [Total Budget]
+		displayFolder: Sales
 		lineageTag: 003286d6-be00-4ab6-8cf4-49b592f13e39
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure 'Number of Sales' = DISTINCTCOUNT(Fact_Internet_Sales[SalesOrderNumber])
 		formatString: #,0
+		displayFolder: Sales
 		lineageTag: fec47e7c-1d63-4c02-a3cf-4ac254d32a18
 
 	measure 'Number of Customers' = DISTINCTCOUNT(Fact_Internet_Sales[CustomerKey])
 		formatString: 0
+		displayFolder: Cusotmers
 		lineageTag: d6f88433-d8a3-4e2f-b344-fff5bba0719e
 
 	measure 'Donut chart title' =
@@ -28,8 +32,9 @@ table _Measures
 			IF (
 			    SELECTEDVALUE ( Parameter[Parameter Order] ) = 1,
 			    "Sales Value by Product Category",
-			    "Sales Quantity by Product Category"
+			    "Number of Sales by Product Category"
 			)
+		displayFolder: Titles
 		lineageTag: 41f9c9d2-160c-42c7-a490-cf185b5e096f
 
 	measure 'Gradient value' =
@@ -40,9 +45,85 @@ table _Measures
 			    1, [Total Sales Value],
 			    [Total Sales Value]
 			)
+		displayFolder: Other
 		lineageTag: d1fdd3a3-7c6c-4c7e-9952-def5843f6169
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'top 10 products Title' =
+			
+			IF(
+			    SELECTEDVALUE(Parameter[Parameter Order]) = 1,
+			    "Top 10 Products by Sales Value",
+			    "Top 10 Products by Number of Sales"
+			)
+		displayFolder: Titles
+		lineageTag: 14b4a386-f50d-46e8-8902-f63afde049cc
+
+	measure 'Selected Metric Value' =
+			
+			SWITCH(
+			    SELECTEDVALUE( Parameter[Parameter Order] ),
+			    0, [Number of Sales],
+			    1, [Total Sales Value]
+			)
+		displayFolder: Other
+		lineageTag: 1e7850b4-50a0-43cb-9d2d-5396bb18430f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Product Rank' =
+			
+			RANKX(
+			    ALLSELECTED( Dim_Products[Product Name] ),
+			    [Selected Metric Value],
+			    ,
+			    DESC,
+			    Dense
+			)
+		formatString: 0
+		displayFolder: Other
+		lineageTag: 62cf1a51-dcfd-42e8-acfc-eaedd0654810
+
+	measure 'Customer Rank' =
+			
+			RANKX(
+			    ALLSELECTED( Dim_Customer[CustomerKey] ),
+			    [Selected Metric Value] * 1000000 + [Total Sales Value],
+			    ,
+			    DESC,
+			    Skip
+			)
+		formatString: 0
+		displayFolder: Other
+		lineageTag: 4b1a9122-bfd7-47c1-8058-5849687ba995
+
+	measure 'Top N Value' =
+			
+			[Selected Metric Value] * 1000000000 + [Total Sales Value]
+		formatString: 0
+		displayFolder: Other
+		lineageTag: 7ee9f6b5-611d-46fd-ad05-93f8bdfeb956
+
+	measure 'Top 10 Customers title' =
+			
+			IF(
+			    SELECTEDVALUE(Parameter[Parameter Order]) = 0,
+			    "Top 10 Cutstomers by Number of Sales",
+			    "Top 10 Customers by Sales Value"
+			)
+		displayFolder: Titles
+		lineageTag: d0d27b2b-c4d1-490c-8aef-741454f2e8bc
+
+	measure 'Map title' =
+			
+			IF(
+			    SELECTEDVALUE(Parameter[Parameter Order]) = 0,
+			    "Number of Sales by Customer City",
+			    "Sales Value by Customer City"
+			)
+		displayFolder: Titles
+		lineageTag: c9b66443-db6b-40d0-90b5-075c33225cfb
 
 	partition _Measures = m
 		mode: import

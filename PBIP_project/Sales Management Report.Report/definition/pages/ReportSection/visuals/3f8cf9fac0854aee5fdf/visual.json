@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
-  "name": "685b6725fe2853bdac32",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "3f8cf9fac0854aee5fdf",
   "position": {
-    "x": 315,
-    "y": 555,
-    "z": 2000,
-    "height": 512.5,
-    "width": 717.5,
-    "tabOrder": 2000
+    "x": 1078.8888888888889,
+    "y": 218.88888888888889,
+    "z": 18000,
+    "height": 436.66666666666663,
+    "width": 827.77777777777771,
+    "tabOrder": 18000
   },
   "visual": {
     "visualType": "lineChart",
@@ -23,11 +23,11 @@
                       "Entity": "Dim_Calendar"
                     }
                   },
-                  "Property": "Month_short"
+                  "Property": "Year_Month_Short"
                 }
               },
-              "queryRef": "Dim_Calendar.Month_short",
-              "nativeQueryRef": "Month_short",
+              "queryRef": "Dim_Calendar.Year_Month_Short",
+              "nativeQueryRef": "Year_Month_Short",
               "active": true
             }
           ]
@@ -36,42 +36,20 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Fact_Internet_Sales"
-                        }
-                      },
-                      "Property": "CustomerKey"
+                    "SourceRef": {
+                      "Entity": "_Measures"
                     }
                   },
-                  "Function": 5
+                  "Property": "Number of Sales"
                 }
               },
-              "queryRef": "CountNonNull(Fact_Internet_Sales.CustomerKey)",
-              "nativeQueryRef": "Count of CustomerKey"
+              "queryRef": "_Measures.Number of Sales",
+              "nativeQueryRef": "Number of Sales"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Dim_Calendar"
-                  }
-                },
-                "Property": "Month_short"
-              }
-            },
-            "direction": "Ascending"
-          }
-        ]
       }
     },
     "objects": {
@@ -150,6 +128,27 @@
                   "Value": "true"
                 }
               }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1000D"
+                }
+              }
+            },
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "1L"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
             }
           }
         }
@@ -217,6 +216,13 @@
                   }
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
             }
           }
         }
@@ -227,7 +233,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -259,7 +265,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -312,6 +318,19 @@
             }
           }
         }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
@@ -319,7 +338,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "a811aa094827edd11441",
+        "name": "f1c95cc4030ddd1562fa",
         "field": {
           "Column": {
             "Expression": {
@@ -327,26 +346,21 @@
                 "Entity": "Dim_Calendar"
               }
             },
-            "Property": "Month_short"
+            "Property": "Year_Month_Short"
           }
         },
         "type": "Categorical"
       },
       {
-        "name": "fa64552a31d0a93cc4b3",
+        "name": "ca7faa55ab65c1a97ef7",
         "field": {
-          "Aggregation": {
+          "Measure": {
             "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Fact_Internet_Sales"
-                  }
-                },
-                "Property": "CustomerKey"
+              "SourceRef": {
+                "Entity": "_Measures"
               }
             },
-            "Function": 5
+            "Property": "Number of Sales"
           }
         },
         "type": "Advanced"

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
-  "name": "1a41152fc3874a2fe4a7",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b507cd162cdb288a3a79",
   "position": {
-    "x": 0,
-    "y": 477.5,
-    "z": 6000,
-    "height": 77.5,
-    "width": 302.5,
-    "tabOrder": 6000
+    "x": 6.3636363636363633,
+    "y": 570.90909090909088,
+    "z": 9000,
+    "height": 92.72727272727272,
+    "width": 249.99999999999997,
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "slicer",
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Customer"
+                      "Entity": "Dim_Products"
                     }
                   },
-                  "Property": "Customer City"
+                  "Property": "Product Name"
                 }
               },
-              "queryRef": "Dim_Customer.Customer City",
-              "nativeQueryRef": "Customer City",
+              "queryRef": "Dim_Products.Product Name",
+              "nativeQueryRef": "Product Name",
               "active": true
             }
           ]
@@ -54,7 +54,7 @@
             "orientation": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "1D"
                 }
               }
             }
@@ -64,17 +64,17 @@
       "header": [
         {
           "properties": {
-            "textSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            },
             "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }
@@ -116,19 +116,6 @@
             }
           }
         }
-      ],
-      "selection": [
-        {
-          "properties": {
-            "singleSelect": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
       ]
     },
     "visualContainerObjects": {
@@ -142,10 +129,10 @@
                 }
               }
             },
-            "text": {
+            "titleWrap": {
               "expr": {
                 "Literal": {
-                  "Value": "'Customer City'"
+                  "Value": "true"
                 }
               }
             },
@@ -156,10 +143,10 @@
                 }
               }
             },
-            "bold": {
+            "text": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "'Product Name'"
                 }
               }
             },
@@ -174,6 +161,13 @@
                   }
                 }
               }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
             }
           }
         }
@@ -185,6 +179,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

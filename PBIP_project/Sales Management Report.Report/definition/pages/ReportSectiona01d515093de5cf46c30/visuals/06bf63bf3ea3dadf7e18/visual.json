@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
-  "name": "d632040cff20652e2d4e",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "06bf63bf3ea3dadf7e18",
   "position": {
-    "x": 0,
-    "y": 0,
-    "z": 4000,
-    "height": 1080.2502004811547,
-    "width": 303.01202886928627,
-    "tabOrder": 5000
+    "x": 14,
+    "y": 326,
+    "z": 13000,
+    "height": 34,
+    "width": 235,
+    "tabOrder": 13000
   },
   "visual": {
     "visualType": "shape",
@@ -18,14 +18,7 @@
             "tileShape": {
               "expr": {
                 "Literal": {
-                  "Value": "'tabRoundTopCorners'"
-                }
-              }
-            },
-            "tabRoundCornerTop": {
-              "expr": {
-                "Literal": {
-                  "Value": "5L"
+                  "Value": "'line'"
                 }
               }
             }
@@ -41,26 +34,20 @@
                   "Value": "0L"
                 }
               }
-            },
-            "angle": {
-              "expr": {
-                "Literal": {
-                  "Value": "90L"
-                }
-              }
             }
           }
         }
       ],
-      "fill": [
+      "outline": [
         {
           "properties": {
-            "fillColor": {
+            "lineColor": {
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#3D7923'"
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": -0.1
                     }
                   }
                 }

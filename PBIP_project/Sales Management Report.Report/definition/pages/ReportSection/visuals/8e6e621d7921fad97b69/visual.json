@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "8e6e621d7921fad97b69",
   "position": {
-    "x": 315,
-    "y": 65,
-    "z": 9000,
-    "height": 138.75,
-    "width": 1592.5,
+    "x": 265.43838529302565,
+    "y": 64.977104733188568,
+    "z": 10000,
+    "height": 138.2491590067842,
+    "width": 1641.0175174105284,
     "tabOrder": 8000
   },
   "visual": {
@@ -51,11 +51,11 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Income"
+                  "Property": "Sales vs Budget"
                 }
               },
               "queryRef": "_Measures.Income",
-              "nativeQueryRef": "Income"
+              "nativeQueryRef": "Sales vs Budget"
             }
           ]
         }

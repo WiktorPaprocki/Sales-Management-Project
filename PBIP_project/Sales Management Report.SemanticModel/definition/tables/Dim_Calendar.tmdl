@@ -33,6 +33,7 @@ table Dim_Calendar
 	column Year_Month = Dim_Calendar[Year] & " " & Dim_Calendar[Month_name]
 		lineageTag: 96f9d41f-2077-43af-adeb-7562c359c8b1
 		summarizeBy: none
+		sortByColumn: Year_month_sort
 
 		annotation SummarizationSetBy = Automatic
 
