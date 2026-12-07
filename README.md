@@ -41,11 +41,11 @@ The finished report has two pages:
 
 ### 1. Sales Overview
 ![Sales Overview (by Number of Sales)](https://github.com/user-attachments/assets/3d5f2050-6803-40fd-a083-5f2ccf4a56a7)
-![Sales Overview (by Sales Value)](<img width="1927" height="1087" alt="Sales Report Project page1_2" src="https://github.com/user-attachments/assets/373573c5-9e6e-41f9-af0f-951b33e296e0" />)
+![Sales Overview (by Sales Value)](https://github.com/user-attachments/assets/373573c5-9e6e-41f9-af0f-951b33e296e0)
 
 ### 2. Customer Details
 ![Customer Details (by Number of Sales)](https://github.com/user-attachments/assets/8315914c-e907-4b59-ba75-539f31ff3d08)
-![Customer Details (by Sales Value)](<img width="1927" height="1087" alt="Sales Report Project page2_2" src="https://github.com/user-attachments/assets/d32f626f-8f40-412c-8fe3-b19f696be57a" />)
+![Customer Details (by Sales Value)](https://github.com/user-attachments/assets/d32f626f-8f40-412c-8fe3-b19f696be57a)
 
 Highlights:
 - Field parameter to switch charts between Number of Sales and Total Sales Value
