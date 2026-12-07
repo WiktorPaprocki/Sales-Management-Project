@@ -8,7 +8,7 @@ SQL Server (SSMS), Power BI, Power Query, DAX, Excel, Git, Bash
 ## Database
 - Source: [AdventureWorks sample databases](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15&tabs=ssms)
 - Database used in the project: `AdventureWorksDW2022.bak`
-- The original file is too large for GitHub, so a lightweight version is uploaded here: [link to file](LINK)
+- Uploaded lightweiht version of database because of too big size of the original database file.
 
 ## Business Request & User Stories
 The business request was an executive sales report for sales managers.
@@ -49,8 +49,12 @@ The finished report has two pages:
 
 Highlights:
 - Field parameter to switch charts between Number of Sales and Total Sales Value
-- Top 10 customers chart that responds to the selected metric
+- Top 10 customers and top 10 products charts that respond to the selected metric
+- Sales vs budget comparison over time
 - Slicers for date, city, product, category and subcategory
+
+## Data Refresh
+The report is designed to refresh once a day (user story 1). After publishing to Power BI Service, a scheduled refresh can be configured with an on-premises data gateway, because the data comes from a local SQL Server and an Excel budget file.
 
 ## Key Insights
 
@@ -66,5 +70,5 @@ Highlights:
 
 **Customers**
 - **The customer base is broad, not concentrated.** There are 17.4K customers and 21.3K orders (about 1.2 orders per customer), with average revenue of roughly 940 per customer. The top 10 customers by sales value (9.6K-11.5K each, led by Jordan Turner at 11.5K) together make up only about 0.6% of total sales value.
-- **Frequent buyers are not the biggest spenders.** None of the top 10 customers by number of sales (24-27 purchases, led by Fernando Barnes) appear in the top 10 by sales value. The most frequent buyers mostly purchase low-priced items.
+- **Frequent buyers are not the biggest spenders.** None of the top 10 customers by number of sales (24-27 purchases, led by Fernando Barnes) appear in the top 10 by sales value.
 - **Sales are geographically concentrated** in the US (West Coast and East) and Western Europe, with a few isolated locations in Australia and the Indian Ocean.
