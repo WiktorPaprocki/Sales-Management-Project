@@ -25,9 +25,9 @@ Based on this request, the following user stories were defined to ensure that th
 Files: [SQL Data Exploration.sql](SQL%20Data%20Exploration.sql), [SQL table queries.sql](SQL%20table%20queries.sql)
 
 The following tables were extracted with SQL to build the data model:
-- `dim_product`
-- `dim_customer`
-- `fact_internet_sales`
+- `Dim_Product`
+- `Dim_Customer`
+- `Fact_Internet_Sales`
 
 Sales budgets were provided in Excel and connected to the data model at a later stage.
 I also explored the data and made a preliminary analysis in MS SQL Server.
