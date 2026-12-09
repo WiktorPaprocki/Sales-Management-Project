@@ -25,14 +25,14 @@
                           "Entity": "Dim_Calendar"
                         }
                       },
-                      "Hierarchy": "Date Hierarchy"
+                      "Hierarchy": "Year Hierarchy"
                     }
                   },
                   "Level": "Year"
                 }
               },
-              "queryRef": "Dim_Calendar.Date Hierarchy.Year",
-              "nativeQueryRef": "Date Hierarchy Year",
+              "queryRef": "Dim_Calendar.Year Hierarchy.Year",
+              "nativeQueryRef": "Year Hierarchy Year",
               "active": true
             },
             {
@@ -45,15 +45,15 @@
                           "Entity": "Dim_Calendar"
                         }
                       },
-                      "Hierarchy": "Date Hierarchy"
+                      "Hierarchy": "Year Hierarchy"
                     }
                   },
                   "Level": "Quarter"
                 }
               },
-              "queryRef": "Dim_Calendar.Date Hierarchy.Quarter",
-              "nativeQueryRef": "Date Hierarchy Quarter",
-              "active": true
+              "queryRef": "Dim_Calendar.Year Hierarchy.Quarter",
+              "nativeQueryRef": "Year Hierarchy Quarter",
+              "active": false
             },
             {
               "field": {
@@ -65,85 +65,40 @@
                           "Entity": "Dim_Calendar"
                         }
                       },
-                      "Hierarchy": "Date Hierarchy"
+                      "Hierarchy": "Year Hierarchy"
                     }
                   },
-                  "Level": "Month"
+                  "Level": "Month_name"
                 }
               },
-              "queryRef": "Dim_Calendar.Date Hierarchy.Month",
-              "nativeQueryRef": "Date Hierarchy Month",
+              "queryRef": "Dim_Calendar.Year Hierarchy.Month_name",
+              "nativeQueryRef": "Year Hierarchy Month_name",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim_Calendar"
+                        }
+                      },
+                      "Hierarchy": "Year Hierarchy"
+                    }
+                  },
+                  "Level": "Day"
+                }
+              },
+              "queryRef": "Dim_Calendar.Year Hierarchy.Day",
+              "nativeQueryRef": "Year Hierarchy Day",
               "active": false
             }
           ]
         }
       }
     },
-    "expansionStates": [
-      {
-        "roles": [
-          "Values"
-        ],
-        "levels": [
-          {
-            "queryRefs": [
-              "Dim_Calendar.Date Hierarchy.Year"
-            ],
-            "isCollapsed": true,
-            "identityKeys": [
-              {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Dim_Calendar"
-                    }
-                  },
-                  "Property": "Year"
-                }
-              }
-            ],
-            "isPinned": true
-          },
-          {
-            "queryRefs": [
-              "Dim_Calendar.Date Hierarchy.Quarter"
-            ],
-            "isCollapsed": true,
-            "isPinned": true
-          },
-          {
-            "queryRefs": [
-              "Dim_Calendar.Date Hierarchy.Month"
-            ],
-            "isCollapsed": true
-          }
-        ],
-        "root": {
-          "children": [
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "2022L"
-                  }
-                }
-              ],
-              "isToggled": true
-            },
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "2021L"
-                  }
-                }
-              ],
-              "isToggled": true
-            }
-          ]
-        }
-      }
-    ],
     "objects": {
       "data": [
         {
@@ -217,7 +172,7 @@
                                       "Entity": "Dim_Calendar"
                                     }
                                   },
-                                  "Hierarchy": "Date Hierarchy"
+                                  "Hierarchy": "Year Hierarchy"
                                 }
                               },
                               "Level": "Year"

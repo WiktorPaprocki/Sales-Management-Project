@@ -23,12 +23,27 @@
                       "Entity": "Dim_Calendar"
                     }
                   },
-                  "Property": "Year_Month_Short"
+                  "Property": "Year_month"
                 }
               },
-              "queryRef": "Dim_Calendar.Year_Month_Short",
-              "nativeQueryRef": "Year_Month_Short",
+              "queryRef": "Dim_Calendar.Year_month",
+              "nativeQueryRef": "Year_month",
               "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Calendar"
+                    }
+                  },
+                  "Property": "Day"
+                }
+              },
+              "queryRef": "Dim_Calendar.Day",
+              "nativeQueryRef": "Day",
+              "active": false
             }
           ]
         },
@@ -132,14 +147,14 @@
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "1000D"
+                  "Value": "0D"
                 }
               }
             },
             "labelPrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "1L"
+                  "Value": "0L"
                 }
               }
             },
@@ -337,20 +352,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "f1c95cc4030ddd1562fa",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Dim_Calendar"
-              }
-            },
-            "Property": "Year_Month_Short"
-          }
-        },
-        "type": "Categorical"
-      },
       {
         "name": "ca7faa55ab65c1a97ef7",
         "field": {

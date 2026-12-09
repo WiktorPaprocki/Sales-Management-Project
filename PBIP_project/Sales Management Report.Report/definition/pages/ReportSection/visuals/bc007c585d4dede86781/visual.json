@@ -467,20 +467,6 @@
           }
         },
         "type": "Categorical"
-      },
-      {
-        "name": "6efcf4dd7a97dfa5e7a8",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Number of Sales"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }
