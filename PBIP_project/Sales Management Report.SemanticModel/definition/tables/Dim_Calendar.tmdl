@@ -2,7 +2,7 @@ table Dim_Calendar
 	lineageTag: 24443d9d-60c8-41c5-b5c9-df11d3f0da07
 
 	column Date
-		formatString: Short Date
+		formatString: General Date
 		lineageTag: b4307cc3-76fd-48dc-aa68-75a655611b88
 		summarizeBy: none
 		isNameInferred
@@ -10,77 +10,103 @@ table Dim_Calendar
 
 		annotation SummarizationSetBy = Automatic
 
-	column Year = YEAR(Dim_Calendar[Date])
+	column Year
 		formatString: 0
-		lineageTag: 16ca2330-78fe-407d-befb-7004873541cc
+		lineageTag: f95e7875-79a3-47a4-aff2-c2d3fb029039
 		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Month = MONTH(Dim_Calendar[Date])
+	column Month
 		formatString: 0
-		lineageTag: 407d506b-271e-429e-b366-89e02308d0d1
+		lineageTag: 9833cf86-2401-49c8-9323-f70eec41a9c9
 		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Month_name = FORMAT(Dim_Calendar[Date], "MMMM")
-		lineageTag: 18d02bb3-7622-4e5e-a14d-27eb8087206a
+	column Day
+		formatString: 0
+		lineageTag: 26c6d96e-ef2b-4426-8d46-2bce51b9dc08
 		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Day]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Year_Month = Dim_Calendar[Year] & " " & Dim_Calendar[Month_name]
-		lineageTag: 96f9d41f-2077-43af-adeb-7562c359c8b1
+	column Month_name
+		lineageTag: 55d0a6d1-6cd3-4e8e-8c5e-bdfa054b958e
 		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month_name]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_month
+		lineageTag: 6a563a21-7989-4d8f-a0b1-f09323f59a6f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year_month]
 		sortByColumn: Year_month_sort
 
 		annotation SummarizationSetBy = Automatic
 
-	column Year_Month_Short = Dim_Calendar[Year] & " " & FORMAT(Dim_Calendar[Date], "MMM")
-		lineageTag: a31d3d73-dbc6-45c1-8d4d-06f23a6e1275
+	column Year_month_sort
+		lineageTag: 979456c5-59ca-4939-85a8-16d41f0c33a5
 		summarizeBy: none
-		sortByColumn: Year_month_sort
+		isNameInferred
+		sourceColumn: [Year_month_sort]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Year_month_sort = Dim_Calendar[Year] & FORMAT(Dim_Calendar[Date], "MM")
-		lineageTag: 6ca7f9ae-d39c-48f3-a33d-381460f086dd
+	column Quarter
+		lineageTag: 0a83b546-b25b-451d-88dc-c545a31d3914
 		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Quarter]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Quarter = "Qtr " & QUARTER(Dim_Calendar[Date])
-		lineageTag: 4cba3744-70c2-4e7e-a4fa-8ffa300dff54
-		summarizeBy: none
-
-		annotation SummarizationSetBy = Automatic
-
-	column Month_short = FORMAT(Dim_Calendar[Date], "MMM")
-		lineageTag: 2c408b04-b6d7-44ed-a833-66d724330d20
-		summarizeBy: none
-		sortByColumn: Month
-
-		annotation SummarizationSetBy = Automatic
-
-	hierarchy 'Date Hierarchy'
-		lineageTag: f99549db-dcd7-4eb3-9e5c-ee2cb1ccd456
+	hierarchy 'Year Hierarchy'
+		lineageTag: f8b7aa01-aa9d-4b75-b0b3-b8014a3960e1
 
 		level Year
-			lineageTag: d4bc6b9d-62de-42aa-bdac-857ff89d681a
+			lineageTag: f0771a49-e9d7-4561-bbe8-b21f70d54118
 			column: Year
 
 		level Quarter
-			lineageTag: 8e0e4009-5c79-463b-8ca5-1b12f0f6bbb0
+			lineageTag: 8c0d6cc8-aa48-4f6d-822f-92280d383c37
 			column: Quarter
 
-		level Month
-			lineageTag: 0a43826b-ad8f-4d0e-b97c-4774ad6326ce
-			column: Month
+		level Month_name
+			lineageTag: 58345a8b-4545-48fd-b399-4564ead69418
+			column: Month_name
+
+		level Day
+			lineageTag: 0fdaad92-854b-4db8-a515-1df08163ca37
+			column: Day
 
 	partition Dim_Calendar = calculated
 		mode: import
-		source = CALENDAR(MIN(Fact_Internet_Sales[OrderDateKey]), MAX(Fact_Internet_Sales[OrderDateKey]))
+		source = ```
+				
+				ADDCOLUMNS(
+				    CALENDAR(
+				        MIN(Fact_Internet_Sales[OrderDateKey]), 
+				        MAX(Fact_Internet_Sales[OrderDateKey])
+				    ),
+				    "Year",  YEAR([Date]),
+				    "Month", MONTH([Date]),
+				    "Day", DAY([Date]),
+				    "Month_name", FORMAT([Date], "MMMM"),
+				    "Year_month", FORMAT([Date], "YYYY MMM"),
+				    "Year_month_sort", FORMAT([Date], "YYYYMM"),
+				    "Quarter", "Qtr" & QUARTER([Date])
+				)
+				```
 
 	annotation PBI_Id = eda9e19bb4d542549fbf14778c73346d
 

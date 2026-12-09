@@ -18,6 +18,14 @@ relationship 1224edbc-a1ea-4167-91e3-951603adc92a
 	fromColumn: Fact_Internet_Sales.ShipDate
 	toColumn: LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b.Date
 
+relationship 6c033c0f-178d-cd61-50ba-660b6e2b6678
+	fromColumn: Fact_Internet_Sales.CustomerKey
+	toColumn: Dim_Customer.CustomerKey
+
+relationship b70cf0d1-dace-c27d-76eb-d89b80d060d0
+	fromColumn: Fact_Internet_Sales.ProductKey
+	toColumn: Dim_Products.ProductKey
+
 relationship 631db521-9333-c297-9551-d64907803e87
 	crossFilteringBehavior: bothDirections
 	fromCardinality: one
@@ -27,12 +35,4 @@ relationship 631db521-9333-c297-9551-d64907803e87
 relationship 08d658b6-9a0d-9b3e-1513-2cceaefbc9d3
 	fromColumn: Fact_Internet_Sales.OrderDateKey
 	toColumn: Dim_Calendar.Date
-
-relationship 6c033c0f-178d-cd61-50ba-660b6e2b6678
-	fromColumn: Fact_Internet_Sales.CustomerKey
-	toColumn: Dim_Customer.CustomerKey
-
-relationship b70cf0d1-dace-c27d-76eb-d89b80d060d0
-	fromColumn: Fact_Internet_Sales.ProductKey
-	toColumn: Dim_Products.ProductKey
 

@@ -23,11 +23,11 @@
                       "Entity": "Dim_Calendar"
                     }
                   },
-                  "Property": "Year_Month_Short"
+                  "Property": "Year_month"
                 }
               },
-              "queryRef": "Dim_Calendar.Year_Month_Short",
-              "nativeQueryRef": "Year_Month_Short",
+              "queryRef": "Dim_Calendar.Year_month",
+              "nativeQueryRef": "Year_month",
               "active": true
             }
           ]
@@ -71,13 +71,13 @@
         "sort": [
           {
             "field": {
-              "Column": {
+              "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Dim_Calendar"
+                    "Entity": "_Measures"
                   }
                 },
-                "Property": "Year_Month_Short"
+                "Property": "Total Sales Value"
               }
             },
             "direction": "Ascending"
@@ -114,6 +114,18 @@
               "expr": {
                 "Literal": {
                   "Value": "2D"
+                }
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": -0.1
+                    }
+                  }
                 }
               }
             }
@@ -359,20 +371,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "45f5facfaabd0475b87e",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Dim_Calendar"
-              }
-            },
-            "Property": "Year_Month_Short"
-          }
-        },
-        "type": "Categorical"
-      },
       {
         "name": "a6b5585502b31508c245",
         "field": {

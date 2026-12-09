@@ -125,6 +125,16 @@ table _Measures
 		displayFolder: Titles
 		lineageTag: c9b66443-db6b-40d0-90b5-075c33225cfb
 
+	measure 'Donut chart title center' =
+			
+			IF (
+			    SELECTEDVALUE ( Parameter[Parameter Order] ) = 1,
+			    "Total Sales Value",
+			    "Total Number of Sales"
+			)
+		displayFolder: Titles
+		lineageTag: f4677e03-de30-45cb-a035-312976d5b59a
+
 	partition _Measures = m
 		mode: import
 		source =
