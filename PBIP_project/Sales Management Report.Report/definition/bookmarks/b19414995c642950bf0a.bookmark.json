@@ -380,7 +380,7 @@
                     "Measure": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "Budget"
+                          "Entity": "fact_budget"
                         }
                       },
                       "Property": "Budget_Amount"

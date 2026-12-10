@@ -1,0 +1,84 @@
+/// Budget fact for 2022, one row per month x customer city x product. Loaded from fact_budget.csv; total 16,170,000.
+table fact_budget
+	lineageTag: 2298fe25-bf65-4d16-8f44-5b6afc298768
+
+	/// First day of the budget month (2022). Relationship to dim_calendar[date].
+	column budget_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: ed517a2e-9278-4420-8aca-246dbf84d220
+		summarizeBy: none
+		sourceColumn: budget_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// City the budget row is allocated to. Foreign key to dim_customer_city[customer_city].
+	column customer_city
+		dataType: string
+		lineageTag: 4afa446a-97f2-4975-82db-acaabbade6ca
+		summarizeBy: none
+		sourceColumn: customer_city
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Foreign key to dim_product[product_key].
+	column product_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 5977ae3d-48a3-440a-a448-856385d458b0
+		summarizeBy: none
+		sourceColumn: product_key
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Product name copied from the budget file. Do not use in visuals; use dim_product[product_name].
+	column product_name
+		dataType: string
+		lineageTag: da52eed2-2a3c-44f2-b35f-9f526bb63c80
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Subcategory copied from the budget file. Do not use in visuals; use dim_product.
+	column product_subcategory
+		dataType: string
+		lineageTag: 37e6b7f4-f6b5-493f-9b39-3619e2509188
+		summarizeBy: none
+		sourceColumn: product_subcategory
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Category copied from the budget file. Do not use in visuals; use dim_product.
+	column product_category
+		dataType: string
+		lineageTag: f0fd65fa-6de7-4de9-b29d-33b3b221b12b
+		summarizeBy: none
+		sourceColumn: product_category
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Budget for one month, city and product. Aggregated by the measure Total Budget.
+	column budget_amount
+		dataType: int64
+		formatString: 0
+		lineageTag: 86dea066-e6b4-44c2-84ac-0bfb96d1d3e6
+		summarizeBy: sum
+		sourceColumn: budget_amount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_budget = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("C:\Users\wikto\OneDrive\Pulpit\Wiktor\Praca\Git\Projects\Sales-Management-Project\fact_budget.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"budget_date", type date}, {"customer_city", type text}, {"product_key", Int64.Type}, {"product_name", type text}, {"product_subcategory", type text}, {"product_category", type text}, {"budget_amount", Int64.Type}}, "en-US")
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

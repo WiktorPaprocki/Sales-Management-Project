@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "515512c5053afe731e63",
+  "name": "c04ad5a4188ca4abd1dd",
   "position": {
     "x": 6.3636363636363633,
-    "y": 663.63636363636363,
-    "z": 8000,
+    "y": 756.36363636363626,
+    "z": 14002,
     "height": 92.72727272727272,
-    "width": 249.09090909090907,
-    "tabOrder": 7000
+    "width": 249.99999999999997,
+    "tabOrder": 14002
   },
   "visual": {
     "visualType": "slicer",
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Products"
+                      "Entity": "dim_product"
                     }
                   },
-                  "Property": "Product Category"
+                  "Property": "product_subcategory"
                 }
               },
-              "queryRef": "Dim_Products.Product Category",
-              "nativeQueryRef": "Product Category",
+              "queryRef": "dim_product.product_subcategory",
+              "nativeQueryRef": "product_subcategory",
               "active": true
             }
           ]
@@ -116,6 +116,19 @@
             }
           }
         }
+      ],
+      "selection": [
+        {
+          "properties": {
+            "selectAllCheckboxEnabled": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -146,14 +159,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Product Category'"
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "'Product Subcategory'"
                 }
               }
             },
@@ -166,6 +172,13 @@
                       "Percent": 0
                     }
                   }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -194,57 +207,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "Filter4aef6b5f47d9dd041672",
-        "type": "Exclude",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "d",
-              "Entity": "Dim_Products",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "Not": {
-                  "Expression": {
-                    "In": {
-                      "Expressions": [
-                        {
-                          "Column": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "d"
-                              }
-                            },
-                            "Property": "Product Category"
-                          }
-                        }
-                      ],
-                      "Values": [
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'NULL'"
-                            }
-                          }
-                        ]
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          ]
-        },
-        "howCreated": "Exclude"
-      }
-    ]
   }
 }

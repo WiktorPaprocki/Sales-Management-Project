@@ -1,112 +1,122 @@
-table Dim_Calendar
+/// Date dimension, one row per day, generated from the first to the last order month. Marked as the date table; filters fact_internet_sales (order_date) and fact_budget (budget_date).
+table dim_calendar
 	lineageTag: 24443d9d-60c8-41c5-b5c9-df11d3f0da07
+	dataCategory: Time
 
-	column Date
+	/// Calendar date, one row per day. Key of the date table.
+	column date
+		isKey
 		formatString: General Date
 		lineageTag: b4307cc3-76fd-48dc-aa68-75a655611b88
 		summarizeBy: none
-		isNameInferred
 		sourceColumn: [Date]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Year
+	/// Calendar year, e.g. 2022.
+	column year
 		formatString: 0
 		lineageTag: f95e7875-79a3-47a4-aff2-c2d3fb029039
-		summarizeBy: none
-		isNameInferred
+		summarizeBy: sum
 		sourceColumn: [Year]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Month
+	/// Month number, 1-12. Sort column for month_name.
+	column month
 		formatString: 0
 		lineageTag: 9833cf86-2401-49c8-9323-f70eec41a9c9
-		summarizeBy: none
-		isNameInferred
+		summarizeBy: sum
 		sourceColumn: [Month]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Day
+	/// Day of the month, 1-31.
+	column day
 		formatString: 0
 		lineageTag: 26c6d96e-ef2b-4426-8d46-2bce51b9dc08
-		summarizeBy: none
-		isNameInferred
+		summarizeBy: sum
 		sourceColumn: [Day]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Month_name
+	/// Full English month name.
+	column month_name
 		lineageTag: 55d0a6d1-6cd3-4e8e-8c5e-bdfa054b958e
 		summarizeBy: none
-		isNameInferred
 		sourceColumn: [Month_name]
+		sortByColumn: month
 
 		annotation SummarizationSetBy = Automatic
 
-	column Year_month
+	/// Year and month label, e.g. 2022 Jan. Sorted by year_month_sort.
+	column year_month
 		lineageTag: 6a563a21-7989-4d8f-a0b1-f09323f59a6f
 		summarizeBy: none
-		isNameInferred
 		sourceColumn: [Year_month]
-		sortByColumn: Year_month_sort
+		sortByColumn: year_month_sort
 
 		annotation SummarizationSetBy = Automatic
 
-	column Year_month_sort
+	/// Numeric year-month in YYYYMM format. Sort column for year_month.
+	column year_month_sort
+		dataType: int64
 		lineageTag: 979456c5-59ca-4939-85a8-16d41f0c33a5
-		summarizeBy: none
-		isNameInferred
+		summarizeBy: sum
 		sourceColumn: [Year_month_sort]
 
 		annotation SummarizationSetBy = Automatic
 
-	column Quarter
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Quarter label Qtr1-Qtr4 (without the year).
+	column quarter
 		lineageTag: 0a83b546-b25b-451d-88dc-c545a31d3914
 		summarizeBy: none
-		isNameInferred
 		sourceColumn: [Quarter]
 
 		annotation SummarizationSetBy = Automatic
 
-	hierarchy 'Year Hierarchy'
+	/// Drill path: year, quarter, month, day.
+	hierarchy year_hierarchy
 		lineageTag: f8b7aa01-aa9d-4b75-b0b3-b8014a3960e1
 
-		level Year
+		level year
 			lineageTag: f0771a49-e9d7-4561-bbe8-b21f70d54118
-			column: Year
+			column: year
 
-		level Quarter
+		level quarter
 			lineageTag: 8c0d6cc8-aa48-4f6d-822f-92280d383c37
-			column: Quarter
+			column: quarter
 
-		level Month_name
+		level month_name
 			lineageTag: 58345a8b-4545-48fd-b399-4564ead69418
-			column: Month_name
+			column: month_name
 
-		level Day
+		level day
 			lineageTag: 0fdaad92-854b-4db8-a515-1df08163ca37
-			column: Day
+			column: day
 
 	partition Dim_Calendar = calculated
 		mode: import
-		source = ```
+		source =
 				
+				VAR MinDate = MIN(fact_internet_sales[order_date])
+				VAR MaxDate = MAX(fact_internet_sales[order_date])
+				VAR StartDate = DATE(YEAR(MinDate), MONTH(MinDate), 1)
+				VAR EndDate = EOMONTH(MaxDate, 0)
+				
+				RETURN
 				ADDCOLUMNS(
-				    CALENDAR(
-				        MIN(Fact_Internet_Sales[OrderDateKey]), 
-				        MAX(Fact_Internet_Sales[OrderDateKey])
-				    ),
-				    "Year",  YEAR([Date]),
+				    CALENDAR(StartDate, EndDate),
+				    "Year", YEAR([Date]),
 				    "Month", MONTH([Date]),
 				    "Day", DAY([Date]),
 				    "Month_name", FORMAT([Date], "MMMM"),
 				    "Year_month", FORMAT([Date], "YYYY MMM"),
-				    "Year_month_sort", FORMAT([Date], "YYYYMM"),
+				    "Year_month_sort", VALUE(FORMAT([Date], "YYYYMM")),
 				    "Quarter", "Qtr" & QUARTER([Date])
 				)
-				```
 
 	annotation PBI_Id = eda9e19bb4d542549fbf14778c73346d
 

@@ -10,98 +10,111 @@
       "nodes": [
         {
           "location": {
-            "x": 524.2,
-            "y": 0
+            "x": 862.27142857142883,
+            "y": 525.71428571428589
           },
-          "nodeIndex": "Dim_Customer",
-          "nodeLineageTag": "0e45ffc9-cbb3-4c3f-b023-6bf50c947a65",
+          "nodeIndex": "fact_budget",
+          "nodeLineageTag": "2298fe25-bf65-4d16-8f44-5b6afc298768",
           "size": {
-            "height": 272,
+            "height": 251.75,
             "width": 234
           },
           "zIndex": 1
         },
         {
           "location": {
-            "x": 1023.65,
-            "y": 87.5
+            "x": 0,
+            "y": 182.41071428571431
           },
-          "nodeIndex": "Dim_Products",
-          "nodeLineageTag": "93ec00d8-ead8-4dbc-8356-de1569213a5b",
+          "nodeIndex": "_measures",
+          "nodeLineageTag": "b4004f13-c73a-4677-a1a7-0df7e11cc8dc",
           "size": {
-            "height": 300,
+            "height": 104,
             "width": 234
           },
           "zIndex": 2
         },
         {
           "location": {
-            "x": 549.59999999999991,
-            "y": 434
+            "x": 352.82142704554963,
+            "y": 57.142857142857146
           },
-          "nodeIndex": "Fact_Internet_Sales",
-          "nodeLineageTag": "61b4eec7-df8a-408a-bdd0-0a2023482381",
-          "size": {
-            "height": 248,
-            "width": 234
-          },
-          "zIndex": 3
-        },
-        {
-          "location": {
-            "x": 151.20000000000005,
-            "y": 0
-          },
-          "nodeIndex": "Budget",
-          "nodeLineageTag": "c08f4e4e-8ba9-4596-b5f7-72d7c131a11b",
-          "size": {
-            "height": 251.75,
-            "width": 234
-          },
-          "zIndex": 5
-        },
-        {
-          "location": {
-            "x": 166.74999847412118,
-            "y": 420.25
-          },
-          "nodeIndex": "Dim_Calendar",
+          "nodeIndex": "dim_calendar",
           "nodeLineageTag": "24443d9d-60c8-41c5-b5c9-df11d3f0da07",
           "size": {
-            "height": 312.5,
+            "height": 352.5,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 1070.8071428571427,
+            "y": 195.71428571428561
+          },
+          "nodeIndex": "dim_customer",
+          "nodeLineageTag": "1df2caee-097e-4017-95a3-e26e46e050da",
+          "size": {
+            "height": 272,
             "width": 234
           },
           "zIndex": 4
         },
         {
           "location": {
-            "x": 1313.95,
-            "y": 534.375
+            "x": 355.73333333333341,
+            "y": 859.50001307896207
           },
-          "nodeIndex": "_Measures",
-          "nodeLineageTag": "b4004f13-c73a-4677-a1a7-0df7e11cc8dc",
+          "nodeIndex": "dim_product",
+          "nodeLineageTag": "93ec00d8-ead8-4dbc-8356-de1569213a5b",
           "size": {
-            "height": 104,
+            "height": 300,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 5
         },
         {
           "location": {
-            "x": 1370.5,
-            "y": 96.625
+            "x": 564.24285714285691,
+            "y": 519.35714285714278
           },
-          "nodeIndex": "Parameter",
+          "nodeIndex": "fact_internet_sales",
+          "nodeLineageTag": "00bdfcb5-c4c1-4144-9ccf-34244cf3991b",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "param_metric",
           "nodeLineageTag": "b8f276e4-936e-4506-ad8a-3204c515b2f1",
           "size": {
             "height": 152,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1414.2857142857144,
+            "y": 192.32142857142853
+          },
+          "nodeIndex": "dim_customer_city",
+          "nodeLineageTag": "683a31a7-4d50-4736-bb56-2b9a21b8a287",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 8
         }
       ],
       "name": "All tables",
-      "zoomValue": 80,
+      "zoomValue": 70,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,

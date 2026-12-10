@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Products"
+                      "Entity": "dim_product"
                     }
                   },
-                  "Property": "Product Category"
+                  "Property": "product_category"
                 }
               },
-              "queryRef": "Dim_Products.Product Category",
-              "nativeQueryRef": "Product Category",
+              "queryRef": "dim_product.product_category",
+              "nativeQueryRef": "product_category",
               "active": true
             }
           ]
@@ -116,6 +116,19 @@
             }
           }
         }
+      ],
+      "selection": [
+        {
+          "properties": {
+            "selectAllCheckboxEnabled": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -198,52 +211,18 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "Filter4aef6b5f47d9dd041672",
-        "type": "Exclude",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "d",
-              "Entity": "Dim_Products",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "Not": {
-                  "Expression": {
-                    "In": {
-                      "Expressions": [
-                        {
-                          "Column": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "d"
-                              }
-                            },
-                            "Property": "Product Category"
-                          }
-                        }
-                      ],
-                      "Values": [
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'NULL'"
-                            }
-                          }
-                        ]
-                      ]
-                    }
-                  }
-                }
+        "name": "8f23f391589cecfbc27b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_product"
               }
-            }
-          ]
+            },
+            "Property": "product_category"
+          }
         },
-        "howCreated": "Exclude"
+        "type": "Categorical"
       }
     ]
   }

@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "b507cd162cdb288a3a79",
+  "name": "325a115e146829ada449",
   "position": {
     "x": 6.3636363636363633,
     "y": 570.90909090909088,
-    "z": 9000,
+    "z": 14004,
     "height": 92.72727272727272,
     "width": 249.99999999999997,
-    "tabOrder": 8000
+    "tabOrder": 14004
   },
   "visual": {
     "visualType": "slicer",
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Products"
+                      "Entity": "dim_product"
                     }
                   },
-                  "Property": "Product Name"
+                  "Property": "product_name"
                 }
               },
-              "queryRef": "Dim_Products.Product Name",
-              "nativeQueryRef": "Product Name",
+              "queryRef": "dim_product.product_name",
+              "nativeQueryRef": "product_name",
               "active": true
             }
           ]
@@ -111,6 +111,19 @@
                       "Value": "'#3D7923'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "selection": [
+        {
+          "properties": {
+            "selectAllCheckboxEnabled": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }

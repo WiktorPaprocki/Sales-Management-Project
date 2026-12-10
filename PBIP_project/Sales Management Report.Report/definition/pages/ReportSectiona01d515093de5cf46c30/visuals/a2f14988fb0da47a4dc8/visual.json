@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "19111ebab37a582f29e2",
+  "name": "a2f14988fb0da47a4dc8",
   "position": {
     "x": 5.4545454545454541,
     "y": 385.45454545454544,
-    "z": 15001,
+    "z": 14005,
     "height": 92.72727272727272,
     "width": 249.99999999999997,
-    "tabOrder": 15001
+    "tabOrder": 14005
   },
   "visual": {
     "visualType": "slicer",
@@ -22,17 +22,17 @@
                     "Hierarchy": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "Dim_Calendar"
+                          "Entity": "dim_calendar"
                         }
                       },
-                      "Hierarchy": "Year Hierarchy"
+                      "Hierarchy": "year_hierarchy"
                     }
                   },
-                  "Level": "Year"
+                  "Level": "year"
                 }
               },
-              "queryRef": "Dim_Calendar.Year Hierarchy.Year",
-              "nativeQueryRef": "Year Hierarchy Year",
+              "queryRef": "dim_calendar.year_hierarchy.year",
+              "nativeQueryRef": "year_hierarchy year",
               "active": true
             },
             {
@@ -42,17 +42,17 @@
                     "Hierarchy": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "Dim_Calendar"
+                          "Entity": "dim_calendar"
                         }
                       },
-                      "Hierarchy": "Year Hierarchy"
+                      "Hierarchy": "year_hierarchy"
                     }
                   },
-                  "Level": "Quarter"
+                  "Level": "quarter"
                 }
               },
-              "queryRef": "Dim_Calendar.Year Hierarchy.Quarter",
-              "nativeQueryRef": "Year Hierarchy Quarter",
+              "queryRef": "dim_calendar.year_hierarchy.quarter",
+              "nativeQueryRef": "year_hierarchy quarter",
               "active": false
             },
             {
@@ -62,17 +62,17 @@
                     "Hierarchy": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "Dim_Calendar"
+                          "Entity": "dim_calendar"
                         }
                       },
-                      "Hierarchy": "Year Hierarchy"
+                      "Hierarchy": "year_hierarchy"
                     }
                   },
-                  "Level": "Month_name"
+                  "Level": "month_name"
                 }
               },
-              "queryRef": "Dim_Calendar.Year Hierarchy.Month_name",
-              "nativeQueryRef": "Year Hierarchy Month_name",
+              "queryRef": "dim_calendar.year_hierarchy.month_name",
+              "nativeQueryRef": "year_hierarchy month_name",
               "active": false
             },
             {
@@ -82,17 +82,17 @@
                     "Hierarchy": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "Dim_Calendar"
+                          "Entity": "dim_calendar"
                         }
                       },
-                      "Hierarchy": "Year Hierarchy"
+                      "Hierarchy": "year_hierarchy"
                     }
                   },
-                  "Level": "Day"
+                  "Level": "day"
                 }
               },
-              "queryRef": "Dim_Calendar.Year Hierarchy.Day",
-              "nativeQueryRef": "Year Hierarchy Day",
+              "queryRef": "dim_calendar.year_hierarchy.day",
+              "nativeQueryRef": "year_hierarchy day",
               "active": false
             }
           ]
@@ -129,7 +129,7 @@
                 "From": [
                   {
                     "Name": "d",
-                    "Entity": "Dim_Calendar",
+                    "Entity": "dim_calendar",
                     "Type": 0
                   }
                 ],
@@ -145,7 +145,7 @@
                                   "Source": "d"
                                 }
                               },
-                              "Property": "Year"
+                              "Property": "year"
                             }
                           }
                         ],
@@ -169,13 +169,13 @@
                                 "Hierarchy": {
                                   "Expression": {
                                     "SourceRef": {
-                                      "Entity": "Dim_Calendar"
+                                      "Entity": "dim_calendar"
                                     }
                                   },
-                                  "Hierarchy": "Year Hierarchy"
+                                  "Hierarchy": "year_hierarchy"
                                 }
                               },
-                              "Level": "Year"
+                              "Level": "year"
                             }
                           }
                         ],
@@ -199,10 +199,10 @@
                                 "Column": {
                                   "Expression": {
                                     "SourceRef": {
-                                      "Entity": "Dim_Calendar"
+                                      "Entity": "dim_calendar"
                                     }
                                   },
-                                  "Property": "Year"
+                                  "Property": "year"
                                 }
                               }
                             }
@@ -365,14 +365,14 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "Filter2ed20c34e0423b406af5",
+        "name": "d2754f817ef93f51b170",
         "type": "Exclude",
         "filter": {
           "Version": 2,
           "From": [
             {
               "Name": "d",
-              "Entity": "Dim_Calendar",
+              "Entity": "dim_calendar",
               "Type": 0
             }
           ],
@@ -390,18 +390,11 @@
                                 "Source": "d"
                               }
                             },
-                            "Property": "Year"
+                            "Property": "year"
                           }
                         }
                       ],
                       "Values": [
-                        [
-                          {
-                            "Literal": {
-                              "Value": "null"
-                            }
-                          }
-                        ],
                         [
                           {
                             "Literal": {

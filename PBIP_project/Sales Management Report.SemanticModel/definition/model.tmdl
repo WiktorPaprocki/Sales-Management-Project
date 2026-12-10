@@ -6,24 +6,24 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
-annotation PBI_QueryOrder = ["Budget","Dim_Customer","Dim_Products","Fact_Internet_Sales","_Measures"]
+annotation PBI_QueryOrder = ["dim_customer","dim_product","fact_internet_sales","_measures","fact_budget"]
 
 annotation __PBI_TimeIntelligenceEnabled = 1
 
-annotation PBI_ProTooling = ["DevMode"]
+annotation PBI_ProTooling = ["DevMode","MCP-PBIModeling"]
 
 ref table DateTableTemplate_2882281d-a247-4811-b460-f619087237f0
-ref table Budget
-ref table Dim_Calendar
-ref table LocalDateTable_1f35b77f-5425-4fec-bab0-3b12b21561a8
-ref table Dim_Customer
+ref table dim_calendar
+ref table dim_customer
 ref table LocalDateTable_cc21b63b-562a-402b-9d7f-5b7bb3291157
-ref table Dim_Products
-ref table Fact_Internet_Sales
+ref table dim_product
+ref table fact_internet_sales
 ref table LocalDateTable_08954fda-66cb-4d04-a49c-1be8c31b4ba7
 ref table LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b
-ref table _Measures
-ref table Parameter
+ref table _measures
+ref table param_metric
+ref table fact_budget
+ref table dim_customer_city
 
 ref cultureInfo en-US
 

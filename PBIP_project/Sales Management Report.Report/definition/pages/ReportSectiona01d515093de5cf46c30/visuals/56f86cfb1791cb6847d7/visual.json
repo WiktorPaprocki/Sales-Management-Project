@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "0d70ac7f551f157475c2",
+  "name": "56f86cfb1791cb6847d7",
   "position": {
     "x": 6.3636363636363633,
-    "y": 478.18181818181813,
-    "z": 6000,
+    "y": 663.63636363636363,
+    "z": 14003,
     "height": 92.72727272727272,
-    "width": 249.99999999999997,
-    "tabOrder": 5000
+    "width": 249.09090909090907,
+    "tabOrder": 14003
   },
   "visual": {
     "visualType": "slicer",
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Customer"
+                      "Entity": "dim_product"
                     }
                   },
-                  "Property": "Customer City"
+                  "Property": "product_category"
                 }
               },
-              "queryRef": "Dim_Customer.Customer City",
-              "nativeQueryRef": "Customer City",
+              "queryRef": "dim_product.product_category",
+              "nativeQueryRef": "product_category",
               "active": true
             }
           ]
@@ -54,7 +54,7 @@
             "orientation": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "1D"
                 }
               }
             }
@@ -64,17 +64,17 @@
       "header": [
         {
           "properties": {
-            "textSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            },
             "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }
@@ -120,10 +120,10 @@
       "selection": [
         {
           "properties": {
-            "singleSelect": {
+            "selectAllCheckboxEnabled": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             }
@@ -142,10 +142,10 @@
                 }
               }
             },
-            "text": {
+            "titleWrap": {
               "expr": {
                 "Literal": {
-                  "Value": "'Customer City'"
+                  "Value": "true"
                 }
               }
             },
@@ -153,6 +153,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'center'"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Product Category'"
                 }
               }
             },
@@ -185,6 +192,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

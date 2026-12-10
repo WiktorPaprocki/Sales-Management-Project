@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Customer"
+                      "Entity": "dim_customer"
                     }
                   },
-                  "Property": "Full Name"
+                  "Property": "customer_label"
                 }
               },
-              "queryRef": "Dim_Customer.Full Name",
-              "nativeQueryRef": "Full Name",
+              "queryRef": "dim_customer.customer_label",
+              "nativeQueryRef": "customer_label",
               "active": true
             }
           ]
@@ -39,15 +39,15 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Number of Sales"
+                  "Property": "Number of Orders"
                 }
               },
-              "queryRef": "_Measures.Number of Sales",
-              "nativeQueryRef": "by Number of Sales",
-              "displayName": "by Number of Sales"
+              "queryRef": "_measures.Number of Orders",
+              "nativeQueryRef": "by Number of Orders",
+              "displayName": "by Number of Orders"
             }
           ],
           "fieldParameters": [
@@ -56,15 +56,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Parameter"
+                      "Entity": "param_metric"
                     }
                   },
-                  "Property": "Parameter"
+                  "Property": "parameter"
                 }
               },
               "index": 0,
-              "length": 1,
-              "sortDirection": "Descending"
+              "length": 1
             }
           ]
         }
@@ -76,15 +75,16 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Measures"
+                    "Entity": "_measures"
                   }
                 },
-                "Property": "Number of Sales"
+                "Property": "Number of Orders"
               }
             },
             "direction": "Descending"
           }
-        ]
+        ],
+        "isDefaultSort": true
       }
     },
     "objects": {
@@ -200,7 +200,7 @@
                         "Measure": {
                           "Expression": {
                             "SourceRef": {
-                              "Entity": "_Measures"
+                              "Entity": "_measures"
                             }
                           },
                           "Property": "Selected Metric Value"
@@ -285,10 +285,10 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Top 10 Customers title"
+                  "Property": "Top 10 Customers Title"
                 }
               }
             },
@@ -419,137 +419,99 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "027b2550119252545ae9",
+        "name": "94f1b134127286967c7c",
         "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_customer"
+              }
+            },
+            "Property": "full_name"
+          }
+        },
+        "type": "TopN",
+        "howCreated": "User"
+      },
+      {
+        "name": "1c3c6e92f1f3450c4c6f",
+        "ordinal": 1,
         "field": {
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "_Measures"
+                "Entity": "_measures"
               }
             },
-            "Property": "Number of Sales"
+            "Property": "Number of Orders"
           }
         },
         "type": "Advanced"
       },
       {
-        "name": "0dd4353fc4aed1338a30",
-        "ordinal": 1,
+        "name": "f31e38f6c5db64f0030c",
+        "ordinal": 2,
         "field": {
-          "Column": {
+          "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "Dim_Customer"
+                "Entity": "_measures"
               }
             },
-            "Property": "Full Name"
+            "Property": "Customer Rank"
           }
         },
-        "type": "TopN",
+        "type": "Advanced",
         "filter": {
           "Version": 2,
           "From": [
             {
-              "Name": "subquery",
-              "Expression": {
-                "Subquery": {
-                  "Query": {
-                    "Version": 2,
-                    "From": [
-                      {
-                        "Name": "d",
-                        "Entity": "Dim_Customer",
-                        "Type": 0
-                      },
-                      {
-                        "Name": "_",
-                        "Entity": "_Measures",
-                        "Type": 0
-                      }
-                    ],
-                    "Select": [
-                      {
-                        "Column": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Source": "d"
-                            }
-                          },
-                          "Property": "Full Name"
-                        },
-                        "Name": "field"
-                      }
-                    ],
-                    "OrderBy": [
-                      {
-                        "Direction": 2,
-                        "Expression": {
-                          "Measure": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "_"
-                              }
-                            },
-                            "Property": "Top N Value"
-                          }
-                        }
-                      }
-                    ],
-                    "Top": 10
-                  }
-                }
-              },
-              "Type": 2
-            },
-            {
-              "Name": "d",
-              "Entity": "Dim_Customer",
+              "Name": "_",
+              "Entity": "_measures",
               "Type": 0
             }
           ],
           "Where": [
             {
               "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "d"
-                          }
-                        },
-                        "Property": "Full Name"
-                      }
+                "Comparison": {
+                  "ComparisonKind": 4,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "_"
+                        }
+                      },
+                      "Property": "Customer Rank"
                     }
-                  ],
-                  "Table": {
-                    "SourceRef": {
-                      "Source": "subquery"
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "10L"
                     }
                   }
                 }
               }
             }
           ]
-        }
+        },
+        "howCreated": "User"
       },
       {
-        "name": "76951063da57bd78d5bf",
-        "ordinal": 2,
+        "name": "155a145877f5d75a9e4d",
         "field": {
-          "Measure": {
+          "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "_Measures"
+                "Entity": "dim_customer"
               }
             },
-            "Property": "Total Sales Value"
+            "Property": "customer_label"
           }
         },
-        "type": "Advanced",
-        "howCreated": "User"
+        "type": "Categorical"
       }
     ],
     "filterSortOrder": "Custom"

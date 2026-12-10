@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Calendar"
+                      "Entity": "dim_calendar"
                     }
                   },
-                  "Property": "Year_month"
+                  "Property": "year_month"
                 }
               },
-              "queryRef": "Dim_Calendar.Year_month",
-              "nativeQueryRef": "Year_month",
+              "queryRef": "dim_calendar.year_month",
+              "nativeQueryRef": "year_month",
               "active": true
             }
           ]
@@ -39,13 +39,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
                   "Property": "Total Sales Value"
                 }
               },
-              "queryRef": "_Measures.Total Sales Value",
+              "queryRef": "_measures.Total Sales Value",
               "nativeQueryRef": "Sales Value",
               "displayName": "Sales Value"
             },
@@ -54,35 +54,18 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Budget"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Budget_Amount"
+                  "Property": "Total Budget"
                 }
               },
-              "queryRef": "Budget.Budget_Amount",
-              "nativeQueryRef": "Sales Value Budget",
-              "displayName": "Sales Value Budget"
+              "queryRef": "_measures.Total Budget",
+              "nativeQueryRef": "Budget",
+              "displayName": "Budget"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "_Measures"
-                  }
-                },
-                "Property": "Total Sales Value"
-              }
-            },
-            "direction": "Ascending"
-          }
-        ]
       }
     },
     "objects": {
@@ -195,7 +178,76 @@
                   "Value": "11D"
                 }
               }
+            },
+            "enableDetailDataLabel": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
             }
+          }
+        },
+        {
+          "properties": {
+            "enableDetailDataLabel": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "detailLabelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "detailFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "labelContentLayout": {
+              "expr": {
+                "Literal": {
+                  "Value": "'MultiLine'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_measures.Total Sales Value"
+          }
+        },
+        {
+          "properties": {
+            "dynamicLabelDetail": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_measures"
+                    }
+                  },
+                  "Property": "Sales vs Budget Variance %"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "_measures.Total Sales Value",
+            "highlightMatching": 1
           }
         }
       ],
@@ -365,6 +417,33 @@
             }
           }
         }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sales Value vs Budget (%)'"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
@@ -372,12 +451,26 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "a6b5585502b31508c245",
+        "name": "3b303e9d12ca1665f0c5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendar"
+              }
+            },
+            "Property": "year_month"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "0ab0cae2af89aa2e8e35",
         "field": {
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "_Measures"
+                "Entity": "_measures"
               }
             },
             "Property": "Total Sales Value"
@@ -386,15 +479,15 @@
         "type": "Advanced"
       },
       {
-        "name": "1bed5e138dbaf94966e4",
+        "name": "9fcb700370c154aaec30",
         "field": {
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "Budget"
+                "Entity": "_measures"
               }
             },
-            "Property": "Budget_Amount"
+            "Property": "Total Budget"
           }
         },
         "type": "Advanced"

@@ -1,38 +1,43 @@
-relationship f026565d-6da3-493a-8fbe-5bdf84b74358
-	joinOnDateBehavior: datePartOnly
-	fromColumn: Budget.Date
-	toColumn: LocalDateTable_1f35b77f-5425-4fec-bab0-3b12b21561a8.Date
-
 relationship 05934867-d660-4758-8b06-97c97cc891db
 	joinOnDateBehavior: datePartOnly
-	fromColumn: Dim_Customer.DateFirstPurchase
+	fromColumn: dim_customer.date_first_purchase
 	toColumn: LocalDateTable_cc21b63b-562a-402b-9d7f-5b7bb3291157.Date
 
 relationship b329f63c-f8cd-4e06-b4a0-11f0172a7e64
 	joinOnDateBehavior: datePartOnly
-	fromColumn: Fact_Internet_Sales.DueDateKey
+	fromColumn: fact_internet_sales.due_date
 	toColumn: LocalDateTable_08954fda-66cb-4d04-a49c-1be8c31b4ba7.Date
 
 relationship 1224edbc-a1ea-4167-91e3-951603adc92a
 	joinOnDateBehavior: datePartOnly
-	fromColumn: Fact_Internet_Sales.ShipDate
+	fromColumn: fact_internet_sales.ship_date
 	toColumn: LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b.Date
 
 relationship 6c033c0f-178d-cd61-50ba-660b6e2b6678
-	fromColumn: Fact_Internet_Sales.CustomerKey
-	toColumn: Dim_Customer.CustomerKey
+	fromColumn: fact_internet_sales.customer_key
+	toColumn: dim_customer.customer_key
 
 relationship b70cf0d1-dace-c27d-76eb-d89b80d060d0
-	fromColumn: Fact_Internet_Sales.ProductKey
-	toColumn: Dim_Products.ProductKey
-
-relationship 631db521-9333-c297-9551-d64907803e87
-	crossFilteringBehavior: bothDirections
-	fromCardinality: one
-	fromColumn: Dim_Calendar.Date
-	toColumn: Budget.Date
+	fromColumn: fact_internet_sales.product_key
+	toColumn: dim_product.product_key
 
 relationship 08d658b6-9a0d-9b3e-1513-2cceaefbc9d3
-	fromColumn: Fact_Internet_Sales.OrderDateKey
-	toColumn: Dim_Calendar.Date
+	fromColumn: fact_internet_sales.order_date
+	toColumn: dim_calendar.date
+
+relationship AutoDetected_40ec2fcc-c833-48b2-a9bd-75384d89a4d3
+	fromColumn: fact_budget.product_key
+	toColumn: dim_product.product_key
+
+relationship 5316f128-85f7-5845-b219-45b8318ecb54
+	fromColumn: fact_budget.budget_date
+	toColumn: dim_calendar.date
+
+relationship 6d2d903a-cfd5-31da-c10e-7529c04d60ab
+	fromColumn: dim_customer.customer_city
+	toColumn: dim_customer_city.customer_city
+
+relationship 49cba69b-bc85-09cd-2205-d914f6af1293
+	fromColumn: fact_budget.customer_city
+	toColumn: dim_customer_city.customer_city
 

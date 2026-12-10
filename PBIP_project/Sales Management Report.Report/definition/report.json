@@ -40,7 +40,7 @@
           "expanded": {
             "expr": {
               "Literal": {
-                "Value": "false"
+                "Value": "true"
               }
             }
           }
@@ -68,13 +68,18 @@
       "type": "RegisteredResources",
       "items": [
         {
+          "name": "303640-2008490618015930921.png",
+          "path": "303640-2008490618015930921.png",
+          "type": "Image"
+        },
+        {
           "name": "Accessible_City_park7025946080206791.json",
           "path": "Accessible_City_park7025946080206791.json",
           "type": "CustomTheme"
         },
         {
-          "name": "income4829004106514454.png",
-          "path": "income4829004106514454.png",
+          "name": "line-style-icon-sales-budget-28630913476130595.webp",
+          "path": "line-style-icon-sales-budget-28630913476130595.webp",
           "type": "Image"
         },
         {
@@ -83,23 +88,18 @@
           "type": "Image"
         },
         {
-          "name": "multy-user9689762570814179.png",
-          "path": "multy-user9689762570814179.png",
+          "name": "multy-user2844427337952333.png",
+          "path": "multy-user2844427337952333.png",
           "type": "Image"
         },
         {
-          "name": "pngtree-budget-line-icon-png-i4003679184373905.png",
-          "path": "pngtree-budget-line-icon-png-i4003679184373905.png",
+          "name": "pngtree-budget-line-icon-png-i4638040329681712.png",
+          "path": "pngtree-budget-line-icon-png-i4638040329681712.png",
           "type": "Image"
         },
         {
-          "name": "purchase-order-completed-shopp48778051200443207.png",
-          "path": "purchase-order-completed-shopp48778051200443207.png",
-          "type": "Image"
-        },
-        {
-          "name": "Sales24941849360818358.png",
-          "path": "Sales24941849360818358.png",
+          "name": "purchase-order-completed-shopp7024421925223722.png",
+          "path": "purchase-order-completed-shopp7024421925223722.png",
           "type": "Image"
         }
       ]

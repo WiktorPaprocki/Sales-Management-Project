@@ -1,95 +1,101 @@
-table _Measures
+/// Container table for all DAX measures; it has no data columns.
+table _measures
 	lineageTag: b4004f13-c73a-4677-a1a7-0df7e11cc8dc
 
-	measure 'Total Budget' = SUM(Budget[Budget])
-		formatString: 0
+	/// Total budget: SUM of fact_budget[budget_amount]. Budget exists for 2022 only, at month x city x product grain.
+	measure 'Total Budget' = SUM(fact_budget[budget_amount])
+		formatString: #,0.00
 		displayFolder: Sales
 		lineageTag: a014e6ee-00d2-4de2-98bf-1d2346af47da
 
-	measure 'Total Sales Value' = SUM(Fact_Internet_Sales[SalesAmount])
+	/// Total sales value: SUM of fact_internet_sales[sales_amount]. Base measure for KPIs, rankings and budget comparison.
+	measure 'Total Sales Value' = SUM(fact_internet_sales[sales_amount])
 		formatString: #,0.00
 		displayFolder: Sales
 		lineageTag: c98c2e45-eb35-43b2-8315-2549453a8c83
 
-	measure 'Sales vs Budget' = [Total Sales Value] - [Total Budget]
+	/// Absolute variance: Total Sales Value minus Total Budget. Blank when the selected period has no budget.
+	measure 'Sales vs Budget Variance' =
+			IF (
+			    NOT ISBLANK ( [Total Budget] ),
+			    [Total Sales Value] - [Total Budget]
+			)
+		formatString: #,0.00
 		displayFolder: Sales
 		lineageTag: 003286d6-be00-4ab6-8cf4-49b592f13e39
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure 'Number of Sales' = DISTINCTCOUNT(Fact_Internet_Sales[SalesOrderNumber])
+	/// Number of unique orders: distinct count of fact_internet_sales[sales_order_number]. One order can have several lines.
+	measure 'Number of Orders' = DISTINCTCOUNT(fact_internet_sales[sales_order_number])
 		formatString: #,0
 		displayFolder: Sales
 		lineageTag: fec47e7c-1d63-4c02-a3cf-4ac254d32a18
 
-	measure 'Number of Customers' = DISTINCTCOUNT(Fact_Internet_Sales[CustomerKey])
+	/// Number of customers with at least one order in the current filter context: distinct count of fact_internet_sales[customer_key].
+	measure 'Number of Customers' = DISTINCTCOUNT(fact_internet_sales[customer_key])
 		formatString: 0
-		displayFolder: Cusotmers
+		displayFolder: Customers
 		lineageTag: d6f88433-d8a3-4e2f-b344-fff5bba0719e
 
-	measure 'Donut chart title' =
-			
+	/// Dynamic title of the sales-by-category donut chart; follows the metric selector.
+	measure 'Donut Chart Title' =
 			IF (
-			    SELECTEDVALUE ( Parameter[Parameter Order] ) = 1,
+			    [Selected Metric Order] = 1,
 			    "Sales Value by Product Category",
-			    "Number of Sales by Product Category"
+			    "Number of Orders by Product Category"
 			)
 		displayFolder: Titles
 		lineageTag: 41f9c9d2-160c-42c7-a490-cf185b5e096f
 
-	measure 'Gradient value' =
-			
-			SWITCH (
-			    SELECTEDVALUE ( Parameter[Parameter Order] ),
-			    0, [Number of Sales],
-			    1, [Total Sales Value],
-			    [Total Sales Value]
-			)
+	/// Alias of Selected Metric Value, used for conditional colour gradients.
+	measure 'Gradient Value' = [Selected Metric Value]
 		displayFolder: Other
 		lineageTag: d1fdd3a3-7c6c-4c7e-9952-def5843f6169
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure 'top 10 products Title' =
-			
-			IF(
-			    SELECTEDVALUE(Parameter[Parameter Order]) = 1,
+	/// Dynamic title of the Top 10 products chart; follows the metric selector.
+	measure 'Top 10 Products Title' =
+			IF (
+			    [Selected Metric Order] = 1,
 			    "Top 10 Products by Sales Value",
-			    "Top 10 Products by Number of Sales"
+			    "Top 10 Products by Number of Orders"
 			)
 		displayFolder: Titles
 		lineageTag: 14b4a386-f50d-46e8-8902-f63afde049cc
 
+	/// Value of the metric chosen in the metric selector: Number of Orders or Total Sales Value (default).
 	measure 'Selected Metric Value' =
-			
-			SWITCH(
-			    SELECTEDVALUE( Parameter[Parameter Order] ),
-			    0, [Number of Sales],
-			    1, [Total Sales Value]
+			SWITCH (
+			    [Selected Metric Order],
+			    0, [Number of Orders],
+			    1, [Total Sales Value],
+			    [Total Sales Value]
 			)
 		displayFolder: Other
 		lineageTag: 1e7850b4-50a0-43cb-9d2d-5396bb18430f
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	/// Rank of a product (dim_product row) by Top N Value within the current selection, descending. Use as a visual filter 'less than or equal to 10' for a Top 10 chart.
 	measure 'Product Rank' =
-			
-			RANKX(
-			    ALLSELECTED( Dim_Products[Product Name] ),
-			    [Selected Metric Value],
+			RANKX (
+			    ALLSELECTED ( dim_product ),
+			    [Top N Value],
 			    ,
 			    DESC,
-			    Dense
+			    Skip
 			)
 		formatString: 0
 		displayFolder: Other
 		lineageTag: 62cf1a51-dcfd-42e8-acfc-eaedd0654810
 
+	/// Rank of a customer (dim_customer row) by Top N Value within the current selection, descending. Use with customer_label on the axis and a filter 'less than or equal to 10'.
 	measure 'Customer Rank' =
-			
-			RANKX(
-			    ALLSELECTED( Dim_Customer[CustomerKey] ),
-			    [Selected Metric Value] * 1000000 + [Total Sales Value],
+			RANKX (
+			    ALLSELECTED ( dim_customer ),
+			    [Top N Value],
 			    ,
 			    DESC,
 			    Skip
@@ -98,6 +104,7 @@ table _Measures
 		displayFolder: Other
 		lineageTag: 4b1a9122-bfd7-47c1-8058-5849687ba995
 
+	/// Ranking key: Selected Metric Value * 1,000,000,000 + Total Sales Value. The sales part breaks ties when the metric is Number of Orders.
 	measure 'Top N Value' =
 			
 			[Selected Metric Value] * 1000000000 + [Total Sales Value]
@@ -105,35 +112,64 @@ table _Measures
 		displayFolder: Other
 		lineageTag: 7ee9f6b5-611d-46fd-ad05-93f8bdfeb956
 
-	measure 'Top 10 Customers title' =
-			
-			IF(
-			    SELECTEDVALUE(Parameter[Parameter Order]) = 0,
-			    "Top 10 Cutstomers by Number of Sales",
-			    "Top 10 Customers by Sales Value"
+	/// Dynamic title of the Top 10 customers chart; follows the metric selector.
+	measure 'Top 10 Customers Title' =
+			IF (
+			    [Selected Metric Order] = 1,
+			    "Top 10 Customers by Sales Value",
+			    "Top 10 Customers by Number of Orders"
 			)
 		displayFolder: Titles
 		lineageTag: d0d27b2b-c4d1-490c-8aef-741454f2e8bc
 
-	measure 'Map title' =
-			
-			IF(
-			    SELECTEDVALUE(Parameter[Parameter Order]) = 0,
-			    "Number of Sales by Customer City",
-			    "Sales Value by Customer City"
+	/// Dynamic title of the customer map; follows the metric selector.
+	measure 'Map Title' =
+			IF (
+			    [Selected Metric Order] = 1,
+			    "Sales Value by Customer City",
+			    "Number of Orders by Customer City"
 			)
 		displayFolder: Titles
 		lineageTag: c9b66443-db6b-40d0-90b5-075c33225cfb
 
-	measure 'Donut chart title center' =
-			
+	/// Dynamic caption for the centre of the donut chart; follows the metric selector.
+	measure 'Donut Chart Title Center' =
 			IF (
-			    SELECTEDVALUE ( Parameter[Parameter Order] ) = 1,
+			    [Selected Metric Order] = 1,
 			    "Total Sales Value",
-			    "Total Number of Sales"
+			    "Total Number of Orders"
 			)
 		displayFolder: Titles
 		lineageTag: f4677e03-de30-45cb-a035-312976d5b59a
+
+	/// Hidden helper. Index of the option selected in param_metric: 0 = Number of Orders, 1 = Total Sales Value. Returns 1 when nothing or several options are selected.
+	measure 'Selected Metric Order' = SELECTEDVALUE ( param_metric[parameter_order], 1 )
+		formatString: 0
+		isHidden
+		displayFolder: Other
+		lineageTag: 8da65cc7-c48d-42ca-a184-67ece0647694
+
+	/// Budget attainment: Total Sales Value / Total Budget. 100% means the budget is met exactly.
+	measure 'Budget Attainment %' = DIVIDE ( [Total Sales Value], [Total Budget] )
+		formatString: 0.0%
+		displayFolder: Sales
+		lineageTag: 9f711471-edcd-4f7a-9db0-76bd5134e724
+
+	/// Relative variance: (Total Sales Value - Total Budget) / Total Budget. Positive means sales above budget.
+	measure 'Sales vs Budget Variance %' = DIVIDE ( [Sales vs Budget Variance], [Total Budget] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Sales
+		lineageTag: d1c24720-df94-43a2-a847-0d0ad6d7bf1f
+
+	/// Month-over-month change in Number of Orders: (orders - orders in the previous month) / orders in the previous month. Blank when there is no previous month in the data (January 2022).
+	measure 'Number of Orders vs Previous Month' =
+			VAR PreviousMonthOrders =
+			    CALCULATE ( [Number of Orders], DATEADD ( dim_calendar[date], -1, MONTH ) )
+			RETURN
+			    IF ( NOT ISBLANK ( PreviousMonthOrders ), DIVIDE ( [Number of Orders] - PreviousMonthOrders, PreviousMonthOrders ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Sales
+		lineageTag: cc598d93-5fff-43a2-b5e5-2b9d94a3193d
 
 	partition _Measures = m
 		mode: import

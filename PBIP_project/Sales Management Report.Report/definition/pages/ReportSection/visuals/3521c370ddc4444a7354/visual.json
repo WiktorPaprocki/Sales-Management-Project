@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Products"
+                      "Entity": "dim_product"
                     }
                   },
-                  "Property": "Product Category"
+                  "Property": "product_category"
                 }
               },
-              "queryRef": "Dim_Products.Product Category",
-              "nativeQueryRef": "Product Category",
+              "queryRef": "dim_product.product_category",
+              "nativeQueryRef": "product_category",
               "active": true
             }
           ]
@@ -39,15 +39,15 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Number of Sales"
+                  "Property": "Number of Orders"
                 }
               },
-              "queryRef": "_Measures.Number of Sales",
-              "nativeQueryRef": "by Number of Sales",
-              "displayName": "by Number of Sales"
+              "queryRef": "_measures.Number of Orders",
+              "nativeQueryRef": "by Number of Orders",
+              "displayName": "by Number of Orders"
             }
           ],
           "fieldParameters": [
@@ -56,10 +56,10 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Parameter"
+                      "Entity": "param_metric"
                     }
                   },
-                  "Property": "Parameter"
+                  "Property": "parameter"
                 }
               },
               "index": 0,
@@ -75,10 +75,10 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Measures"
+                    "Entity": "_measures"
                   }
                 },
-                "Property": "Number of Sales"
+                "Property": "Number of Orders"
               }
             },
             "direction": "Descending"
@@ -313,6 +313,31 @@
               }
             }
           }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_measures"
+                    }
+                  },
+                  "Property": "Number of Orders"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 0
+                }
+              }
+            ]
+          }
         }
       ],
       "label": [
@@ -348,10 +373,10 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Donut chart title center"
+                  "Property": "Donut Chart Title Center"
                 }
               }
             }
@@ -476,10 +501,10 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Donut chart title"
+                  "Property": "Donut Chart Title"
                 }
               }
             },
@@ -499,15 +524,15 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "30a44ca1726cce12b1be",
+        "name": "1c44630c7c49544d619b",
         "field": {
           "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "Dim_Products"
+                "Entity": "dim_product"
               }
             },
-            "Property": "Product Category"
+            "Property": "product_category"
           }
         },
         "type": "Categorical"

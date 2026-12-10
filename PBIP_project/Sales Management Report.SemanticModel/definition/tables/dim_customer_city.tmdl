@@ -1,0 +1,20 @@
+/// Unique list of customer cities (VALUES of dim_customer[customer_city]). Use it for city slicers: it filters both sales and budget.
+table dim_customer_city
+	lineageTag: 683a31a7-4d50-4736-bb56-2b9a21b8a287
+
+	/// Unique customer city. Use in city slicers; filters sales and budget at once.
+	column customer_city
+		lineageTag: 84c23dfb-fa78-4123-9e71-239ec8e6243b
+		dataCategory: City
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: dim_customer[customer_city]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_customer_city = calculated
+		mode: import
+		source = VALUES(dim_customer[customer_city])
+
+	annotation PBI_Id = 6b9edba560014143a7517fdb287a4c31
+
