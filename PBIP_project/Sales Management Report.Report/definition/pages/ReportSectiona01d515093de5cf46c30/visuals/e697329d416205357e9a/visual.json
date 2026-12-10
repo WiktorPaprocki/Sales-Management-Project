@@ -20,49 +20,33 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
                   "Property": "Number of Customers"
                 }
               },
-              "queryRef": "_Measures.Number of Customers",
-              "nativeQueryRef": "Number of Customers"
+              "queryRef": "_measures.Number of Customers",
+              "nativeQueryRef": "Number of Customers1"
             },
             {
               "field": {
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Number of Sales"
+                  "Property": "Number of Orders"
                 }
               },
-              "queryRef": "_Measures.Nmber of Sales",
-              "nativeQueryRef": "Total Orders",
-              "displayName": "Total Orders"
+              "queryRef": "_measures.Number of Orders",
+              "nativeQueryRef": "Number of Orders"
             }
           ]
         }
       },
       "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "_Measures"
-                  }
-                },
-                "Property": "Number of Customers"
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
         "isDefaultSort": true
       }
     },
@@ -179,7 +163,7 @@
             }
           },
           "selector": {
-            "metadata": "_Measures.Number of Customers"
+            "metadata": "_measures.Number of Customers"
           }
         },
         {
@@ -193,7 +177,7 @@
             }
           },
           "selector": {
-            "metadata": "_Measures.Nmber of Sales"
+            "metadata": "_measures.Number of Orders"
           }
         }
       ],
@@ -229,6 +213,36 @@
           }
         }
       ],
+      "padding": [
+        {
+          "properties": {
+            "paddingUniform": {
+              "expr": {
+                "Literal": {
+                  "Value": "50L"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        },
+        {
+          "properties": {
+            "paddingUniform": {
+              "expr": {
+                "Literal": {
+                  "Value": "20L"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_measures.Number of Customers"
+          }
+        }
+      ],
       "image": [
         {
           "properties": {
@@ -253,7 +267,7 @@
                     "ResourcePackageItem": {
                       "PackageName": "RegisteredResources",
                       "PackageType": 1,
-                      "ItemName": "multy-user9689762570814179.png"
+                      "ItemName": "multy-user2844427337952333.png"
                     }
                   }
                 },
@@ -273,37 +287,30 @@
                 }
               }
             },
-            "imageAreaSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
-                }
-              }
-            },
             "size": {
               "expr": {
                 "Literal": {
-                  "Value": "100L"
-                }
-              }
-            },
-            "transparency": {
-              "expr": {
-                "Literal": {
-                  "Value": "0D"
+                  "Value": "120L"
                 }
               }
             },
             "padding": {
               "expr": {
                 "Literal": {
-                  "Value": "5L"
+                  "Value": "0L"
+                }
+              }
+            },
+            "imageAreaSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
                 }
               }
             }
           },
           "selector": {
-            "metadata": "_Measures.Number of Customers"
+            "metadata": "_measures.Number of Customers"
           }
         },
         {
@@ -329,7 +336,7 @@
                     "ResourcePackageItem": {
                       "PackageName": "RegisteredResources",
                       "PackageType": 1,
-                      "ItemName": "purchase-order-completed-shopp48778051200443207.png"
+                      "ItemName": "purchase-order-completed-shopp7024421925223722.png"
                     }
                   }
                 },
@@ -339,13 +346,6 @@
                       "Value": "'Normal'"
                     }
                   }
-                }
-              }
-            },
-            "imageAreaSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
                 }
               }
             },
@@ -359,7 +359,14 @@
             "size": {
               "expr": {
                 "Literal": {
-                  "Value": "100L"
+                  "Value": "120L"
+                }
+              }
+            },
+            "imageAreaSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
                 }
               }
             },
@@ -372,23 +379,7 @@
             }
           },
           "selector": {
-            "metadata": "_Measures.Nmber of Sales"
-          }
-        }
-      ],
-      "padding": [
-        {
-          "properties": {
-            "paddingUniform": {
-              "expr": {
-                "Literal": {
-                  "Value": "50L"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
+            "metadata": "_measures.Number of Orders"
           }
         }
       ]
@@ -501,5 +492,37 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "5766b3f8c830e0a44e9e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_measures"
+              }
+            },
+            "Property": "Number of Customers"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "70b841ef756172d16040",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_measures"
+              }
+            },
+            "Property": "Number of Orders"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

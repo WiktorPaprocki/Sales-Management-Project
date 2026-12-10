@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Customer"
+                      "Entity": "dim_customer_city"
                     }
                   },
-                  "Property": "Customer City"
+                  "Property": "customer_city"
                 }
               },
-              "queryRef": "Dim_Customer.Customer City",
-              "nativeQueryRef": "Customer City",
+              "queryRef": "dim_customer_city.customer_city",
+              "nativeQueryRef": "customer_city",
               "active": true
             }
           ]
@@ -39,15 +39,15 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Number of Sales"
+                  "Property": "Number of Orders"
                 }
               },
-              "queryRef": "_Measures.Number of Sales",
-              "nativeQueryRef": "by Number of Sales",
-              "displayName": "by Number of Sales"
+              "queryRef": "_measures.Number of Orders",
+              "nativeQueryRef": "by Number of Orders",
+              "displayName": "by Number of Orders"
             }
           ],
           "fieldParameters": [
@@ -56,10 +56,10 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Parameter"
+                      "Entity": "param_metric"
                     }
                   },
-                  "Property": "Parameter"
+                  "Property": "parameter"
                 }
               },
               "index": 0,
@@ -248,10 +248,10 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Map title"
+                  "Property": "Map Title"
                 }
               }
             },
@@ -359,5 +359,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "0fc4c2da75baf1b10ff0",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_customer_city"
+              }
+            },
+            "Property": "customer_city"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }

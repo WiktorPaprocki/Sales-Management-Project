@@ -4,10 +4,10 @@
   "position": {
     "x": 1536.6666666666667,
     "y": 5,
-    "z": 15000,
+    "z": 14000,
     "height": 48.333333333333336,
     "width": 370,
-    "tabOrder": 15000
+    "tabOrder": 14000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Parameter"
+                      "Entity": "param_metric"
                     }
                   },
-                  "Property": "Parameter"
+                  "Property": "parameter"
                 }
               },
-              "queryRef": "Parameter.Parameter",
-              "nativeQueryRef": "Parameter"
+              "queryRef": "param_metric.parameter",
+              "nativeQueryRef": "parameter"
             }
           ]
         }
@@ -48,7 +48,7 @@
                 "From": [
                   {
                     "Name": "p",
-                    "Entity": "Parameter",
+                    "Entity": "param_metric",
                     "Type": 0
                   }
                 ],
@@ -64,7 +64,7 @@
                                   "Source": "p"
                                 }
                               },
-                              "Property": "Parameter Fields"
+                              "Property": "parameter_fields"
                             }
                           }
                         ],
@@ -72,7 +72,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''_Measures''[Number of Sales]'"
+                                "Value": "'''_measures''[Number of Orders]'"
                               }
                             }
                           ]
@@ -86,10 +86,10 @@
                             "Column": {
                               "Expression": {
                                 "SourceRef": {
-                                  "Entity": "Parameter"
+                                  "Entity": "param_metric"
                                 }
                               },
-                              "Property": "Parameter"
+                              "Property": "parameter"
                             }
                           }
                         ],
@@ -100,7 +100,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'''_Measures''[Number of Sales]'"
+                                      "Value": "'''_measures''[Number of Orders]'"
                                     }
                                   }
                                 ]
@@ -113,10 +113,10 @@
                                 "Column": {
                                   "Expression": {
                                     "SourceRef": {
-                                      "Entity": "Parameter"
+                                      "Entity": "param_metric"
                                     }
                                   },
-                                  "Property": "Parameter Fields"
+                                  "Property": "parameter_fields"
                                 }
                               }
                             }
@@ -124,7 +124,7 @@
                         },
                         "valueMap": [
                           {
-                            "0": "by Number of Sales"
+                            "0": "by Number of Orders"
                           }
                         ]
                       }
@@ -567,15 +567,15 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "d4f1b58da62983546ad9",
+        "name": "7b79cff1de003f7ecff6",
         "field": {
           "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "Parameter"
+                "Entity": "param_metric"
               }
             },
-            "Property": "Parameter"
+            "Property": "parameter"
           }
         },
         "type": "Categorical"

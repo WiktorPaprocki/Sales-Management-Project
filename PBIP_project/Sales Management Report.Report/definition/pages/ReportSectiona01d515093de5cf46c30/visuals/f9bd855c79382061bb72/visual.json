@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "06d64931d2b7632a1947",
+  "name": "f9bd855c79382061bb72",
   "position": {
     "x": 6.3636363636363633,
-    "y": 756.36363636363626,
-    "z": 7000,
+    "y": 478.18181818181813,
+    "z": 14001,
     "height": 92.72727272727272,
     "width": 249.99999999999997,
-    "tabOrder": 6000
+    "tabOrder": 14001
   },
   "visual": {
     "visualType": "slicer",
@@ -20,16 +20,15 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Products"
+                      "Entity": "dim_customer_city"
                     }
                   },
-                  "Property": "Subcatergory"
+                  "Property": "customer_city"
                 }
               },
-              "queryRef": "Dim_Products.Sub Catergory",
-              "nativeQueryRef": "SubCatergory",
-              "active": true,
-              "displayName": "SubCatergory"
+              "queryRef": "dim_customer_city.customer_city",
+              "nativeQueryRef": "customer_city1",
+              "active": true
             }
           ]
         }
@@ -55,7 +54,7 @@
             "orientation": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "0D"
                 }
               }
             }
@@ -65,17 +64,17 @@
       "header": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
             "textSize": {
               "expr": {
                 "Literal": {
                   "Value": "10D"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -117,6 +116,26 @@
             }
           }
         }
+      ],
+      "selection": [
+        {
+          "properties": {
+            "singleSelect": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectAllCheckboxEnabled": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -130,10 +149,10 @@
                 }
               }
             },
-            "titleWrap": {
+            "text": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "'Customer City'"
                 }
               }
             },
@@ -144,10 +163,10 @@
                 }
               }
             },
-            "text": {
+            "bold": {
               "expr": {
                 "Literal": {
-                  "Value": "'Subcategory'"
+                  "Value": "true"
                 }
               }
             },
@@ -160,13 +179,6 @@
                       "Percent": 0
                     }
                   }
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
                 }
               }
             }
@@ -182,18 +194,29 @@
                   "Value": "false"
                 }
               }
-            },
-            "transparency": {
-              "expr": {
-                "Literal": {
-                  "Value": "0D"
-                }
-              }
             }
           }
         }
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "8e2b6b75e0cd8c7b26c8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_customer_city"
+              }
+            },
+            "Property": "customer_city"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }

@@ -10,7 +10,7 @@
     "tabOrder": 9000
   },
   "visual": {
-    "visualType": "columnChart",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Products"
+                      "Entity": "dim_product"
                     }
                   },
-                  "Property": "Product Name"
+                  "Property": "product_name"
                 }
               },
-              "queryRef": "Dim_Products.Product Name",
-              "nativeQueryRef": "Product Name",
+              "queryRef": "dim_product.product_name",
+              "nativeQueryRef": "product_name",
               "active": true
             }
           ]
@@ -39,15 +39,15 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Number of Sales"
+                  "Property": "Number of Orders"
                 }
               },
-              "queryRef": "_Measures.Number of Sales",
-              "nativeQueryRef": "by Number of Sales",
-              "displayName": "by Number of Sales"
+              "queryRef": "_measures.Number of Orders",
+              "nativeQueryRef": "by Number of Orders",
+              "displayName": "by Number of Orders"
             }
           ],
           "fieldParameters": [
@@ -56,10 +56,10 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Parameter"
+                      "Entity": "param_metric"
                     }
                   },
-                  "Property": "Parameter"
+                  "Property": "parameter"
                 }
               },
               "index": 0,
@@ -75,10 +75,10 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Measures"
+                    "Entity": "_measures"
                   }
                 },
-                "Property": "Number of Sales"
+                "Property": "Number of Orders"
               }
             },
             "direction": "Descending"
@@ -127,10 +127,10 @@
                         "Measure": {
                           "Expression": {
                             "SourceRef": {
-                              "Entity": "_Measures"
+                              "Entity": "_measures"
                             }
                           },
-                          "Property": "Gradient value"
+                          "Property": "Selected Metric Value"
                         }
                       },
                       "FillRule": {
@@ -260,19 +260,6 @@
             }
           }
         }
-      ],
-      "ribbonBands": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
       ]
     },
     "visualContainerObjects": {
@@ -284,10 +271,10 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "top 10 products Title"
+                  "Property": "Top 10 Products Title"
                 }
               }
             },
@@ -406,12 +393,13 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "4466aaac54db254d4dbb",
+        "name": "f9d9e21eaea74a50a8ac",
+        "ordinal": 0,
         "field": {
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "_Measures"
+                "Entity": "_measures"
               }
             },
             "Property": "Product Rank"
@@ -423,7 +411,7 @@
           "From": [
             {
               "Name": "_",
-              "Entity": "_Measures",
+              "Entity": "_measures",
               "Type": 0
             }
           ],
@@ -455,19 +443,20 @@
         "howCreated": "User"
       },
       {
-        "name": "b842a81fb9c5bfbfd873",
+        "name": "92d7bd61f745ed292e33",
         "field": {
           "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "Dim_Products"
+                "Entity": "dim_product"
               }
             },
-            "Property": "Product Name"
+            "Property": "product_name"
           }
         },
         "type": "Categorical"
       }
-    ]
+    ],
+    "filterSortOrder": "Custom"
   }
 }

@@ -105,7 +105,7 @@ table LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b
 
 	partition LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b = calculated
 		mode: import
-		source = Calendar(Date(Year(MIN('Fact_Internet_Sales'[ShipDate])), 1, 1), Date(Year(MAX('Fact_Internet_Sales'[ShipDate])), 12, 31))
+		source = Calendar(Date(Year(MIN('fact_internet_sales'[ship_date])), 1, 1), Date(Year(MAX('fact_internet_sales'[ship_date])), 12, 31))
 
 	annotation __PBI_LocalDateTable = true
 

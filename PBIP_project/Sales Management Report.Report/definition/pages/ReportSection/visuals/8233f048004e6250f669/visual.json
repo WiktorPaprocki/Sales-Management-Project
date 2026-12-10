@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Customer"
+                      "Entity": "dim_customer_city"
                     }
                   },
-                  "Property": "Customer City"
+                  "Property": "customer_city"
                 }
               },
-              "queryRef": "Dim_Customer.Customer City",
-              "nativeQueryRef": "Customer City",
+              "queryRef": "dim_customer_city.customer_city",
+              "nativeQueryRef": "customer_city1",
               "active": true
             }
           ]
@@ -126,6 +126,13 @@
                   "Value": "false"
                 }
               }
+            },
+            "selectAllCheckboxEnabled": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
             }
           }
         }
@@ -193,5 +200,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b82d16f019b8ff41d57f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_customer_city"
+              }
+            },
+            "Property": "customer_city"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }

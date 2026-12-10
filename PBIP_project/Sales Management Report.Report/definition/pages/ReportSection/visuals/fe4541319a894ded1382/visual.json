@@ -20,16 +20,15 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Products"
+                      "Entity": "dim_product"
                     }
                   },
-                  "Property": "Subcatergory"
+                  "Property": "product_subcategory"
                 }
               },
-              "queryRef": "Dim_Products.Sub Catergory",
-              "nativeQueryRef": "SubCatergory",
-              "active": true,
-              "displayName": "SubCatergory"
+              "queryRef": "dim_product.product_subcategory",
+              "nativeQueryRef": "product_subcategory",
+              "active": true
             }
           ]
         }
@@ -117,6 +116,19 @@
             }
           }
         }
+      ],
+      "selection": [
+        {
+          "properties": {
+            "selectAllCheckboxEnabled": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -147,7 +159,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Subcategory'"
+                  "Value": "'Product Subcategory'"
                 }
               }
             },
@@ -195,5 +207,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b44966ec79a915153d79",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_product"
+              }
+            },
+            "Property": "product_subcategory"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }

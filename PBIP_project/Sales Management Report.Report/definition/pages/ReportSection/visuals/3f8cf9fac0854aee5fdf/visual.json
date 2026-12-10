@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Calendar"
+                      "Entity": "dim_calendar"
                     }
                   },
-                  "Property": "Year_month"
+                  "Property": "year_month"
                 }
               },
-              "queryRef": "Dim_Calendar.Year_month",
-              "nativeQueryRef": "Year_month",
+              "queryRef": "dim_calendar.year_month",
+              "nativeQueryRef": "year_month",
               "active": true
             },
             {
@@ -35,14 +35,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Calendar"
+                      "Entity": "dim_calendar"
                     }
                   },
-                  "Property": "Day"
+                  "Property": "day"
                 }
               },
-              "queryRef": "Dim_Calendar.Day",
-              "nativeQueryRef": "Day",
+              "queryRef": "dim_calendar.day",
+              "nativeQueryRef": "day",
               "active": false
             }
           ]
@@ -54,14 +54,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "_measures"
                     }
                   },
-                  "Property": "Number of Sales"
+                  "Property": "Number of Orders"
                 }
               },
-              "queryRef": "_Measures.Number of Sales",
-              "nativeQueryRef": "Number of Sales"
+              "queryRef": "_measures.Number of Orders",
+              "nativeQueryRef": "Number of Orders"
             }
           ]
         }
@@ -164,7 +164,47 @@
                   "Value": "11D"
                 }
               }
+            },
+            "enableDetailDataLabel": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelContentLayout": {
+              "expr": {
+                "Literal": {
+                  "Value": "'MultiLine'"
+                }
+              }
             }
+          }
+        },
+        {
+          "properties": {
+            "dynamicLabelDetail": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_measures"
+                    }
+                  },
+                  "Property": "Number of Orders vs Previous Month"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "highlightMatching": 1
           }
         }
       ],
@@ -346,6 +386,33 @@
             }
           }
         }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vs Previous Month (%)'"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
@@ -353,15 +420,43 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "ca7faa55ab65c1a97ef7",
+        "name": "585a68ccfd29c520c116",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendar"
+              }
+            },
+            "Property": "year_month"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ab7dd189bc29cb7fc3f4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendar"
+              }
+            },
+            "Property": "day"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d81134d2783744341677",
         "field": {
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "_Measures"
+                "Entity": "_measures"
               }
             },
-            "Property": "Number of Sales"
+            "Property": "Number of Orders"
           }
         },
         "type": "Advanced"
