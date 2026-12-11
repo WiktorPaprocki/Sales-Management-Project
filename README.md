@@ -23,7 +23,7 @@ Based on this request, the following user stories were defined to ensure that th
 | 4    | Sales Manager        | A dashboard overview of Internet Sales vs budget   | Can follow sales over time against budget                               | A Power BI dashboard with graphs comparing sales against budget      |
 
 ## SQL Data Cleaning, Transformation and Exploration
-Files: [SQL Data Exploration.sql](SQL%20Data%20Exploration.sql)<img width="1697" height="1072" alt="Zrzut ekranu 2026-12-11 233353" src="https://github.com/user-attachments/assets/a8238001-8c01-4f9f-801b-c62c77f49786" />
+Files: [SQL Data Exploration.sql](SQL%20Data%20Exploration.sql)
 
 
 The data model is built from the following SQL objects:
