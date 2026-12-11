@@ -142,14 +142,6 @@ Highlights:
 
 The technical documentation and the user guide were drafted with Claude Desktop (Anthropic) connected to semantic model and then reviewed, adjusted and edited by me.
 
-## Getting Started
-1. Install SQL Server Express (instance `SQLEXPRESS`) and SQL Server Management Studio.
-2. Restore `AdventureWorksDW2019` from the Microsoft `.bak` file.
-3. Create the views `v_fact_internet_sales` and `v_dim_customer` (see the documentation).
-4. Open the PBIP project in Power BI Desktop.
-5. In Power Query, point the `fact_budget` and `fact_budget_orders` sources to the CSV files in your local copy of the repository, and check the server name (`localhost\SQLEXPRESS`).
-6. Refresh the model.
-
 ## Data Refresh
 The report is designed to refresh once a day (user story 1). After publishing to Power BI Service, a scheduled refresh can be configured with an on-premises data gateway, because the data comes from a local SQL Server and local CSV budget files.
 
