@@ -23,7 +23,7 @@ Based on this request, the following user stories were defined to ensure that th
 | 4    | Sales Manager        | A dashboard overview of Internet Sales vs budget   | Can follow sales over time against budget                               | A Power BI dashboard with graphs comparing sales against budget      |
 
 ## SQL Data Cleaning, Transformation and Exploration
-Files: [SQL Data Exploration.sql](SQL%20Data%20Exploration.sql), [SQL table queries.sql](SQL%20table%20queries.sql)
+File: [SQL Data Exploration.sql](SQL%20Data%20Exploration.sql)
 
 The data model is built from the following SQL objects:
 - `dbo.v_fact_internet_sales`: view on `FactInternetSales`, columns renamed to snake_case, dates shifted by +9 years. The 2021-2022 filter is applied in Power Query.
