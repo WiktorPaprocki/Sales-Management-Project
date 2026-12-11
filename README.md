@@ -23,15 +23,83 @@ Based on this request, the following user stories were defined to ensure that th
 | 4    | Sales Manager        | A dashboard overview of Internet Sales vs budget   | Can follow sales over time against budget                               | A Power BI dashboard with graphs comparing sales against budget      |
 
 ## SQL Data Cleaning, Transformation and Exploration
-File: [SQL Data Exploration.sql](SQL%20Data%20Exploration.sql)
+Files: [SQL Data Exploration.sql](SQL%20Data%20Exploration.sql)<img width="1697" height="1072" alt="Zrzut ekranu 2026-12-11 233353" src="https://github.com/user-attachments/assets/a8238001-8c01-4f9f-801b-c62c77f49786" />
+
 
 The data model is built from the following SQL objects:
-- `dbo.v_fact_internet_sales`: view on `FactInternetSales`, columns renamed to snake_case, dates shifted by +9 years. The 2021-2022 filter is applied in Power Query.
+- `dbo.v_fact_internet_sales`: view on `FactInternetSales`, columns renamed to snake_case, dates shifted by +9 years.
 - `dbo.v_dim_customer`: view on `DimCustomer` joined to `DimGeography` for the customer city.
-- Product query: `DimProduct` joined to subcategory and category, with the status `Outdated` where the source status is empty.
+- Product query (in Power Query): `DimProduct` joined to subcategory and category, with the status `Outdated` where the source status is empty.
 
 I also explored the data and made a preliminary analysis in MS SQL Server.
 
+### Views
+The sample database contains orders from 2010-2014. The views shift all dates by +9 years, so the report works on 2021-2022.
+
+```sql
+USE AdventureWorksDW2019;
+GO
+
+CREATE OR ALTER VIEW dbo.v_fact_internet_sales AS
+SELECT
+    ProductKey                                AS product_key,
+    CAST(DATEADD(YEAR, 9, OrderDate) AS date) AS order_date,
+    CAST(DATEADD(YEAR, 9, DueDate)   AS date) AS due_date,
+    CAST(DATEADD(YEAR, 9, ShipDate)  AS date) AS ship_date,
+    CustomerKey                               AS customer_key,
+    SalesOrderNumber                          AS sales_order_number,
+    SalesAmount                               AS sales_amount
+FROM dbo.FactInternetSales;
+GO
+
+CREATE OR ALTER VIEW dbo.v_dim_customer AS
+SELECT
+    cust.CustomerKey                                         AS customer_key,
+    cust.FirstName                                           AS first_name,
+    cust.LastName                                            AS last_name,
+    cust.FirstName + ' ' + cust.LastName                     AS full_name,
+    CAST(DATEADD(YEAR, 9, cust.DateFirstPurchase) AS date)   AS date_first_purchase,
+    cust.YearlyIncome                                        AS yearly_income,
+    cust.CommuteDistance                                     AS commute_distance,
+    geo.City                                                 AS customer_city
+FROM dbo.DimCustomer AS cust
+LEFT JOIN dbo.DimGeography AS geo
+    ON geo.GeographyKey = cust.GeographyKey;
+GO
+```
+
+### Queries used in Power Query
+Power BI reads the data with native queries (server `localhost\SQLEXPRESS`, database `AdventureWorksDW2019`). The date filter of the fact table is applied here, with a date literal that does not depend on the language setting.
+
+```sql
+-- Fact_Internet_Sales
+SELECT *
+FROM dbo.v_fact_internet_sales
+WHERE order_date BETWEEN '20210101' AND '20221231';
+
+-- Dim_Customer
+SELECT *
+FROM dbo.v_dim_customer;
+
+-- Dim_Products
+SELECT
+    prod.ProductKey                     AS product_key,
+    prod.ProductAlternateKey            AS product_code,
+    prod.EnglishProductName             AS product_name,
+    prod.Color                          AS product_color,
+    prod.Size                           AS product_size,
+    prod.ProductLine                    AS product_line,
+    prod.ModelName                      AS product_model_name,
+    prod.EnglishDescription             AS product_description,
+    sub.EnglishProductSubcategoryName   AS product_subcategory,
+    cat.EnglishProductCategoryName      AS product_category,
+    COALESCE(prod.Status, 'Outdated')   AS product_status
+FROM dbo.DimProduct AS prod
+LEFT JOIN dbo.DimProductSubcategory AS sub
+    ON prod.ProductSubcategoryKey = sub.ProductSubcategoryKey
+LEFT JOIN dbo.DimProductCategory AS cat
+    ON sub.ProductCategoryKey = cat.ProductCategoryKey;
+```
 ### Budgets
 Both budgets are sample (synthetic) CSV files connected to the data model:
 - `fact_budget.csv`: sales value budget, one row per month x customer city x product (2021-2022, total 22.04M).
@@ -40,7 +108,7 @@ Both budgets are sample (synthetic) CSV files connected to the data model:
 ## Power BI Report
 I connected Power BI to MS SQL Server, imported the tables and the budget files, created relationships (see below), built a Calendar table with DAX and set proper data types. The project is stored in the PBIP format (`PBIP_project`), which works well with Git.
 
-![Data model](docs/images/data-model.png)
+![Data model](https://github.com/user-attachments/assets/69975825-ae7f-420e-b24a-8ca7e732d9aa)
 
 Star schema: facts `fact_internet_sales`, `fact_budget`, `fact_budget_orders`; dimensions `dim_calendar`, `dim_customer`, `dim_product`, `dim_customer_city`; field parameter `param_metric`; measures in `_measures`.
 
