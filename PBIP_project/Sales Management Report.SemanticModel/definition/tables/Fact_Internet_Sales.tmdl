@@ -1,88 +1,75 @@
-/// Internet sales fact, one row per order line. Source: AdventureWorksDW2019, FactInternetSales. Only order_date is related to dim_calendar.
+/// Internet sales fact, one row per order line, order dates 2021-01-01 to 2022-12-31. Source: AdventureWorksDW2019, FactInternetSales. Only order_date is related to dim_calendar.
 table fact_internet_sales
 	lineageTag: 00bdfcb5-c4c1-4144-9ccf-34244cf3991b
 
-	/// Foreign key to dim_product[product_key].
 	column product_key
 		dataType: int64
 		formatString: 0
-		lineageTag: 203a2dab-2986-46f8-a044-3ce11f037cca
+		lineageTag: a4250085-7a87-41ed-bfbc-e668e97da4f5
 		summarizeBy: none
-		sourceColumn: ProductKey
+		sourceColumn: product_key
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Order date. Active relationship to dim_calendar[date].
 	column order_date
 		dataType: dateTime
-		formatString: Short Date
-		lineageTag: 7266855c-1e41-4e35-897a-a00ef763e811
+		formatString: General Date
+		lineageTag: 456e4e72-df34-42f0-9321-882aba55af2a
 		summarizeBy: none
-		sourceColumn: OrderDate
+		sourceColumn: order_date
 
 		annotation SummarizationSetBy = Automatic
 
-		annotation UnderlyingDateTimeDataType = Date
-
-	/// Date the order is due. Not related to dim_calendar.
 	column due_date
 		dataType: dateTime
-		formatString: Short Date
-		lineageTag: c8db7e1d-4a5c-4435-86e9-7621b5e4323b
+		formatString: General Date
+		lineageTag: 18c24617-6ae5-425a-8a0e-6e964f7abdc5
 		summarizeBy: none
-		sourceColumn: DueDate
+		sourceColumn: due_date
 
 		variation Variation
 			isDefault
-			relationship: b329f63c-f8cd-4e06-b4a0-11f0172a7e64
-			defaultHierarchy: LocalDateTable_08954fda-66cb-4d04-a49c-1be8c31b4ba7.'Date Hierarchy'
+			relationship: e36097c4-d078-46e3-877d-a34cda8f3c13
+			defaultHierarchy: LocalDateTable_701cdd52-6d0d-478f-ab8c-53e3ed84954e.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 
-		annotation UnderlyingDateTimeDataType = Date
-
-	/// Date the order was shipped. Not related to dim_calendar.
 	column ship_date
 		dataType: dateTime
-		formatString: Short Date
-		lineageTag: 192a1da1-4f3b-4b37-8f4c-5d85b886305c
+		formatString: General Date
+		lineageTag: 9161e3d4-ede3-448b-930f-51d4018afd2d
 		summarizeBy: none
-		sourceColumn: ShipDate
+		sourceColumn: ship_date
 
 		variation Variation
 			isDefault
-			relationship: 1224edbc-a1ea-4167-91e3-951603adc92a
-			defaultHierarchy: LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b.'Date Hierarchy'
+			relationship: c74a5ddd-9745-4d53-b701-2c36871bc149
+			defaultHierarchy: LocalDateTable_44565441-b48b-477f-89fa-82ba5b5788c8.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 
-		annotation UnderlyingDateTimeDataType = Date
-
-	/// Foreign key to dim_customer[customer_key].
 	column customer_key
 		dataType: int64
 		formatString: 0
-		lineageTag: 06b5c580-fe6f-4444-a4a0-9d912d68155c
+		lineageTag: 7c025116-75d5-43b3-a3e9-d0daae9cabee
 		summarizeBy: none
-		sourceColumn: CustomerKey
+		sourceColumn: customer_key
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Order identifier; one order spans several lines. Counted in Number of Orders.
 	column sales_order_number
 		dataType: string
-		lineageTag: 9f686c44-83a6-4b95-a392-8911c92d7a6a
+		lineageTag: 95aa3745-78f3-413f-8c5e-73358c2f4ad5
 		summarizeBy: none
-		sourceColumn: SalesOrderNumber
+		sourceColumn: sales_order_number
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Sales value of the order line. Use the measure Total Sales Value instead of summing the column.
 	column sales_amount
 		dataType: double
-		lineageTag: a5ea9b89-702e-45c0-909f-040e693c62ff
+		lineageTag: 6ec6251a-219b-4534-969a-11d7f213d53a
 		summarizeBy: sum
-		sourceColumn: SalesAmount
+		sourceColumn: sales_amount
 
 		annotation SummarizationSetBy = Automatic
 
@@ -92,21 +79,9 @@ table fact_internet_sales
 		mode: import
 		source =
 				let
-				    Source = Sql.Database("WIKTOR\SQLEXPRESS", "AdventureWorksDW2019", [Query="SELECT #(lf)#(tab)ProductKey, #(lf)#(tab)OrderDateKey, #(lf)#(tab)DueDateKey, #(lf)#(tab)ShipDateKey, #(lf)#(tab)CustomerKey, #(lf)#(tab)SalesOrderNumber, #(lf)#(tab)SalesAmount#(lf)FROM #(lf)#(tab)FactInternetSales#(lf)WHERE #(lf)#(tab)LEFT(OrderDateKey, 4) >= YEAR(GETDATE()) - 2#(lf)ORDER BY #(lf)#(tab)OrderDateKey #(lf)"]),
-				    #"Duplicated Column" = Table.DuplicateColumn(Source, "OrderDateKey", "OrderDateKey - Copy"),
-				    #"Changed Type with Locale" = Table.TransformColumnTypes(#"Duplicated Column", {{"OrderDateKey - Copy", type date}}, "YYYYMMDD"),
-				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type with Locale",{"OrderDateKey - Copy"}),
-				    #"Inserted Date" = Table.AddColumn(#"Removed Columns", "Date", each Date.From(Text.From([OrderDateKey], "pl-PL")), type date),
-				    #"Renamed Columns" = Table.RenameColumns(#"Inserted Date",{{"Date", "OrderDate"}}),
-				    #"Inserted Date1" = Table.AddColumn(#"Renamed Columns", "Date", each Date.From(Text.From([DueDateKey], "pl-PL")), type date),
-				    #"Renamed Columns1" = Table.RenameColumns(#"Inserted Date1",{{"Date", "DueDate"}}),
-				    #"Inserted Date2" = Table.AddColumn(#"Renamed Columns1", "Date", each Date.From(Text.From([ShipDateKey], "pl-PL")), type date),
-				    #"Renamed Columns2" = Table.RenameColumns(#"Inserted Date2",{{"Date", "ShipDate"}}),
-				    #"Removed Columns1" = Table.RemoveColumns(#"Renamed Columns2",{"OrderDateKey", "DueDateKey", "ShipDateKey"}),
-				    #"Reordered Columns" = Table.ReorderColumns(#"Removed Columns1",{"ProductKey", "OrderDate", "DueDate", "ShipDate", "CustomerKey", "SalesOrderNumber", "SalesAmount"}),
-				    #"Renamed Columns3" = Table.RenameColumns(#"Reordered Columns",{{"DueDate", "DueDate"}, {"OrderDate", "OrderDate"}, {"SalesAmount", "SalesAmount"}})
+				    Source = Sql.Database("localhost\SQLEXPRESS", "AdventureWorksDW2019", [Query = "SELECT #(lf)#(tab)*#(lf)FROM#(lf)[dbo].[v_fact_internet_sales]#(lf)WHERE #(lf)order_date BETWEEN '20210101'   AND '20221231'", CreateNavigationProperties = false])
 				in
-				    #"Renamed Columns3"
+				    Source
 
 	annotation PBI_NavigationStepName = Navigation
 

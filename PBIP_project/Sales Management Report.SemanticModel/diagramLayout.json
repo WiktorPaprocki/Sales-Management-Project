@@ -36,8 +36,8 @@
         },
         {
           "location": {
-            "x": 352.82142704554963,
-            "y": 57.142857142857146
+            "x": 704.24999847412107,
+            "y": 0
           },
           "nodeIndex": "dim_calendar",
           "nodeLineageTag": "24443d9d-60c8-41c5-b5c9-df11d3f0da07",
@@ -49,8 +49,8 @@
         },
         {
           "location": {
-            "x": 1070.8071428571427,
-            "y": 195.71428571428561
+            "x": 1479.3785714285716,
+            "y": 494.28571428571416
           },
           "nodeIndex": "dim_customer",
           "nodeLineageTag": "1df2caee-097e-4017-95a3-e26e46e050da",
@@ -101,8 +101,8 @@
         },
         {
           "location": {
-            "x": 1414.2857142857144,
-            "y": 192.32142857142853
+            "x": 1377.1428571428573,
+            "y": 148.03571428571425
           },
           "nodeIndex": "dim_customer_city",
           "nodeLineageTag": "683a31a7-4d50-4736-bb56-2b9a21b8a287",
@@ -111,6 +111,19 @@
             "width": 234
           },
           "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 1178.2857142857147,
+            "y": 546.60714939662387
+          },
+          "nodeIndex": "fact_budget_orders",
+          "nodeLineageTag": "2099dd59-6fee-4722-8d00-fef7b6ffac45",
+          "size": {
+            "height": 214.85714285714289,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "All tables",

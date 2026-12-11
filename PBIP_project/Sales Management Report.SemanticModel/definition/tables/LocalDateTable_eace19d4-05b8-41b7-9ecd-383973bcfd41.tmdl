@@ -1,11 +1,13 @@
-table DateTableTemplate_2882281d-a247-4811-b460-f619087237f0
+table LocalDateTable_eace19d4-05b8-41b7-9ecd-383973bcfd41
 	isHidden
-	isPrivate
-	lineageTag: 5b3ff813-62fe-402b-9254-a41c5e3e30e8
+	showAsVariationsOnly
+	lineageTag: 84c67fe0-3544-4e83-b19e-1ee2f0aa7fcd
 
 	column Date
+		dataType: dateTime
 		isHidden
-		lineageTag: 2a7a5841-8c23-4a2e-8df6-163660fbc7e6
+		formatString: General Date
+		lineageTag: afa27664-40ef-4856-b0c4-c6e079f4e47e
 		dataCategory: PaddedDateTableDates
 		summarizeBy: none
 		isNameInferred
@@ -14,8 +16,10 @@ table DateTableTemplate_2882281d-a247-4811-b460-f619087237f0
 		annotation SummarizationSetBy = User
 
 	column Year = YEAR([Date])
+		dataType: int64
 		isHidden
-		lineageTag: 060a1be5-346d-479e-b6ce-4b37a4ff7966
+		formatString: 0
+		lineageTag: 2d87581f-7368-41fa-a230-ce0566eb094a
 		dataCategory: Years
 		summarizeBy: none
 
@@ -24,8 +28,10 @@ table DateTableTemplate_2882281d-a247-4811-b460-f619087237f0
 		annotation TemplateId = Year
 
 	column MonthNo = MONTH([Date])
+		dataType: int64
 		isHidden
-		lineageTag: cd989dce-528d-41a5-a4a0-ccaa2aad7bcd
+		formatString: 0
+		lineageTag: 4b3d30ba-fea6-4f1c-87f2-775ea3f95e95
 		dataCategory: MonthOfYear
 		summarizeBy: none
 
@@ -34,8 +40,9 @@ table DateTableTemplate_2882281d-a247-4811-b460-f619087237f0
 		annotation TemplateId = MonthNumber
 
 	column Month = FORMAT([Date], "MMMM")
+		dataType: string
 		isHidden
-		lineageTag: ab1fceb4-dc61-4004-a70d-e9c571c76148
+		lineageTag: 1041979b-3cca-40e7-a894-776baf573077
 		dataCategory: Months
 		summarizeBy: none
 		sortByColumn: MonthNo
@@ -45,8 +52,10 @@ table DateTableTemplate_2882281d-a247-4811-b460-f619087237f0
 		annotation TemplateId = Month
 
 	column QuarterNo = INT(([MonthNo] + 2) / 3)
+		dataType: int64
 		isHidden
-		lineageTag: e4c8d1f2-015a-453e-b9bb-0d8e4383f7bc
+		formatString: 0
+		lineageTag: 30be3a7e-7dc2-42c1-b757-d5747b37a807
 		dataCategory: QuarterOfYear
 		summarizeBy: none
 
@@ -55,8 +64,9 @@ table DateTableTemplate_2882281d-a247-4811-b460-f619087237f0
 		annotation TemplateId = QuarterNumber
 
 	column Quarter = "Qtr " & [QuarterNo]
+		dataType: string
 		isHidden
-		lineageTag: 7fee9c8a-0552-4f70-b323-b10314a989d1
+		lineageTag: 207c3001-7bd4-4eba-905d-054d8927e849
 		dataCategory: Quarters
 		summarizeBy: none
 		sortByColumn: QuarterNo
@@ -66,8 +76,10 @@ table DateTableTemplate_2882281d-a247-4811-b460-f619087237f0
 		annotation TemplateId = Quarter
 
 	column Day = DAY([Date])
+		dataType: int64
 		isHidden
-		lineageTag: bf0b023c-c760-4fc0-80df-9ed782904212
+		formatString: 0
+		lineageTag: 228faa27-a205-4368-924a-e681c4f008c1
 		dataCategory: DayOfMonth
 		summarizeBy: none
 
@@ -76,31 +88,29 @@ table DateTableTemplate_2882281d-a247-4811-b460-f619087237f0
 		annotation TemplateId = Day
 
 	hierarchy 'Date Hierarchy'
-		lineageTag: a1e69b49-93cb-4d3c-be80-f19142b550bd
+		lineageTag: 3e5be77a-aff9-4d4a-a447-515a4ada6503
 
 		level Year
-			lineageTag: 24716c38-551b-42ae-967f-8f2415a30785
+			lineageTag: 19d052bb-bef3-41ab-8ed8-8629519b435f
 			column: Year
 
 		level Quarter
-			lineageTag: 1f126c24-e76b-403c-bcdc-4ddba834d4fd
+			lineageTag: a81cc18c-774a-46fa-aecb-10de23af31ce
 			column: Quarter
 
 		level Month
-			lineageTag: c788149e-aaf6-4183-9516-b6b408e27125
+			lineageTag: 841ca254-0893-43ed-a08d-c94b3406c297
 			column: Month
 
 		level Day
-			lineageTag: 18417f53-d596-4043-8a43-1912540d3625
+			lineageTag: 31d3f566-d8c7-4007-87ca-7ff270aceff2
 			column: Day
 
 		annotation TemplateId = DateHierarchy
 
-	partition DateTableTemplate_2882281d-a247-4811-b460-f619087237f0-72284096-6520-48d8-8750-8d58a6cf1067 = calculated
+	partition LocalDateTable_eace19d4-05b8-41b7-9ecd-383973bcfd41 = calculated
 		mode: import
-		source = Calendar(Date(2015,1,1), Date(2015,1,1))
+		source = Calendar(Date(Year(MIN('dim_customer'[date_first_purchase])), 1, 1), Date(Year(MAX('dim_customer'[date_first_purchase])), 12, 31))
 
-	annotation __PBI_TemplateDateTable = true
-
-	annotation DefaultItem = DateHierarchy
+	annotation __PBI_LocalDateTable = true
 

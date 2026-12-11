@@ -1,0 +1,4901 @@
+﻿budget_date,customer_city,budget_orders
+2021-01-01,Beaverton,2
+2021-01-01,Bellflower,3
+2021-01-01,Bellingham,3
+2021-01-01,Bendigo,4
+2021-01-01,Berkeley,3
+2021-01-01,Berks,1
+2021-01-01,Berkshire,1
+2021-01-01,Berlin,4
+2021-01-01,Beverly Hills,1
+2021-01-01,Billericay,1
+2021-01-01,Birmingham,1
+2021-01-01,Bobigny,1
+2021-01-01,Bottrop,1
+2021-01-01,Bremerton,3
+2021-01-01,Brisbane,3
+2021-01-01,Burbank,3
+2021-01-01,Burien,2
+2021-01-01,Burlingame,2
+2021-01-01,Bury,1
+2021-01-01,Caloundra,4
+2021-01-01,Chatou,1
+2021-01-01,Cheltenham,1
+2021-01-01,Chula Vista,3
+2021-01-01,Cliffside,2
+2021-01-01,Cloverdale,4
+2021-01-01,Coffs Harbour,2
+2021-01-01,Colma,2
+2021-01-01,Colombes,1
+2021-01-01,Colomiers,1
+2021-01-01,Concord,2
+2021-01-01,Coronado,1
+2021-01-01,Corvallis,1
+2021-01-01,Courbevoie,1
+2021-01-01,Cranbourne,2
+2021-01-01,Croix,1
+2021-01-01,Daly City,1
+2021-01-01,Darlinghurst,1
+2021-01-01,Darmstadt,1
+2021-01-01,Downey,1
+2021-01-01,Drancy,1
+2021-01-01,Dresden,1
+2021-01-01,Dunkerque,1
+2021-01-01,East Brisbane,2
+2021-01-01,Edmonds,1
+2021-01-01,Eilenburg,1
+2021-01-01,El Cajon,1
+2021-01-01,Erlangen,1
+2021-01-01,Esher-Molesey,1
+2021-01-01,Essen,1
+2021-01-01,Everett,1
+2021-01-01,Findon,3
+2021-01-01,Frankfurt,2
+2021-01-01,Frankfurt am Main,1
+2021-01-01,Fremont,1
+2021-01-01,Gateshead,1
+2021-01-01,Geelong,4
+2021-01-01,Glendale,1
+2021-01-01,Gold Coast,4
+2021-01-01,Goulburn,3
+2021-01-01,Grossmont,1
+2021-01-01,Hamburg,2
+2021-01-01,Haney,1
+2021-01-01,Hawthorne,3
+2021-01-01,Hervey Bay,3
+2021-01-01,Hobart,4
+2021-01-01,Hof,1
+2021-01-01,Imperial Beach,1
+2021-01-01,Ingolstadt,1
+2021-01-01,Issaquah,1
+2021-01-01,Kassel,1
+2021-01-01,Kiel,1
+2021-01-01,Kirkby,1
+2021-01-01,Kirkland,1
+2021-01-01,La Jolla,1
+2021-01-01,Lake Oswego,1
+2021-01-01,Lakewood,1
+2021-01-01,Lancaster,1
+2021-01-01,Lane Cove,3
+2021-01-01,Langford,1
+2021-01-01,Langley,1
+2021-01-01,Lavender Bay,2
+2021-01-01,Lebanon,2
+2021-01-01,Leeds,1
+2021-01-01,Leipzig,1
+2021-01-01,Lemon Grove,1
+2021-01-01,Les Ulis,2
+2021-01-01,Lieusaint,1
+2021-01-01,Lille,1
+2021-01-01,Lincoln Acres,1
+2021-01-01,Liverpool,1
+2021-01-01,London,12
+2021-01-01,Long Beach,1
+2021-01-01,Los Angeles,1
+2021-01-01,Lynnwood,1
+2021-01-01,Maidenhead,1
+2021-01-01,Malabar,3
+2021-01-01,Marysville,1
+2021-01-01,Matraville,2
+2021-01-01,Melbourne,3
+2021-01-01,Melton,3
+2021-01-01,Metchosin,1
+2021-01-01,Metz,1
+2021-01-01,Mill Valley,1
+2021-01-01,Milsons Point,2
+2021-01-01,Milton Keynes,2
+2021-01-01,Milwaukie,2
+2021-01-01,Morangis,1
+2021-01-01,Mühlheim,1
+2021-01-01,München,2
+2021-01-01,N. Vancouver,1
+2021-01-01,National City,1
+2021-01-01,Neunkirchen,1
+2021-01-01,Newcastle,2
+2021-01-01,Newcastle upon Tyne,1
+2021-01-01,Newport Beach,1
+2021-01-01,Newton,1
+2021-01-01,North Ryde,4
+2021-01-01,North Sydney,2
+2021-01-01,Novato,1
+2021-01-01,Oak Bay,2
+2021-01-01,Oakland,2
+2021-01-01,Offenbach,1
+2021-01-01,Olympia,1
+2021-01-01,Oregon City,1
+2021-01-01,Orleans,2
+2021-01-01,Oxford,2
+2021-01-01,Oxon,1
+2021-01-01,Paderborn,2
+2021-01-01,Palo Alto,1
+2021-01-01,Pantin,1
+2021-01-01,Paris,10
+2021-01-01,Paris La Defense,1
+2021-01-01,Perth,3
+2021-01-01,Peterborough,1
+2021-01-01,Port Hammond,1
+2021-01-01,Port Macquarie,3
+2021-01-01,Port Orchard,1
+2021-01-01,Portland,1
+2021-01-01,Puyallup,1
+2021-01-01,Redmond,1
+2021-01-01,Redwood City,1
+2021-01-01,Renton,1
+2021-01-01,Rhodes,3
+2021-01-01,Rockhampton,3
+2021-01-01,Roissy en Brie,1
+2021-01-01,Roubaix,1
+2021-01-01,Royal Oak,1
+2021-01-01,Runcorn,1
+2021-01-01,Saarbrücken,1
+2021-01-01,Saarlouis,1
+2021-01-01,Saint Germain en Laye,1
+2021-01-01,Saint Ouen,2
+2021-01-01,Saint-Denis,1
+2021-01-01,Salem,1
+2021-01-01,Salzgitter,1
+2021-01-01,San Carlos,1
+2021-01-01,San Diego,1
+2021-01-01,San Francisco,1
+2021-01-01,San Gabriel,1
+2021-01-01,Santa Cruz,2
+2021-01-01,Santa Monica,2
+2021-01-01,Seaford,3
+2021-01-01,Seattle,1
+2021-01-01,Sedro Woolley,2
+2021-01-01,Shawnee,1
+2021-01-01,Silverwater,3
+2021-01-01,Solingen,1
+2021-01-01,Sooke,1
+2021-01-01,South Melbourne,2
+2021-01-01,Spokane,1
+2021-01-01,Spring Valley,1
+2021-01-01,Springwood,2
+2021-01-01,St. Leonards,2
+2021-01-01,Stoke-on-Trent,1
+2021-01-01,Stuttgart,1
+2021-01-01,Sulzbach Taunus,1
+2021-01-01,Sunbury,2
+2021-01-01,Sydney,4
+2021-01-01,Tacoma,1
+2021-01-01,Torrance,1
+2021-01-01,Townsville,4
+2021-01-01,Tremblay-en-France,2
+2021-01-01,Vancouver,1
+2021-01-01,Verrieres Le Buisson,1
+2021-01-01,Versailles,1
+2021-01-01,Victoria,1
+2021-01-01,Villeneuve-d'Ascq,1
+2021-01-01,Walla Walla,2
+2021-01-01,Warrington,1
+2021-01-01,Warrnambool,4
+2021-01-01,Watford,2
+2021-01-01,Werne,1
+2021-01-01,West Sussex,1
+2021-01-01,Westminster,1
+2021-01-01,Wokingham,1
+2021-01-01,Wollongong,5
+2021-01-01,Woodburn,1
+2021-01-01,Woodland Hills,2
+2021-01-01,Woolston,1
+2021-01-01,Yakima,1
+2021-01-01,York,3
+2021-02-01,Beaverton,2
+2021-02-01,Bellflower,3
+2021-02-01,Bellingham,3
+2021-02-01,Bendigo,4
+2021-02-01,Berkeley,3
+2021-02-01,Berks,1
+2021-02-01,Berkshire,1
+2021-02-01,Berlin,4
+2021-02-01,Beverly Hills,1
+2021-02-01,Billericay,1
+2021-02-01,Birmingham,1
+2021-02-01,Bobigny,1
+2021-02-01,Bottrop,1
+2021-02-01,Bremerton,2
+2021-02-01,Brisbane,3
+2021-02-01,Burbank,2
+2021-02-01,Burien,2
+2021-02-01,Burlingame,2
+2021-02-01,Bury,1
+2021-02-01,Caloundra,4
+2021-02-01,Chatou,1
+2021-02-01,Cheltenham,1
+2021-02-01,Chula Vista,3
+2021-02-01,Cliffside,2
+2021-02-01,Cloverdale,4
+2021-02-01,Coffs Harbour,3
+2021-02-01,Colma,2
+2021-02-01,Colombes,1
+2021-02-01,Colomiers,1
+2021-02-01,Concord,2
+2021-02-01,Coronado,2
+2021-02-01,Corvallis,2
+2021-02-01,Courbevoie,1
+2021-02-01,Cranbourne,2
+2021-02-01,Croix,1
+2021-02-01,Daly City,1
+2021-02-01,Darlinghurst,1
+2021-02-01,Darmstadt,1
+2021-02-01,Downey,1
+2021-02-01,Drancy,1
+2021-02-01,Dunkerque,1
+2021-02-01,East Brisbane,2
+2021-02-01,Edmonds,1
+2021-02-01,Eilenburg,1
+2021-02-01,El Cajon,1
+2021-02-01,Esher-Molesey,1
+2021-02-01,Essen,1
+2021-02-01,Everett,1
+2021-02-01,Findon,3
+2021-02-01,Frankfurt,2
+2021-02-01,Frankfurt am Main,1
+2021-02-01,Fremont,1
+2021-02-01,Gateshead,1
+2021-02-01,Geelong,3
+2021-02-01,Glendale,1
+2021-02-01,Gloucestershire,1
+2021-02-01,Gold Coast,3
+2021-02-01,Goulburn,4
+2021-02-01,Grevenbroich,1
+2021-02-01,Grossmont,1
+2021-02-01,Hamburg,2
+2021-02-01,Hawthorne,3
+2021-02-01,Hervey Bay,3
+2021-02-01,Hobart,4
+2021-02-01,Hof,1
+2021-02-01,Imperial Beach,1
+2021-02-01,Ingolstadt,1
+2021-02-01,Issaquah,1
+2021-02-01,Kassel,1
+2021-02-01,Kiel,1
+2021-02-01,Kirkby,1
+2021-02-01,Kirkland,1
+2021-02-01,La Jolla,1
+2021-02-01,Lake Oswego,1
+2021-02-01,Lakewood,1
+2021-02-01,Lancaster,1
+2021-02-01,Lane Cove,3
+2021-02-01,Langford,1
+2021-02-01,Langley,1
+2021-02-01,Lavender Bay,3
+2021-02-01,Lebanon,2
+2021-02-01,Leeds,1
+2021-02-01,Leipzig,1
+2021-02-01,Lemon Grove,1
+2021-02-01,Les Ulis,2
+2021-02-01,Lieusaint,1
+2021-02-01,Lille,1
+2021-02-01,Lincoln Acres,1
+2021-02-01,Liverpool,1
+2021-02-01,London,11
+2021-02-01,Long Beach,1
+2021-02-01,Los Angeles,1
+2021-02-01,Lynnwood,1
+2021-02-01,Maidenhead,1
+2021-02-01,Malabar,3
+2021-02-01,Marysville,1
+2021-02-01,Matraville,3
+2021-02-01,Melbourne,4
+2021-02-01,Melton,3
+2021-02-01,Metchosin,1
+2021-02-01,Metz,1
+2021-02-01,Mill Valley,1
+2021-02-01,Milsons Point,2
+2021-02-01,Milton Keynes,2
+2021-02-01,Milwaukie,2
+2021-02-01,Morangis,1
+2021-02-01,Mühlheim,1
+2021-02-01,München,2
+2021-02-01,N. Vancouver,1
+2021-02-01,National City,1
+2021-02-01,Neunkirchen,1
+2021-02-01,Newcastle,3
+2021-02-01,Newcastle upon Tyne,1
+2021-02-01,Newport Beach,1
+2021-02-01,Newton,1
+2021-02-01,North Ryde,4
+2021-02-01,North Sydney,2
+2021-02-01,Novato,1
+2021-02-01,Oak Bay,2
+2021-02-01,Oakland,1
+2021-02-01,Offenbach,1
+2021-02-01,Olympia,1
+2021-02-01,Oregon City,1
+2021-02-01,Orleans,2
+2021-02-01,Oxford,2
+2021-02-01,Oxon,1
+2021-02-01,Paderborn,2
+2021-02-01,Palo Alto,1
+2021-02-01,Pantin,1
+2021-02-01,Paris,8
+2021-02-01,Paris La Defense,1
+2021-02-01,Perth,3
+2021-02-01,Peterborough,1
+2021-02-01,Port Hammond,1
+2021-02-01,Port Macquarie,4
+2021-02-01,Port Orchard,1
+2021-02-01,Portland,1
+2021-02-01,Puyallup,2
+2021-02-01,Redmond,1
+2021-02-01,Redwood City,1
+2021-02-01,Renton,1
+2021-02-01,Rhodes,3
+2021-02-01,Rockhampton,3
+2021-02-01,Roissy en Brie,1
+2021-02-01,Roubaix,1
+2021-02-01,Royal Oak,1
+2021-02-01,Runcorn,1
+2021-02-01,Saarbrücken,1
+2021-02-01,Saarlouis,1
+2021-02-01,Saint Germain en Laye,1
+2021-02-01,Saint Ouen,1
+2021-02-01,Saint-Denis,1
+2021-02-01,Salem,1
+2021-02-01,Salzgitter,1
+2021-02-01,San Carlos,1
+2021-02-01,San Diego,1
+2021-02-01,San Gabriel,2
+2021-02-01,Santa Cruz,2
+2021-02-01,Santa Monica,2
+2021-02-01,Seaford,3
+2021-02-01,Seattle,1
+2021-02-01,Sedro Woolley,2
+2021-02-01,Shawnee,1
+2021-02-01,Silverwater,3
+2021-02-01,Solingen,1
+2021-02-01,Sooke,1
+2021-02-01,South Melbourne,2
+2021-02-01,Spokane,1
+2021-02-01,Spring Valley,2
+2021-02-01,Springwood,2
+2021-02-01,St. Leonards,2
+2021-02-01,Stoke-on-Trent,1
+2021-02-01,Stuttgart,1
+2021-02-01,Sulzbach Taunus,1
+2021-02-01,Sunbury,3
+2021-02-01,Sydney,5
+2021-02-01,Tacoma,1
+2021-02-01,Torrance,1
+2021-02-01,Townsville,3
+2021-02-01,Tremblay-en-France,2
+2021-02-01,Vancouver,1
+2021-02-01,Verrieres Le Buisson,1
+2021-02-01,Versailles,1
+2021-02-01,Victoria,1
+2021-02-01,Villeneuve-d'Ascq,1
+2021-02-01,Walla Walla,2
+2021-02-01,Warrington,2
+2021-02-01,Warrnambool,4
+2021-02-01,Watford,2
+2021-02-01,Werne,1
+2021-02-01,West Sussex,1
+2021-02-01,Westminster,1
+2021-02-01,Wokingham,1
+2021-02-01,Wollongong,4
+2021-02-01,Woodburn,1
+2021-02-01,Woodland Hills,2
+2021-02-01,Woolston,1
+2021-02-01,York,2
+2021-03-01,Beaverton,2
+2021-03-01,Bellflower,3
+2021-03-01,Bellingham,2
+2021-03-01,Bendigo,4
+2021-03-01,Berkeley,2
+2021-03-01,Berks,1
+2021-03-01,Berkshire,1
+2021-03-01,Berlin,4
+2021-03-01,Beverly Hills,1
+2021-03-01,Billericay,1
+2021-03-01,Birmingham,1
+2021-03-01,Bobigny,1
+2021-03-01,Bottrop,1
+2021-03-01,Bremerton,2
+2021-03-01,Brisbane,3
+2021-03-01,Burbank,2
+2021-03-01,Burien,2
+2021-03-01,Burlingame,2
+2021-03-01,Bury,1
+2021-03-01,Caloundra,3
+2021-03-01,Chatou,1
+2021-03-01,Cheltenham,1
+2021-03-01,Chula Vista,3
+2021-03-01,Cliffside,2
+2021-03-01,Cloverdale,3
+2021-03-01,Coffs Harbour,3
+2021-03-01,Colma,1
+2021-03-01,Colombes,1
+2021-03-01,Concord,1
+2021-03-01,Coronado,1
+2021-03-01,Corvallis,1
+2021-03-01,Courbevoie,1
+2021-03-01,Cranbourne,1
+2021-03-01,Croix,1
+2021-03-01,Daly City,1
+2021-03-01,Darlinghurst,1
+2021-03-01,Darmstadt,1
+2021-03-01,Downey,1
+2021-03-01,Drancy,1
+2021-03-01,Dunkerque,1
+2021-03-01,East Brisbane,2
+2021-03-01,Edmonds,1
+2021-03-01,Eilenburg,1
+2021-03-01,El Cajon,1
+2021-03-01,Esher-Molesey,1
+2021-03-01,Essen,1
+2021-03-01,Everett,1
+2021-03-01,Findon,2
+2021-03-01,Frankfurt,2
+2021-03-01,Frankfurt am Main,1
+2021-03-01,Fremont,1
+2021-03-01,Gateshead,1
+2021-03-01,Geelong,3
+2021-03-01,Glendale,1
+2021-03-01,Gold Coast,3
+2021-03-01,Goulburn,4
+2021-03-01,Grossmont,1
+2021-03-01,Hamburg,2
+2021-03-01,Hawthorne,3
+2021-03-01,Hervey Bay,2
+2021-03-01,Hobart,3
+2021-03-01,Hof,1
+2021-03-01,Imperial Beach,1
+2021-03-01,Ingolstadt,1
+2021-03-01,Issaquah,1
+2021-03-01,Kassel,1
+2021-03-01,Kiel,1
+2021-03-01,Kirkby,1
+2021-03-01,Kirkland,1
+2021-03-01,La Jolla,1
+2021-03-01,Lake Oswego,1
+2021-03-01,Lakewood,1
+2021-03-01,Lancaster,1
+2021-03-01,Lane Cove,2
+2021-03-01,Langford,1
+2021-03-01,Langley,1
+2021-03-01,Lavender Bay,3
+2021-03-01,Lebanon,1
+2021-03-01,Leeds,1
+2021-03-01,Leipzig,1
+2021-03-01,Lemon Grove,1
+2021-03-01,Les Ulis,2
+2021-03-01,Lieusaint,1
+2021-03-01,Lille,1
+2021-03-01,Lincoln Acres,1
+2021-03-01,Liverpool,1
+2021-03-01,London,8
+2021-03-01,Long Beach,1
+2021-03-01,Los Angeles,1
+2021-03-01,Lynnwood,1
+2021-03-01,Maidenhead,1
+2021-03-01,Malabar,2
+2021-03-01,Marysville,1
+2021-03-01,Matraville,2
+2021-03-01,Melbourne,3
+2021-03-01,Melton,3
+2021-03-01,Metchosin,1
+2021-03-01,Metz,1
+2021-03-01,Mill Valley,1
+2021-03-01,Milsons Point,2
+2021-03-01,Milton Keynes,2
+2021-03-01,Milwaukie,1
+2021-03-01,Morangis,1
+2021-03-01,Mühlheim,1
+2021-03-01,München,2
+2021-03-01,N. Vancouver,1
+2021-03-01,National City,1
+2021-03-01,Neunkirchen,1
+2021-03-01,Newcastle,2
+2021-03-01,Newcastle upon Tyne,1
+2021-03-01,Newport Beach,1
+2021-03-01,Newton,1
+2021-03-01,North Ryde,3
+2021-03-01,North Sydney,2
+2021-03-01,Novato,1
+2021-03-01,Oak Bay,2
+2021-03-01,Oakland,2
+2021-03-01,Offenbach,1
+2021-03-01,Olympia,1
+2021-03-01,Oregon City,1
+2021-03-01,Orleans,1
+2021-03-01,Oxford,2
+2021-03-01,Oxon,1
+2021-03-01,Paderborn,1
+2021-03-01,Palo Alto,1
+2021-03-01,Pantin,1
+2021-03-01,Paris,7
+2021-03-01,Paris La Defense,1
+2021-03-01,Perth,2
+2021-03-01,Peterborough,1
+2021-03-01,Port Hammond,1
+2021-03-01,Port Macquarie,2
+2021-03-01,Port Orchard,1
+2021-03-01,Portland,1
+2021-03-01,Puyallup,1
+2021-03-01,Redmond,1
+2021-03-01,Renton,1
+2021-03-01,Rhodes,2
+2021-03-01,Rockhampton,3
+2021-03-01,Roissy en Brie,1
+2021-03-01,Roubaix,1
+2021-03-01,Royal Oak,1
+2021-03-01,Runcorn,1
+2021-03-01,Saarlouis,1
+2021-03-01,Saint Germain en Laye,1
+2021-03-01,Saint Ouen,1
+2021-03-01,Saint-Denis,1
+2021-03-01,Salem,1
+2021-03-01,Salzgitter,1
+2021-03-01,San Carlos,1
+2021-03-01,San Diego,1
+2021-03-01,San Gabriel,1
+2021-03-01,Santa Cruz,1
+2021-03-01,Santa Monica,1
+2021-03-01,Seaford,2
+2021-03-01,Seattle,1
+2021-03-01,Sedro Woolley,1
+2021-03-01,Shawnee,1
+2021-03-01,Silverwater,2
+2021-03-01,Solingen,1
+2021-03-01,Sooke,1
+2021-03-01,South Melbourne,2
+2021-03-01,Spokane,1
+2021-03-01,Spring Valley,1
+2021-03-01,Springwood,2
+2021-03-01,St. Leonards,2
+2021-03-01,Stoke-on-Trent,1
+2021-03-01,Stuttgart,1
+2021-03-01,Sulzbach Taunus,1
+2021-03-01,Sunbury,2
+2021-03-01,Sydney,4
+2021-03-01,Tacoma,1
+2021-03-01,Torrance,1
+2021-03-01,Townsville,4
+2021-03-01,Tremblay-en-France,1
+2021-03-01,Vancouver,1
+2021-03-01,Verrieres Le Buisson,1
+2021-03-01,Versailles,1
+2021-03-01,Victoria,1
+2021-03-01,Villeneuve-d'Ascq,1
+2021-03-01,Walla Walla,1
+2021-03-01,Warrington,1
+2021-03-01,Warrnambool,3
+2021-03-01,Watford,1
+2021-03-01,Werne,1
+2021-03-01,West Sussex,1
+2021-03-01,Westminster,1
+2021-03-01,Wokingham,1
+2021-03-01,Wollongong,4
+2021-03-01,Woodburn,1
+2021-03-01,Woodland Hills,1
+2021-03-01,York,2
+2021-04-01,Beaverton,1
+2021-04-01,Bellflower,2
+2021-04-01,Bellingham,2
+2021-04-01,Bendigo,4
+2021-04-01,Berkeley,3
+2021-04-01,Berkshire,1
+2021-04-01,Berlin,3
+2021-04-01,Beverly Hills,1
+2021-04-01,Billericay,1
+2021-04-01,Birmingham,1
+2021-04-01,Bobigny,1
+2021-04-01,Bottrop,1
+2021-04-01,Bremerton,2
+2021-04-01,Brisbane,3
+2021-04-01,Burbank,2
+2021-04-01,Burien,2
+2021-04-01,Burlingame,2
+2021-04-01,Bury,1
+2021-04-01,Caloundra,3
+2021-04-01,Chatou,1
+2021-04-01,Cheltenham,1
+2021-04-01,Chula Vista,2
+2021-04-01,Cliffside,1
+2021-04-01,Cloverdale,3
+2021-04-01,Coffs Harbour,2
+2021-04-01,Colma,2
+2021-04-01,Colombes,1
+2021-04-01,Colomiers,1
+2021-04-01,Concord,2
+2021-04-01,Coronado,1
+2021-04-01,Corvallis,1
+2021-04-01,Courbevoie,1
+2021-04-01,Cranbourne,1
+2021-04-01,Croix,1
+2021-04-01,Daly City,1
+2021-04-01,Darlinghurst,1
+2021-04-01,Darmstadt,1
+2021-04-01,Downey,1
+2021-04-01,Drancy,1
+2021-04-01,Dunkerque,1
+2021-04-01,East Brisbane,2
+2021-04-01,Edmonds,1
+2021-04-01,Eilenburg,1
+2021-04-01,El Cajon,1
+2021-04-01,Esher-Molesey,1
+2021-04-01,Essen,1
+2021-04-01,Everett,1
+2021-04-01,Findon,3
+2021-04-01,Frankfurt,2
+2021-04-01,Frankfurt am Main,1
+2021-04-01,Fremont,1
+2021-04-01,Gateshead,1
+2021-04-01,Geelong,3
+2021-04-01,Glendale,1
+2021-04-01,Gold Coast,3
+2021-04-01,Goulburn,3
+2021-04-01,Grossmont,1
+2021-04-01,Hamburg,2
+2021-04-01,Hawthorne,2
+2021-04-01,Hervey Bay,2
+2021-04-01,Hobart,3
+2021-04-01,Hof,1
+2021-04-01,Imperial Beach,1
+2021-04-01,Ingolstadt,1
+2021-04-01,Issaquah,1
+2021-04-01,Kassel,1
+2021-04-01,Kiel,1
+2021-04-01,Kirkby,1
+2021-04-01,Kirkland,1
+2021-04-01,La Jolla,1
+2021-04-01,Lake Oswego,1
+2021-04-01,Lakewood,1
+2021-04-01,Lancaster,1
+2021-04-01,Lane Cove,2
+2021-04-01,Langford,1
+2021-04-01,Langley,2
+2021-04-01,Lavender Bay,3
+2021-04-01,Lebanon,1
+2021-04-01,Leeds,1
+2021-04-01,Leipzig,1
+2021-04-01,Lemon Grove,1
+2021-04-01,Les Ulis,2
+2021-04-01,Lieusaint,1
+2021-04-01,Lille,1
+2021-04-01,Lincoln Acres,1
+2021-04-01,Liverpool,1
+2021-04-01,London,8
+2021-04-01,Long Beach,1
+2021-04-01,Los Angeles,1
+2021-04-01,Lynnwood,1
+2021-04-01,Maidenhead,1
+2021-04-01,Malabar,3
+2021-04-01,Marysville,1
+2021-04-01,Matraville,2
+2021-04-01,Melbourne,3
+2021-04-01,Melton,3
+2021-04-01,Metchosin,1
+2021-04-01,Metz,1
+2021-04-01,Milsons Point,2
+2021-04-01,Milton Keynes,2
+2021-04-01,Milwaukie,2
+2021-04-01,Morangis,1
+2021-04-01,Mühlheim,1
+2021-04-01,München,2
+2021-04-01,N. Vancouver,1
+2021-04-01,National City,1
+2021-04-01,Neunkirchen,1
+2021-04-01,Newcastle,2
+2021-04-01,Newcastle upon Tyne,1
+2021-04-01,Newport Beach,1
+2021-04-01,Newton,1
+2021-04-01,North Ryde,3
+2021-04-01,North Sydney,2
+2021-04-01,Novato,1
+2021-04-01,Oak Bay,1
+2021-04-01,Oakland,1
+2021-04-01,Offenbach,1
+2021-04-01,Olympia,1
+2021-04-01,Oregon City,1
+2021-04-01,Orleans,1
+2021-04-01,Oxford,2
+2021-04-01,Paderborn,2
+2021-04-01,Palo Alto,1
+2021-04-01,Pantin,1
+2021-04-01,Paris,8
+2021-04-01,Paris La Defense,1
+2021-04-01,Perth,2
+2021-04-01,Peterborough,1
+2021-04-01,Port Hammond,1
+2021-04-01,Port Macquarie,3
+2021-04-01,Port Orchard,1
+2021-04-01,Portland,1
+2021-04-01,Puyallup,1
+2021-04-01,Redmond,1
+2021-04-01,Redwood City,1
+2021-04-01,Renton,1
+2021-04-01,Rhodes,3
+2021-04-01,Rockhampton,2
+2021-04-01,Roissy en Brie,1
+2021-04-01,Roubaix,1
+2021-04-01,Royal Oak,1
+2021-04-01,Runcorn,1
+2021-04-01,Saarbrücken,1
+2021-04-01,Saarlouis,1
+2021-04-01,Saint Germain en Laye,1
+2021-04-01,Saint Ouen,1
+2021-04-01,Salem,1
+2021-04-01,Salzgitter,1
+2021-04-01,San Carlos,1
+2021-04-01,San Diego,1
+2021-04-01,San Gabriel,1
+2021-04-01,Santa Cruz,1
+2021-04-01,Santa Monica,1
+2021-04-01,Seaford,2
+2021-04-01,Sedro Woolley,1
+2021-04-01,Shawnee,1
+2021-04-01,Silverwater,2
+2021-04-01,Solingen,1
+2021-04-01,Sooke,1
+2021-04-01,South Melbourne,2
+2021-04-01,Spokane,1
+2021-04-01,Spring Valley,1
+2021-04-01,Springwood,2
+2021-04-01,St. Leonards,2
+2021-04-01,Stoke-on-Trent,1
+2021-04-01,Stuttgart,1
+2021-04-01,Sulzbach Taunus,1
+2021-04-01,Sunbury,2
+2021-04-01,Sydney,4
+2021-04-01,Tacoma,1
+2021-04-01,Torrance,1
+2021-04-01,Townsville,3
+2021-04-01,Tremblay-en-France,2
+2021-04-01,Vancouver,1
+2021-04-01,Verrieres Le Buisson,1
+2021-04-01,Versailles,1
+2021-04-01,Victoria,1
+2021-04-01,Villeneuve-d'Ascq,1
+2021-04-01,Walla Walla,2
+2021-04-01,Warrington,1
+2021-04-01,Warrnambool,4
+2021-04-01,Watford,1
+2021-04-01,Werne,1
+2021-04-01,West Sussex,1
+2021-04-01,Westminster,1
+2021-04-01,Wokingham,1
+2021-04-01,Wollongong,4
+2021-04-01,Woodland Hills,1
+2021-04-01,Woolston,1
+2021-04-01,York,2
+2021-05-01,Beaverton,1
+2021-05-01,Bellflower,1
+2021-05-01,Bellingham,1
+2021-05-01,Bendigo,2
+2021-05-01,Berkeley,1
+2021-05-01,Berlin,2
+2021-05-01,Billericay,1
+2021-05-01,Bobigny,1
+2021-05-01,Bottrop,1
+2021-05-01,Bremerton,1
+2021-05-01,Brisbane,1
+2021-05-01,Burbank,1
+2021-05-01,Burien,1
+2021-05-01,Burlingame,1
+2021-05-01,Bury,1
+2021-05-01,Caloundra,2
+2021-05-01,Chatou,1
+2021-05-01,Chula Vista,1
+2021-05-01,Cliffside,1
+2021-05-01,Cloverdale,2
+2021-05-01,Coffs Harbour,1
+2021-05-01,Colma,1
+2021-05-01,Colombes,1
+2021-05-01,Concord,1
+2021-05-01,Coronado,1
+2021-05-01,Corvallis,1
+2021-05-01,Cranbourne,1
+2021-05-01,Darmstadt,1
+2021-05-01,Downey,1
+2021-05-01,Drancy,1
+2021-05-01,Dunkerque,1
+2021-05-01,East Brisbane,1
+2021-05-01,Edmonds,1
+2021-05-01,El Cajon,1
+2021-05-01,Esher-Molesey,1
+2021-05-01,Findon,1
+2021-05-01,Frankfurt,1
+2021-05-01,Frankfurt am Main,1
+2021-05-01,Geelong,2
+2021-05-01,Gold Coast,2
+2021-05-01,Goulburn,2
+2021-05-01,Grossmont,1
+2021-05-01,Hamburg,1
+2021-05-01,Hawthorne,1
+2021-05-01,Hervey Bay,1
+2021-05-01,Hobart,2
+2021-05-01,Ingolstadt,1
+2021-05-01,Issaquah,1
+2021-05-01,Kassel,1
+2021-05-01,Kirkby,1
+2021-05-01,Kirkland,1
+2021-05-01,La Jolla,1
+2021-05-01,Lake Oswego,1
+2021-05-01,Lakewood,1
+2021-05-01,Lane Cove,1
+2021-05-01,Langley,1
+2021-05-01,Lavender Bay,1
+2021-05-01,Lebanon,1
+2021-05-01,Leeds,1
+2021-05-01,Lemon Grove,1
+2021-05-01,Les Ulis,1
+2021-05-01,Lille,1
+2021-05-01,Lincoln Acres,1
+2021-05-01,London,5
+2021-05-01,Lynnwood,1
+2021-05-01,Malabar,1
+2021-05-01,Marysville,1
+2021-05-01,Matraville,1
+2021-05-01,Melbourne,2
+2021-05-01,Melton,1
+2021-05-01,Metz,1
+2021-05-01,Milsons Point,1
+2021-05-01,Milton Keynes,1
+2021-05-01,Milwaukie,1
+2021-05-01,München,1
+2021-05-01,N. Vancouver,1
+2021-05-01,Newcastle,1
+2021-05-01,Newcastle upon Tyne,1
+2021-05-01,Newton,1
+2021-05-01,North Ryde,1
+2021-05-01,North Sydney,1
+2021-05-01,Oak Bay,1
+2021-05-01,Oakland,1
+2021-05-01,Olympia,1
+2021-05-01,Orleans,1
+2021-05-01,Oxford,1
+2021-05-01,Paderborn,1
+2021-05-01,Pantin,1
+2021-05-01,Paris,4
+2021-05-01,Perth,1
+2021-05-01,Port Hammond,1
+2021-05-01,Port Macquarie,2
+2021-05-01,Puyallup,1
+2021-05-01,Redmond,1
+2021-05-01,Rhodes,2
+2021-05-01,Rockhampton,1
+2021-05-01,Roubaix,1
+2021-05-01,Saint Ouen,1
+2021-05-01,San Carlos,1
+2021-05-01,San Diego,1
+2021-05-01,San Gabriel,1
+2021-05-01,Santa Cruz,1
+2021-05-01,Santa Monica,1
+2021-05-01,Seaford,1
+2021-05-01,Sedro Woolley,1
+2021-05-01,Silverwater,1
+2021-05-01,Solingen,1
+2021-05-01,South Melbourne,1
+2021-05-01,Spring Valley,1
+2021-05-01,Springwood,1
+2021-05-01,St. Leonards,1
+2021-05-01,Sunbury,1
+2021-05-01,Sydney,2
+2021-05-01,Tacoma,1
+2021-05-01,Torrance,1
+2021-05-01,Townsville,2
+2021-05-01,Tremblay-en-France,1
+2021-05-01,Vancouver,1
+2021-05-01,Versailles,1
+2021-05-01,Walla Walla,1
+2021-05-01,Warrington,1
+2021-05-01,Warrnambool,2
+2021-05-01,Watford,1
+2021-05-01,Westminster,1
+2021-05-01,Wokingham,1
+2021-05-01,Wollongong,2
+2021-05-01,Woodland Hills,1
+2021-05-01,York,1
+2021-06-01,Beaverton,1
+2021-06-01,Bellflower,2
+2021-06-01,Bellingham,2
+2021-06-01,Bendigo,3
+2021-06-01,Berkeley,2
+2021-06-01,Berlin,3
+2021-06-01,Billericay,1
+2021-06-01,Bobigny,1
+2021-06-01,Bottrop,1
+2021-06-01,Bremerton,2
+2021-06-01,Brisbane,2
+2021-06-01,Burbank,2
+2021-06-01,Burien,1
+2021-06-01,Burlingame,2
+2021-06-01,Bury,1
+2021-06-01,Caloundra,3
+2021-06-01,Chatou,1
+2021-06-01,Cheltenham,1
+2021-06-01,Chula Vista,2
+2021-06-01,Cliffside,1
+2021-06-01,Cloverdale,2
+2021-06-01,Coffs Harbour,2
+2021-06-01,Colma,1
+2021-06-01,Colombes,1
+2021-06-01,Concord,1
+2021-06-01,Coronado,1
+2021-06-01,Corvallis,1
+2021-06-01,Cranbourne,1
+2021-06-01,Darlinghurst,1
+2021-06-01,Darmstadt,1
+2021-06-01,Downey,1
+2021-06-01,Drancy,1
+2021-06-01,Dunkerque,1
+2021-06-01,East Brisbane,2
+2021-06-01,Edmonds,1
+2021-06-01,El Cajon,1
+2021-06-01,Esher-Molesey,1
+2021-06-01,Essen,1
+2021-06-01,Everett,1
+2021-06-01,Findon,2
+2021-06-01,Frankfurt,1
+2021-06-01,Frankfurt am Main,1
+2021-06-01,Gateshead,1
+2021-06-01,Geelong,3
+2021-06-01,Glendale,1
+2021-06-01,Gold Coast,2
+2021-06-01,Goulburn,3
+2021-06-01,Grossmont,1
+2021-06-01,Hamburg,1
+2021-06-01,Hawthorne,2
+2021-06-01,Hervey Bay,2
+2021-06-01,Hobart,2
+2021-06-01,Hof,1
+2021-06-01,Imperial Beach,1
+2021-06-01,Ingolstadt,1
+2021-06-01,Issaquah,1
+2021-06-01,Kassel,1
+2021-06-01,Kirkby,1
+2021-06-01,Kirkland,1
+2021-06-01,La Jolla,1
+2021-06-01,Lake Oswego,1
+2021-06-01,Lakewood,1
+2021-06-01,Lane Cove,2
+2021-06-01,Langford,1
+2021-06-01,Langley,1
+2021-06-01,Lavender Bay,2
+2021-06-01,Lebanon,1
+2021-06-01,Leeds,1
+2021-06-01,Leipzig,1
+2021-06-01,Lemon Grove,1
+2021-06-01,Les Ulis,1
+2021-06-01,Lieusaint,1
+2021-06-01,Lille,1
+2021-06-01,Lincoln Acres,1
+2021-06-01,London,7
+2021-06-01,Long Beach,1
+2021-06-01,Los Angeles,1
+2021-06-01,Lynnwood,1
+2021-06-01,Malabar,2
+2021-06-01,Marysville,1
+2021-06-01,Matraville,2
+2021-06-01,Melbourne,3
+2021-06-01,Melton,2
+2021-06-01,Metz,1
+2021-06-01,Milsons Point,1
+2021-06-01,Milton Keynes,1
+2021-06-01,Milwaukie,1
+2021-06-01,Mühlheim,1
+2021-06-01,München,1
+2021-06-01,N. Vancouver,1
+2021-06-01,National City,1
+2021-06-01,Neunkirchen,1
+2021-06-01,Newcastle,2
+2021-06-01,Newcastle upon Tyne,1
+2021-06-01,Newton,1
+2021-06-01,North Ryde,2
+2021-06-01,North Sydney,1
+2021-06-01,Oak Bay,1
+2021-06-01,Oakland,1
+2021-06-01,Offenbach,1
+2021-06-01,Olympia,1
+2021-06-01,Oregon City,1
+2021-06-01,Orleans,1
+2021-06-01,Oxford,2
+2021-06-01,Paderborn,1
+2021-06-01,Palo Alto,1
+2021-06-01,Pantin,1
+2021-06-01,Paris,6
+2021-06-01,Perth,2
+2021-06-01,Peterborough,1
+2021-06-01,Port Hammond,1
+2021-06-01,Port Macquarie,2
+2021-06-01,Port Orchard,1
+2021-06-01,Portland,1
+2021-06-01,Puyallup,1
+2021-06-01,Redmond,1
+2021-06-01,Renton,1
+2021-06-01,Rhodes,2
+2021-06-01,Rockhampton,2
+2021-06-01,Roissy en Brie,1
+2021-06-01,Roubaix,1
+2021-06-01,Royal Oak,1
+2021-06-01,Runcorn,1
+2021-06-01,Saarlouis,1
+2021-06-01,Saint Germain en Laye,1
+2021-06-01,Saint Ouen,1
+2021-06-01,Salem,1
+2021-06-01,Salzgitter,1
+2021-06-01,San Carlos,1
+2021-06-01,San Diego,1
+2021-06-01,San Gabriel,1
+2021-06-01,Santa Cruz,1
+2021-06-01,Santa Monica,1
+2021-06-01,Seaford,2
+2021-06-01,Sedro Woolley,1
+2021-06-01,Shawnee,1
+2021-06-01,Silverwater,2
+2021-06-01,Solingen,1
+2021-06-01,Sooke,1
+2021-06-01,South Melbourne,1
+2021-06-01,Spokane,1
+2021-06-01,Spring Valley,1
+2021-06-01,Springwood,2
+2021-06-01,St. Leonards,1
+2021-06-01,Stoke-on-Trent,1
+2021-06-01,Stuttgart,1
+2021-06-01,Sunbury,1
+2021-06-01,Sydney,3
+2021-06-01,Tacoma,1
+2021-06-01,Torrance,1
+2021-06-01,Townsville,2
+2021-06-01,Tremblay-en-France,1
+2021-06-01,Vancouver,1
+2021-06-01,Versailles,1
+2021-06-01,Victoria,1
+2021-06-01,Villeneuve-d'Ascq,1
+2021-06-01,Walla Walla,1
+2021-06-01,Warrington,1
+2021-06-01,Warrnambool,3
+2021-06-01,Watford,1
+2021-06-01,Werne,1
+2021-06-01,West Sussex,1
+2021-06-01,Westminster,1
+2021-06-01,Wokingham,1
+2021-06-01,Wollongong,4
+2021-06-01,Woodland Hills,1
+2021-06-01,York,2
+2021-07-01,Beaverton,2
+2021-07-01,Bellflower,2
+2021-07-01,Bellingham,2
+2021-07-01,Bendigo,4
+2021-07-01,Berkeley,3
+2021-07-01,Berks,1
+2021-07-01,Berkshire,1
+2021-07-01,Berlin,4
+2021-07-01,Beverly Hills,1
+2021-07-01,Billericay,1
+2021-07-01,Birmingham,1
+2021-07-01,Bobigny,1
+2021-07-01,Bottrop,1
+2021-07-01,Bremerton,3
+2021-07-01,Brisbane,3
+2021-07-01,Burbank,2
+2021-07-01,Burien,2
+2021-07-01,Burlingame,2
+2021-07-01,Bury,1
+2021-07-01,Caloundra,3
+2021-07-01,Chatou,1
+2021-07-01,Cheltenham,1
+2021-07-01,Chula Vista,3
+2021-07-01,Cliffside,2
+2021-07-01,Cloverdale,3
+2021-07-01,Coffs Harbour,2
+2021-07-01,Colma,2
+2021-07-01,Colombes,1
+2021-07-01,Colomiers,1
+2021-07-01,Concord,2
+2021-07-01,Coronado,1
+2021-07-01,Corvallis,1
+2021-07-01,Courbevoie,1
+2021-07-01,Cranbourne,2
+2021-07-01,Croix,1
+2021-07-01,Daly City,1
+2021-07-01,Darlinghurst,1
+2021-07-01,Darmstadt,1
+2021-07-01,Downey,1
+2021-07-01,Drancy,1
+2021-07-01,Dresden,1
+2021-07-01,Dunkerque,1
+2021-07-01,East Brisbane,2
+2021-07-01,Edmonds,1
+2021-07-01,Eilenburg,1
+2021-07-01,El Cajon,1
+2021-07-01,Esher-Molesey,1
+2021-07-01,Essen,1
+2021-07-01,Everett,1
+2021-07-01,Findon,3
+2021-07-01,Frankfurt,2
+2021-07-01,Frankfurt am Main,1
+2021-07-01,Fremont,1
+2021-07-01,Gateshead,1
+2021-07-01,Geelong,3
+2021-07-01,Glendale,1
+2021-07-01,Gloucestershire,1
+2021-07-01,Gold Coast,3
+2021-07-01,Goulburn,4
+2021-07-01,Grevenbroich,1
+2021-07-01,Grossmont,1
+2021-07-01,Hamburg,2
+2021-07-01,Haney,1
+2021-07-01,Hawthorne,3
+2021-07-01,Hervey Bay,3
+2021-07-01,Hobart,4
+2021-07-01,Hof,1
+2021-07-01,Imperial Beach,1
+2021-07-01,Ingolstadt,1
+2021-07-01,Issaquah,1
+2021-07-01,Kassel,1
+2021-07-01,Kiel,1
+2021-07-01,Kirkby,1
+2021-07-01,Kirkland,1
+2021-07-01,La Jolla,1
+2021-07-01,Lake Oswego,1
+2021-07-01,Lakewood,1
+2021-07-01,Lancaster,1
+2021-07-01,Lane Cove,3
+2021-07-01,Langford,1
+2021-07-01,Langley,1
+2021-07-01,Lavender Bay,3
+2021-07-01,Lebanon,2
+2021-07-01,Leeds,1
+2021-07-01,Leipzig,1
+2021-07-01,Lemon Grove,1
+2021-07-01,Les Ulis,2
+2021-07-01,Lieusaint,1
+2021-07-01,Lille,1
+2021-07-01,Lincoln Acres,1
+2021-07-01,Liverpool,1
+2021-07-01,London,11
+2021-07-01,Long Beach,1
+2021-07-01,Los Angeles,1
+2021-07-01,Lynnwood,1
+2021-07-01,Maidenhead,1
+2021-07-01,Malabar,3
+2021-07-01,Marysville,1
+2021-07-01,Matraville,2
+2021-07-01,Melbourne,4
+2021-07-01,Melton,3
+2021-07-01,Metchosin,1
+2021-07-01,Metz,1
+2021-07-01,Mill Valley,1
+2021-07-01,Milsons Point,2
+2021-07-01,Milton Keynes,2
+2021-07-01,Milwaukie,2
+2021-07-01,Morangis,1
+2021-07-01,Mühlheim,1
+2021-07-01,München,2
+2021-07-01,N. Vancouver,1
+2021-07-01,National City,1
+2021-07-01,Neunkirchen,1
+2021-07-01,Newcastle,3
+2021-07-01,Newcastle upon Tyne,1
+2021-07-01,Newport Beach,1
+2021-07-01,Newton,2
+2021-07-01,North Ryde,3
+2021-07-01,North Sydney,2
+2021-07-01,Novato,1
+2021-07-01,Oak Bay,2
+2021-07-01,Oakland,1
+2021-07-01,Offenbach,1
+2021-07-01,Olympia,1
+2021-07-01,Oregon City,1
+2021-07-01,Orleans,1
+2021-07-01,Oxford,2
+2021-07-01,Oxon,1
+2021-07-01,Paderborn,2
+2021-07-01,Palo Alto,1
+2021-07-01,Pantin,1
+2021-07-01,Paris,9
+2021-07-01,Paris La Defense,1
+2021-07-01,Perth,3
+2021-07-01,Peterborough,1
+2021-07-01,Port Hammond,1
+2021-07-01,Port Macquarie,3
+2021-07-01,Port Orchard,1
+2021-07-01,Portland,1
+2021-07-01,Puyallup,1
+2021-07-01,Redmond,1
+2021-07-01,Redwood City,1
+2021-07-01,Renton,1
+2021-07-01,Rhodes,3
+2021-07-01,Rockhampton,3
+2021-07-01,Roissy en Brie,1
+2021-07-01,Roubaix,1
+2021-07-01,Royal Oak,1
+2021-07-01,Runcorn,1
+2021-07-01,Saarbrücken,1
+2021-07-01,Saarlouis,1
+2021-07-01,Saint Germain en Laye,1
+2021-07-01,Saint Ouen,2
+2021-07-01,Saint-Denis,1
+2021-07-01,Salem,1
+2021-07-01,Salzgitter,1
+2021-07-01,San Carlos,1
+2021-07-01,San Diego,1
+2021-07-01,San Francisco,1
+2021-07-01,San Gabriel,1
+2021-07-01,Santa Cruz,1
+2021-07-01,Santa Monica,1
+2021-07-01,Seaford,3
+2021-07-01,Seattle,1
+2021-07-01,Sedro Woolley,2
+2021-07-01,Shawnee,1
+2021-07-01,Silverwater,2
+2021-07-01,Solingen,1
+2021-07-01,Sooke,1
+2021-07-01,South Melbourne,2
+2021-07-01,Spokane,1
+2021-07-01,Spring Valley,1
+2021-07-01,Springwood,2
+2021-07-01,St. Leonards,2
+2021-07-01,Stoke-on-Trent,1
+2021-07-01,Stuttgart,1
+2021-07-01,Sulzbach Taunus,1
+2021-07-01,Sunbury,2
+2021-07-01,Sydney,4
+2021-07-01,Tacoma,1
+2021-07-01,Torrance,1
+2021-07-01,Townsville,4
+2021-07-01,Tremblay-en-France,2
+2021-07-01,Vancouver,1
+2021-07-01,Verrieres Le Buisson,1
+2021-07-01,Versailles,1
+2021-07-01,Victoria,1
+2021-07-01,Villeneuve-d'Ascq,1
+2021-07-01,Walla Walla,2
+2021-07-01,Warrington,2
+2021-07-01,Warrnambool,4
+2021-07-01,Watford,1
+2021-07-01,Werne,1
+2021-07-01,West Sussex,1
+2021-07-01,Westminster,1
+2021-07-01,Wokingham,1
+2021-07-01,Wollongong,5
+2021-07-01,Woodburn,1
+2021-07-01,Woodland Hills,1
+2021-07-01,Woolston,1
+2021-07-01,Yakima,1
+2021-07-01,York,3
+2021-08-01,Ballard,1
+2021-08-01,Beaverton,2
+2021-08-01,Bellflower,4
+2021-08-01,Bellingham,3
+2021-08-01,Bendigo,5
+2021-08-01,Berkeley,3
+2021-08-01,Berks,1
+2021-08-01,Berkshire,1
+2021-08-01,Berlin,4
+2021-08-01,Beverly Hills,1
+2021-08-01,Billericay,1
+2021-08-01,Birmingham,1
+2021-08-01,Bobigny,2
+2021-08-01,Bottrop,1
+2021-08-01,Bremerton,4
+2021-08-01,Brisbane,4
+2021-08-01,Burbank,3
+2021-08-01,Burien,2
+2021-08-01,Burlingame,3
+2021-08-01,Bury,2
+2021-08-01,Caloundra,4
+2021-08-01,Chatou,1
+2021-08-01,Cheltenham,1
+2021-08-01,Chula Vista,3
+2021-08-01,Cliffside,2
+2021-08-01,Cloverdale,4
+2021-08-01,Coffs Harbour,3
+2021-08-01,Colma,2
+2021-08-01,Colombes,2
+2021-08-01,Colomiers,1
+2021-08-01,Concord,2
+2021-08-01,Coronado,2
+2021-08-01,Corvallis,2
+2021-08-01,Courbevoie,1
+2021-08-01,Cranbourne,2
+2021-08-01,Croix,1
+2021-08-01,Daly City,1
+2021-08-01,Darlinghurst,1
+2021-08-01,Darmstadt,1
+2021-08-01,Downey,1
+2021-08-01,Drancy,1
+2021-08-01,Dresden,1
+2021-08-01,Duesseldorf,1
+2021-08-01,Dunkerque,1
+2021-08-01,East Brisbane,3
+2021-08-01,Edmonds,1
+2021-08-01,Eilenburg,1
+2021-08-01,El Cajon,1
+2021-08-01,Erlangen,1
+2021-08-01,Esher-Molesey,1
+2021-08-01,Essen,1
+2021-08-01,Everett,1
+2021-08-01,Findon,4
+2021-08-01,Frankfurt,2
+2021-08-01,Frankfurt am Main,2
+2021-08-01,Fremont,1
+2021-08-01,Gateshead,1
+2021-08-01,Geelong,4
+2021-08-01,Glendale,1
+2021-08-01,Gloucestershire,1
+2021-08-01,Gold Coast,4
+2021-08-01,Goulburn,5
+2021-08-01,Grevenbroich,1
+2021-08-01,Grossmont,1
+2021-08-01,Hamburg,2
+2021-08-01,Haney,1
+2021-08-01,Hawthorne,3
+2021-08-01,Hervey Bay,4
+2021-08-01,Hobart,4
+2021-08-01,Hof,1
+2021-08-01,Imperial Beach,1
+2021-08-01,Ingolstadt,1
+2021-08-01,Issaquah,1
+2021-08-01,Kassel,1
+2021-08-01,Kiel,1
+2021-08-01,Kirkby,1
+2021-08-01,Kirkland,1
+2021-08-01,La Jolla,1
+2021-08-01,Lake Oswego,2
+2021-08-01,Lakewood,1
+2021-08-01,Lancaster,1
+2021-08-01,Lane Cove,3
+2021-08-01,Langford,1
+2021-08-01,Langley,2
+2021-08-01,Lavender Bay,3
+2021-08-01,Lebanon,2
+2021-08-01,Leeds,2
+2021-08-01,Leipzig,1
+2021-08-01,Lemon Grove,1
+2021-08-01,Les Ulis,2
+2021-08-01,Lieusaint,1
+2021-08-01,Lille,1
+2021-08-01,Lincoln Acres,2
+2021-08-01,Liverpool,1
+2021-08-01,London,13
+2021-08-01,Long Beach,1
+2021-08-01,Los Angeles,1
+2021-08-01,Lynnwood,1
+2021-08-01,Maidenhead,1
+2021-08-01,Malabar,3
+2021-08-01,Marysville,1
+2021-08-01,Matraville,2
+2021-08-01,Melbourne,5
+2021-08-01,Melton,4
+2021-08-01,Metchosin,1
+2021-08-01,Metz,1
+2021-08-01,Mill Valley,1
+2021-08-01,Milsons Point,2
+2021-08-01,Milton Keynes,2
+2021-08-01,Milwaukie,2
+2021-08-01,Morangis,1
+2021-08-01,Mühlheim,1
+2021-08-01,München,2
+2021-08-01,N. Vancouver,2
+2021-08-01,National City,1
+2021-08-01,Neunkirchen,1
+2021-08-01,Newcastle,3
+2021-08-01,Newcastle upon Tyne,1
+2021-08-01,Newport Beach,1
+2021-08-01,Newton,2
+2021-08-01,North Ryde,3
+2021-08-01,North Sydney,3
+2021-08-01,Novato,1
+2021-08-01,Oak Bay,2
+2021-08-01,Oakland,2
+2021-08-01,Offenbach,1
+2021-08-01,Olympia,1
+2021-08-01,Oregon City,1
+2021-08-01,Orleans,2
+2021-08-01,Orly,1
+2021-08-01,Oxford,2
+2021-08-01,Oxon,1
+2021-08-01,Paderborn,3
+2021-08-01,Palo Alto,1
+2021-08-01,Pantin,1
+2021-08-01,Paris,9
+2021-08-01,Paris La Defense,1
+2021-08-01,Perth,3
+2021-08-01,Peterborough,1
+2021-08-01,Port Hammond,1
+2021-08-01,Port Macquarie,4
+2021-08-01,Port Orchard,1
+2021-08-01,Portland,1
+2021-08-01,Puyallup,2
+2021-08-01,Redmond,1
+2021-08-01,Redwood City,1
+2021-08-01,Renton,1
+2021-08-01,Rhodes,4
+2021-08-01,Rockhampton,3
+2021-08-01,Roissy en Brie,1
+2021-08-01,Roubaix,2
+2021-08-01,Royal Oak,1
+2021-08-01,Runcorn,1
+2021-08-01,Saarbrücken,1
+2021-08-01,Saarlouis,1
+2021-08-01,Saint Germain en Laye,1
+2021-08-01,Saint Ouen,2
+2021-08-01,Saint-Denis,1
+2021-08-01,Salem,1
+2021-08-01,Salzgitter,1
+2021-08-01,San Carlos,2
+2021-08-01,San Diego,1
+2021-08-01,San Francisco,1
+2021-08-01,San Gabriel,2
+2021-08-01,Santa Cruz,2
+2021-08-01,Santa Monica,2
+2021-08-01,Seaford,4
+2021-08-01,Seattle,1
+2021-08-01,Sedro Woolley,2
+2021-08-01,Shawnee,1
+2021-08-01,Silverwater,3
+2021-08-01,Solingen,1
+2021-08-01,Sooke,1
+2021-08-01,South Melbourne,3
+2021-08-01,Spokane,1
+2021-08-01,Spring Valley,1
+2021-08-01,Springwood,3
+2021-08-01,St. Leonards,3
+2021-08-01,Stoke-on-Trent,1
+2021-08-01,Stuttgart,1
+2021-08-01,Sulzbach Taunus,1
+2021-08-01,Sunbury,3
+2021-08-01,Sydney,5
+2021-08-01,Tacoma,1
+2021-08-01,Torrance,2
+2021-08-01,Townsville,5
+2021-08-01,Tremblay-en-France,2
+2021-08-01,Vancouver,1
+2021-08-01,Verrieres Le Buisson,1
+2021-08-01,Versailles,1
+2021-08-01,Victoria,1
+2021-08-01,Villeneuve-d'Ascq,1
+2021-08-01,W. York,1
+2021-08-01,Walla Walla,2
+2021-08-01,Warrington,2
+2021-08-01,Warrnambool,5
+2021-08-01,Watford,2
+2021-08-01,Werne,1
+2021-08-01,West Sussex,1
+2021-08-01,Westminster,1
+2021-08-01,Wokingham,1
+2021-08-01,Wollongong,5
+2021-08-01,Woodburn,1
+2021-08-01,Woodland Hills,1
+2021-08-01,Woolston,1
+2021-08-01,Yakima,1
+2021-08-01,York,3
+2021-09-01,Beaverton,1
+2021-09-01,Bellflower,2
+2021-09-01,Bellingham,2
+2021-09-01,Bendigo,2
+2021-09-01,Berkeley,1
+2021-09-01,Berlin,2
+2021-09-01,Billericay,1
+2021-09-01,Bobigny,1
+2021-09-01,Bottrop,1
+2021-09-01,Bremerton,2
+2021-09-01,Brisbane,2
+2021-09-01,Burbank,2
+2021-09-01,Burien,1
+2021-09-01,Burlingame,1
+2021-09-01,Bury,1
+2021-09-01,Caloundra,2
+2021-09-01,Chatou,1
+2021-09-01,Chula Vista,2
+2021-09-01,Cliffside,1
+2021-09-01,Cloverdale,3
+2021-09-01,Coffs Harbour,2
+2021-09-01,Colma,1
+2021-09-01,Colombes,1
+2021-09-01,Concord,1
+2021-09-01,Coronado,1
+2021-09-01,Corvallis,1
+2021-09-01,Cranbourne,1
+2021-09-01,Darmstadt,1
+2021-09-01,Downey,1
+2021-09-01,Drancy,1
+2021-09-01,Dunkerque,1
+2021-09-01,East Brisbane,1
+2021-09-01,Edmonds,1
+2021-09-01,El Cajon,1
+2021-09-01,Esher-Molesey,1
+2021-09-01,Essen,1
+2021-09-01,Everett,1
+2021-09-01,Findon,2
+2021-09-01,Frankfurt,1
+2021-09-01,Frankfurt am Main,1
+2021-09-01,Gateshead,1
+2021-09-01,Geelong,2
+2021-09-01,Glendale,1
+2021-09-01,Gold Coast,2
+2021-09-01,Goulburn,2
+2021-09-01,Grossmont,1
+2021-09-01,Hamburg,1
+2021-09-01,Hawthorne,2
+2021-09-01,Hervey Bay,2
+2021-09-01,Hobart,2
+2021-09-01,Imperial Beach,1
+2021-09-01,Ingolstadt,1
+2021-09-01,Issaquah,1
+2021-09-01,Kassel,1
+2021-09-01,Kirkby,1
+2021-09-01,Kirkland,1
+2021-09-01,La Jolla,1
+2021-09-01,Lake Oswego,1
+2021-09-01,Lakewood,1
+2021-09-01,Lane Cove,2
+2021-09-01,Langford,1
+2021-09-01,Langley,1
+2021-09-01,Lavender Bay,1
+2021-09-01,Lebanon,1
+2021-09-01,Leeds,1
+2021-09-01,Leipzig,1
+2021-09-01,Lemon Grove,1
+2021-09-01,Les Ulis,1
+2021-09-01,Lille,1
+2021-09-01,Lincoln Acres,1
+2021-09-01,London,6
+2021-09-01,Long Beach,1
+2021-09-01,Los Angeles,1
+2021-09-01,Lynnwood,1
+2021-09-01,Malabar,2
+2021-09-01,Marysville,1
+2021-09-01,Matraville,2
+2021-09-01,Melbourne,3
+2021-09-01,Melton,2
+2021-09-01,Metz,1
+2021-09-01,Milsons Point,1
+2021-09-01,Milton Keynes,1
+2021-09-01,Milwaukie,1
+2021-09-01,Mühlheim,1
+2021-09-01,München,1
+2021-09-01,N. Vancouver,1
+2021-09-01,Neunkirchen,1
+2021-09-01,Newcastle,2
+2021-09-01,Newcastle upon Tyne,1
+2021-09-01,Newton,1
+2021-09-01,North Ryde,2
+2021-09-01,North Sydney,1
+2021-09-01,Oak Bay,1
+2021-09-01,Oakland,1
+2021-09-01,Olympia,1
+2021-09-01,Oregon City,1
+2021-09-01,Orleans,1
+2021-09-01,Oxford,1
+2021-09-01,Paderborn,1
+2021-09-01,Palo Alto,1
+2021-09-01,Pantin,1
+2021-09-01,Paris,5
+2021-09-01,Perth,1
+2021-09-01,Peterborough,1
+2021-09-01,Port Hammond,1
+2021-09-01,Port Macquarie,2
+2021-09-01,Puyallup,1
+2021-09-01,Rhodes,2
+2021-09-01,Rockhampton,2
+2021-09-01,Roissy en Brie,1
+2021-09-01,Roubaix,1
+2021-09-01,Royal Oak,1
+2021-09-01,Runcorn,1
+2021-09-01,Saarlouis,1
+2021-09-01,Saint Ouen,1
+2021-09-01,Salzgitter,1
+2021-09-01,San Carlos,1
+2021-09-01,San Diego,1
+2021-09-01,San Gabriel,1
+2021-09-01,Santa Cruz,1
+2021-09-01,Santa Monica,1
+2021-09-01,Seaford,2
+2021-09-01,Sedro Woolley,1
+2021-09-01,Shawnee,1
+2021-09-01,Silverwater,2
+2021-09-01,Solingen,1
+2021-09-01,Sooke,1
+2021-09-01,South Melbourne,1
+2021-09-01,Spring Valley,1
+2021-09-01,Springwood,1
+2021-09-01,St. Leonards,1
+2021-09-01,Stoke-on-Trent,1
+2021-09-01,Stuttgart,1
+2021-09-01,Sunbury,1
+2021-09-01,Sydney,2
+2021-09-01,Tacoma,1
+2021-09-01,Torrance,1
+2021-09-01,Townsville,2
+2021-09-01,Tremblay-en-France,1
+2021-09-01,Vancouver,1
+2021-09-01,Verrieres Le Buisson,1
+2021-09-01,Versailles,1
+2021-09-01,Villeneuve-d'Ascq,1
+2021-09-01,Walla Walla,1
+2021-09-01,Warrington,1
+2021-09-01,Warrnambool,2
+2021-09-01,Watford,1
+2021-09-01,Werne,1
+2021-09-01,Westminster,1
+2021-09-01,Wokingham,1
+2021-09-01,Wollongong,3
+2021-09-01,Woodland Hills,1
+2021-09-01,York,2
+2021-10-01,Beaverton,1
+2021-10-01,Bellflower,2
+2021-10-01,Bellingham,1
+2021-10-01,Bendigo,3
+2021-10-01,Berkeley,2
+2021-10-01,Berlin,2
+2021-10-01,Billericay,1
+2021-10-01,Bobigny,1
+2021-10-01,Bottrop,1
+2021-10-01,Bremerton,2
+2021-10-01,Brisbane,2
+2021-10-01,Burbank,2
+2021-10-01,Burien,1
+2021-10-01,Burlingame,1
+2021-10-01,Bury,1
+2021-10-01,Caloundra,2
+2021-10-01,Chatou,1
+2021-10-01,Cheltenham,1
+2021-10-01,Chula Vista,2
+2021-10-01,Cliffside,1
+2021-10-01,Cloverdale,2
+2021-10-01,Coffs Harbour,2
+2021-10-01,Colma,1
+2021-10-01,Colombes,1
+2021-10-01,Concord,1
+2021-10-01,Coronado,1
+2021-10-01,Corvallis,1
+2021-10-01,Cranbourne,1
+2021-10-01,Darlinghurst,1
+2021-10-01,Darmstadt,1
+2021-10-01,Downey,1
+2021-10-01,Drancy,1
+2021-10-01,Dunkerque,1
+2021-10-01,East Brisbane,2
+2021-10-01,Edmonds,1
+2021-10-01,El Cajon,1
+2021-10-01,Esher-Molesey,1
+2021-10-01,Findon,2
+2021-10-01,Frankfurt,2
+2021-10-01,Frankfurt am Main,1
+2021-10-01,Fremont,1
+2021-10-01,Gateshead,1
+2021-10-01,Geelong,2
+2021-10-01,Glendale,1
+2021-10-01,Gold Coast,2
+2021-10-01,Goulburn,3
+2021-10-01,Grossmont,1
+2021-10-01,Hamburg,1
+2021-10-01,Hawthorne,2
+2021-10-01,Hervey Bay,2
+2021-10-01,Hobart,2
+2021-10-01,Hof,1
+2021-10-01,Imperial Beach,1
+2021-10-01,Ingolstadt,1
+2021-10-01,Issaquah,1
+2021-10-01,Kassel,1
+2021-10-01,Kirkby,1
+2021-10-01,Kirkland,1
+2021-10-01,La Jolla,1
+2021-10-01,Lake Oswego,1
+2021-10-01,Lakewood,1
+2021-10-01,Lane Cove,2
+2021-10-01,Langford,1
+2021-10-01,Langley,1
+2021-10-01,Lavender Bay,2
+2021-10-01,Lebanon,1
+2021-10-01,Leeds,1
+2021-10-01,Leipzig,1
+2021-10-01,Lemon Grove,1
+2021-10-01,Les Ulis,1
+2021-10-01,Lille,1
+2021-10-01,Lincoln Acres,1
+2021-10-01,London,7
+2021-10-01,Long Beach,1
+2021-10-01,Los Angeles,1
+2021-10-01,Lynnwood,1
+2021-10-01,Malabar,2
+2021-10-01,Marysville,1
+2021-10-01,Matraville,2
+2021-10-01,Melbourne,3
+2021-10-01,Melton,2
+2021-10-01,Metz,1
+2021-10-01,Milsons Point,2
+2021-10-01,Milton Keynes,1
+2021-10-01,Milwaukie,1
+2021-10-01,München,1
+2021-10-01,N. Vancouver,1
+2021-10-01,National City,1
+2021-10-01,Neunkirchen,1
+2021-10-01,Newcastle,2
+2021-10-01,Newcastle upon Tyne,1
+2021-10-01,Newton,1
+2021-10-01,North Ryde,2
+2021-10-01,North Sydney,1
+2021-10-01,Novato,1
+2021-10-01,Oak Bay,1
+2021-10-01,Oakland,1
+2021-10-01,Offenbach,1
+2021-10-01,Olympia,1
+2021-10-01,Oregon City,1
+2021-10-01,Orleans,1
+2021-10-01,Oxford,1
+2021-10-01,Paderborn,1
+2021-10-01,Palo Alto,1
+2021-10-01,Pantin,1
+2021-10-01,Paris,6
+2021-10-01,Perth,2
+2021-10-01,Peterborough,1
+2021-10-01,Port Hammond,1
+2021-10-01,Port Macquarie,2
+2021-10-01,Port Orchard,1
+2021-10-01,Portland,1
+2021-10-01,Puyallup,1
+2021-10-01,Redmond,1
+2021-10-01,Renton,1
+2021-10-01,Rhodes,2
+2021-10-01,Rockhampton,2
+2021-10-01,Roubaix,1
+2021-10-01,Royal Oak,1
+2021-10-01,Runcorn,1
+2021-10-01,Saarlouis,1
+2021-10-01,Saint Germain en Laye,1
+2021-10-01,Saint Ouen,1
+2021-10-01,Salzgitter,1
+2021-10-01,San Carlos,1
+2021-10-01,San Diego,1
+2021-10-01,San Gabriel,1
+2021-10-01,Santa Cruz,1
+2021-10-01,Santa Monica,1
+2021-10-01,Seaford,2
+2021-10-01,Sedro Woolley,1
+2021-10-01,Shawnee,1
+2021-10-01,Silverwater,2
+2021-10-01,Solingen,1
+2021-10-01,Sooke,1
+2021-10-01,South Melbourne,1
+2021-10-01,Spokane,1
+2021-10-01,Spring Valley,1
+2021-10-01,Springwood,1
+2021-10-01,St. Leonards,1
+2021-10-01,Stoke-on-Trent,1
+2021-10-01,Stuttgart,1
+2021-10-01,Sulzbach Taunus,1
+2021-10-01,Sunbury,1
+2021-10-01,Sydney,3
+2021-10-01,Tacoma,1
+2021-10-01,Torrance,1
+2021-10-01,Townsville,2
+2021-10-01,Tremblay-en-France,1
+2021-10-01,Vancouver,1
+2021-10-01,Versailles,1
+2021-10-01,Victoria,1
+2021-10-01,Villeneuve-d'Ascq,1
+2021-10-01,Walla Walla,1
+2021-10-01,Warrington,1
+2021-10-01,Warrnambool,2
+2021-10-01,Watford,1
+2021-10-01,Werne,1
+2021-10-01,West Sussex,1
+2021-10-01,Westminster,1
+2021-10-01,Wokingham,1
+2021-10-01,Wollongong,3
+2021-10-01,Woodland Hills,1
+2021-10-01,York,2
+2021-11-01,Ballard,1
+2021-11-01,Beaverton,2
+2021-11-01,Bellflower,4
+2021-11-01,Bellingham,3
+2021-11-01,Bendigo,5
+2021-11-01,Berkeley,4
+2021-11-01,Berks,1
+2021-11-01,Berkshire,1
+2021-11-01,Berlin,5
+2021-11-01,Beverly Hills,1
+2021-11-01,Billericay,1
+2021-11-01,Birmingham,1
+2021-11-01,Bobigny,2
+2021-11-01,Bottrop,1
+2021-11-01,Bremerton,3
+2021-11-01,Brisbane,4
+2021-11-01,Burbank,3
+2021-11-01,Burien,3
+2021-11-01,Burlingame,3
+2021-11-01,Bury,2
+2021-11-01,Caloundra,4
+2021-11-01,Chatou,1
+2021-11-01,Cheltenham,1
+2021-11-01,Chula Vista,3
+2021-11-01,Cliffside,2
+2021-11-01,Cloverdale,5
+2021-11-01,Coffs Harbour,4
+2021-11-01,Colma,2
+2021-11-01,Colombes,2
+2021-11-01,Colomiers,1
+2021-11-01,Concord,2
+2021-11-01,Coronado,2
+2021-11-01,Corvallis,2
+2021-11-01,Courbevoie,1
+2021-11-01,Cranbourne,3
+2021-11-01,Croix,1
+2021-11-01,Daly City,1
+2021-11-01,Darlinghurst,1
+2021-11-01,Darmstadt,1
+2021-11-01,Downey,2
+2021-11-01,Drancy,1
+2021-11-01,Dresden,1
+2021-11-01,Duesseldorf,1
+2021-11-01,Dunkerque,1
+2021-11-01,East Brisbane,2
+2021-11-01,Edmonds,1
+2021-11-01,Eilenburg,1
+2021-11-01,El Cajon,2
+2021-11-01,Erlangen,1
+2021-11-01,Esher-Molesey,1
+2021-11-01,Essen,1
+2021-11-01,Everett,1
+2021-11-01,Findon,4
+2021-11-01,Frankfurt,3
+2021-11-01,Frankfurt am Main,2
+2021-11-01,Fremont,1
+2021-11-01,Gateshead,1
+2021-11-01,Geelong,5
+2021-11-01,Glendale,1
+2021-11-01,Gloucestershire,1
+2021-11-01,Gold Coast,4
+2021-11-01,Goulburn,5
+2021-11-01,Grevenbroich,1
+2021-11-01,Grossmont,2
+2021-11-01,Hamburg,2
+2021-11-01,Haney,1
+2021-11-01,Hawthorne,3
+2021-11-01,Hervey Bay,3
+2021-11-01,Hobart,5
+2021-11-01,Hof,1
+2021-11-01,Imperial Beach,1
+2021-11-01,Ingolstadt,1
+2021-11-01,Issaquah,2
+2021-11-01,Kassel,2
+2021-11-01,Kiel,1
+2021-11-01,Kirkby,2
+2021-11-01,Kirkland,1
+2021-11-01,La Jolla,1
+2021-11-01,Lake Oswego,1
+2021-11-01,Lakewood,1
+2021-11-01,Lancaster,1
+2021-11-01,Lane Cove,4
+2021-11-01,Langford,1
+2021-11-01,Langley,2
+2021-11-01,Lavender Bay,3
+2021-11-01,Lebanon,2
+2021-11-01,Leeds,2
+2021-11-01,Leipzig,1
+2021-11-01,Lemon Grove,1
+2021-11-01,Les Ulis,3
+2021-11-01,Lieusaint,1
+2021-11-01,Lille,2
+2021-11-01,Lincoln Acres,2
+2021-11-01,Liverpool,1
+2021-11-01,London,15
+2021-11-01,Long Beach,1
+2021-11-01,Los Angeles,2
+2021-11-01,Lynnwood,1
+2021-11-01,Maidenhead,1
+2021-11-01,Malabar,4
+2021-11-01,Marysville,2
+2021-11-01,Matraville,3
+2021-11-01,Melbourne,5
+2021-11-01,Melton,3
+2021-11-01,Metchosin,1
+2021-11-01,Metz,2
+2021-11-01,Mill Valley,1
+2021-11-01,Milsons Point,3
+2021-11-01,Milton Keynes,2
+2021-11-01,Milwaukie,2
+2021-11-01,Morangis,1
+2021-11-01,Mühlheim,1
+2021-11-01,München,2
+2021-11-01,N. Vancouver,2
+2021-11-01,National City,1
+2021-11-01,Neunkirchen,1
+2021-11-01,Newcastle,3
+2021-11-01,Newcastle upon Tyne,1
+2021-11-01,Newport Beach,1
+2021-11-01,Newton,2
+2021-11-01,North Ryde,5
+2021-11-01,North Sydney,3
+2021-11-01,Novato,1
+2021-11-01,Oak Bay,2
+2021-11-01,Oakland,2
+2021-11-01,Offenbach,1
+2021-11-01,Olympia,1
+2021-11-01,Oregon City,1
+2021-11-01,Orleans,2
+2021-11-01,Orly,1
+2021-11-01,Oxford,3
+2021-11-01,Oxon,1
+2021-11-01,Paderborn,3
+2021-11-01,Palo Alto,1
+2021-11-01,Pantin,1
+2021-11-01,Paris,12
+2021-11-01,Paris La Defense,1
+2021-11-01,Perth,3
+2021-11-01,Peterborough,1
+2021-11-01,Port Hammond,2
+2021-11-01,Port Macquarie,4
+2021-11-01,Port Orchard,1
+2021-11-01,Portland,1
+2021-11-01,Puyallup,2
+2021-11-01,Redmond,1
+2021-11-01,Redwood City,1
+2021-11-01,Renton,1
+2021-11-01,Rhodes,4
+2021-11-01,Rockhampton,4
+2021-11-01,Roissy en Brie,1
+2021-11-01,Roubaix,2
+2021-11-01,Royal Oak,1
+2021-11-01,Runcorn,1
+2021-11-01,Saarbrücken,1
+2021-11-01,Saarlouis,1
+2021-11-01,Saint Germain en Laye,1
+2021-11-01,Saint Ouen,2
+2021-11-01,Saint-Denis,1
+2021-11-01,Salem,1
+2021-11-01,Salzgitter,1
+2021-11-01,San Carlos,2
+2021-11-01,San Diego,1
+2021-11-01,San Francisco,1
+2021-11-01,San Gabriel,2
+2021-11-01,Santa Cruz,2
+2021-11-01,Santa Monica,2
+2021-11-01,Seaford,4
+2021-11-01,Seattle,1
+2021-11-01,Sedro Woolley,2
+2021-11-01,Shawnee,1
+2021-11-01,Silverwater,4
+2021-11-01,Solingen,1
+2021-11-01,Sooke,1
+2021-11-01,South Melbourne,3
+2021-11-01,Spokane,1
+2021-11-01,Spring Valley,2
+2021-11-01,Springwood,3
+2021-11-01,St. Leonards,3
+2021-11-01,Stoke-on-Trent,1
+2021-11-01,Stuttgart,1
+2021-11-01,Sulzbach Taunus,1
+2021-11-01,Sunbury,3
+2021-11-01,Sydney,6
+2021-11-01,Tacoma,1
+2021-11-01,Torrance,2
+2021-11-01,Townsville,5
+2021-11-01,Tremblay-en-France,2
+2021-11-01,Vancouver,2
+2021-11-01,Verrieres Le Buisson,1
+2021-11-01,Versailles,1
+2021-11-01,Victoria,1
+2021-11-01,Villeneuve-d'Ascq,1
+2021-11-01,W. Linn,1
+2021-11-01,Walla Walla,3
+2021-11-01,Warrington,2
+2021-11-01,Warrnambool,6
+2021-11-01,Watford,2
+2021-11-01,Werne,1
+2021-11-01,West Covina,1
+2021-11-01,West Sussex,1
+2021-11-01,Westminster,2
+2021-11-01,Wokingham,2
+2021-11-01,Wollongong,6
+2021-11-01,Woodburn,1
+2021-11-01,Woodland Hills,2
+2021-11-01,Woolston,1
+2021-11-01,Yakima,1
+2021-11-01,York,3
+2021-12-01,Beaverton,1
+2021-12-01,Bellflower,2
+2021-12-01,Bellingham,2
+2021-12-01,Bendigo,4
+2021-12-01,Berkeley,2
+2021-12-01,Berks,1
+2021-12-01,Berlin,3
+2021-12-01,Billericay,1
+2021-12-01,Birmingham,1
+2021-12-01,Bobigny,1
+2021-12-01,Bottrop,1
+2021-12-01,Bremerton,2
+2021-12-01,Brisbane,3
+2021-12-01,Burbank,2
+2021-12-01,Burien,2
+2021-12-01,Burlingame,2
+2021-12-01,Bury,1
+2021-12-01,Caloundra,3
+2021-12-01,Chatou,1
+2021-12-01,Cheltenham,1
+2021-12-01,Chula Vista,2
+2021-12-01,Cliffside,1
+2021-12-01,Cloverdale,3
+2021-12-01,Coffs Harbour,2
+2021-12-01,Colma,1
+2021-12-01,Colombes,1
+2021-12-01,Concord,2
+2021-12-01,Coronado,1
+2021-12-01,Corvallis,1
+2021-12-01,Courbevoie,1
+2021-12-01,Cranbourne,1
+2021-12-01,Daly City,1
+2021-12-01,Darlinghurst,1
+2021-12-01,Darmstadt,1
+2021-12-01,Downey,1
+2021-12-01,Drancy,1
+2021-12-01,Dunkerque,1
+2021-12-01,East Brisbane,2
+2021-12-01,Edmonds,1
+2021-12-01,Eilenburg,1
+2021-12-01,El Cajon,1
+2021-12-01,Esher-Molesey,1
+2021-12-01,Essen,1
+2021-12-01,Everett,1
+2021-12-01,Findon,2
+2021-12-01,Frankfurt,2
+2021-12-01,Frankfurt am Main,1
+2021-12-01,Gateshead,1
+2021-12-01,Geelong,3
+2021-12-01,Glendale,1
+2021-12-01,Gold Coast,2
+2021-12-01,Goulburn,3
+2021-12-01,Grossmont,1
+2021-12-01,Hamburg,2
+2021-12-01,Hawthorne,2
+2021-12-01,Hervey Bay,2
+2021-12-01,Hobart,3
+2021-12-01,Hof,1
+2021-12-01,Imperial Beach,1
+2021-12-01,Ingolstadt,1
+2021-12-01,Issaquah,1
+2021-12-01,Kassel,1
+2021-12-01,Kiel,1
+2021-12-01,Kirkby,1
+2021-12-01,Kirkland,1
+2021-12-01,La Jolla,1
+2021-12-01,Lake Oswego,1
+2021-12-01,Lakewood,1
+2021-12-01,Lane Cove,2
+2021-12-01,Langford,1
+2021-12-01,Langley,1
+2021-12-01,Lavender Bay,2
+2021-12-01,Lebanon,1
+2021-12-01,Leeds,1
+2021-12-01,Leipzig,1
+2021-12-01,Lemon Grove,1
+2021-12-01,Les Ulis,2
+2021-12-01,Lieusaint,1
+2021-12-01,Lille,1
+2021-12-01,Lincoln Acres,1
+2021-12-01,London,9
+2021-12-01,Long Beach,1
+2021-12-01,Los Angeles,1
+2021-12-01,Lynnwood,1
+2021-12-01,Malabar,2
+2021-12-01,Marysville,1
+2021-12-01,Matraville,2
+2021-12-01,Melbourne,3
+2021-12-01,Melton,2
+2021-12-01,Metchosin,1
+2021-12-01,Metz,1
+2021-12-01,Milsons Point,2
+2021-12-01,Milton Keynes,1
+2021-12-01,Milwaukie,1
+2021-12-01,Morangis,1
+2021-12-01,Mühlheim,1
+2021-12-01,München,2
+2021-12-01,N. Vancouver,1
+2021-12-01,National City,1
+2021-12-01,Neunkirchen,1
+2021-12-01,Newcastle,2
+2021-12-01,Newcastle upon Tyne,1
+2021-12-01,Newton,1
+2021-12-01,North Ryde,3
+2021-12-01,North Sydney,2
+2021-12-01,Novato,1
+2021-12-01,Oak Bay,1
+2021-12-01,Oakland,1
+2021-12-01,Offenbach,1
+2021-12-01,Olympia,1
+2021-12-01,Oregon City,1
+2021-12-01,Orleans,1
+2021-12-01,Oxford,2
+2021-12-01,Paderborn,2
+2021-12-01,Palo Alto,1
+2021-12-01,Pantin,1
+2021-12-01,Paris,6
+2021-12-01,Perth,2
+2021-12-01,Peterborough,1
+2021-12-01,Port Hammond,1
+2021-12-01,Port Macquarie,2
+2021-12-01,Port Orchard,1
+2021-12-01,Portland,1
+2021-12-01,Puyallup,1
+2021-12-01,Redmond,1
+2021-12-01,Renton,1
+2021-12-01,Rhodes,2
+2021-12-01,Rockhampton,2
+2021-12-01,Roissy en Brie,1
+2021-12-01,Roubaix,1
+2021-12-01,Royal Oak,1
+2021-12-01,Runcorn,1
+2021-12-01,Saarlouis,1
+2021-12-01,Saint Germain en Laye,1
+2021-12-01,Saint Ouen,1
+2021-12-01,Salem,1
+2021-12-01,Salzgitter,1
+2021-12-01,San Carlos,1
+2021-12-01,San Diego,1
+2021-12-01,San Gabriel,1
+2021-12-01,Santa Cruz,1
+2021-12-01,Santa Monica,1
+2021-12-01,Seaford,2
+2021-12-01,Sedro Woolley,1
+2021-12-01,Shawnee,1
+2021-12-01,Silverwater,2
+2021-12-01,Solingen,1
+2021-12-01,Sooke,1
+2021-12-01,South Melbourne,2
+2021-12-01,Spokane,1
+2021-12-01,Spring Valley,1
+2021-12-01,Springwood,1
+2021-12-01,St. Leonards,1
+2021-12-01,Stoke-on-Trent,1
+2021-12-01,Stuttgart,1
+2021-12-01,Sunbury,2
+2021-12-01,Sydney,4
+2021-12-01,Tacoma,1
+2021-12-01,Torrance,1
+2021-12-01,Townsville,3
+2021-12-01,Tremblay-en-France,1
+2021-12-01,Vancouver,1
+2021-12-01,Verrieres Le Buisson,1
+2021-12-01,Versailles,1
+2021-12-01,Victoria,1
+2021-12-01,Villeneuve-d'Ascq,1
+2021-12-01,Walla Walla,1
+2021-12-01,Warrington,1
+2021-12-01,Warrnambool,3
+2021-12-01,Watford,1
+2021-12-01,Werne,1
+2021-12-01,West Sussex,1
+2021-12-01,Westminster,1
+2021-12-01,Wokingham,1
+2021-12-01,Wollongong,4
+2021-12-01,Woodburn,1
+2021-12-01,Woodland Hills,1
+2021-12-01,York,2
+2022-01-01,Ballard,3
+2022-01-01,Beaverton,9
+2022-01-01,Bellflower,8
+2022-01-01,Bellingham,9
+2022-01-01,Bendigo,5
+2022-01-01,Berkeley,6
+2022-01-01,Berks,2
+2022-01-01,Berkshire,2
+2022-01-01,Berlin,8
+2022-01-01,Beverly Hills,7
+2022-01-01,Billericay,3
+2022-01-01,Birmingham,2
+2022-01-01,Bobigny,2
+2022-01-01,Bonn,2
+2022-01-01,Bottrop,2
+2022-01-01,Boulogne-Billancourt,1
+2022-01-01,Boulogne-sur-Mer,1
+2022-01-01,Bracknell,1
+2022-01-01,Braunschweig,1
+2022-01-01,Bremerton,7
+2022-01-01,Brisbane,5
+2022-01-01,Burbank,7
+2022-01-01,Burien,10
+2022-01-01,Burlingame,8
+2022-01-01,Burnaby,2
+2022-01-01,Bury,3
+2022-01-01,Caloundra,6
+2022-01-01,Cambridge,2
+2022-01-01,Cergy,2
+2022-01-01,Chatou,2
+2022-01-01,Cheltenham,3
+2022-01-01,Chula Vista,9
+2022-01-01,Cliffside,14
+2022-01-01,Cloverdale,4
+2022-01-01,Coffs Harbour,6
+2022-01-01,Colma,6
+2022-01-01,Colombes,2
+2022-01-01,Colomiers,1
+2022-01-01,Concord,8
+2022-01-01,Coronado,6
+2022-01-01,Corvallis,3
+2022-01-01,Courbevoie,2
+2022-01-01,Cranbourne,6
+2022-01-01,Croix,1
+2022-01-01,Daly City,3
+2022-01-01,Darlinghurst,5
+2022-01-01,Darmstadt,2
+2022-01-01,Downey,4
+2022-01-01,Drancy,2
+2022-01-01,Dresden,1
+2022-01-01,Duesseldorf,1
+2022-01-01,Dunkerque,2
+2022-01-01,East Brisbane,4
+2022-01-01,Edmonds,4
+2022-01-01,Eilenburg,1
+2022-01-01,El Cajon,4
+2022-01-01,Erlangen,2
+2022-01-01,Esher-Molesey,3
+2022-01-01,Essen,1
+2022-01-01,Everett,3
+2022-01-01,Findon,4
+2022-01-01,Frankfurt,3
+2022-01-01,Frankfurt am Main,3
+2022-01-01,Fremont,3
+2022-01-01,Gateshead,3
+2022-01-01,Geelong,6
+2022-01-01,Glendale,5
+2022-01-01,Gloucestershire,1
+2022-01-01,Gold Coast,6
+2022-01-01,Goulburn,5
+2022-01-01,Grevenbroich,1
+2022-01-01,Grossmont,4
+2022-01-01,Hamburg,4
+2022-01-01,Haney,8
+2022-01-01,Hannover,1
+2022-01-01,Hawthorne,5
+2022-01-01,Hervey Bay,6
+2022-01-01,High Wycombe,1
+2022-01-01,Hobart,5
+2022-01-01,Hof,3
+2022-01-01,Imperial Beach,3
+2022-01-01,Ingolstadt,3
+2022-01-01,Issaquah,4
+2022-01-01,Kassel,2
+2022-01-01,Kiel,1
+2022-01-01,Kirkby,3
+2022-01-01,Kirkland,3
+2022-01-01,La Jolla,3
+2022-01-01,Lake Oswego,4
+2022-01-01,Lakewood,3
+2022-01-01,Lancaster,1
+2022-01-01,Lane Cove,4
+2022-01-01,Langford,7
+2022-01-01,Langley,9
+2022-01-01,Lavender Bay,4
+2022-01-01,Lebanon,4
+2022-01-01,Leeds,3
+2022-01-01,Leipzig,1
+2022-01-01,Lemon Grove,5
+2022-01-01,Les Ulis,4
+2022-01-01,Lieusaint,1
+2022-01-01,Lille,2
+2022-01-01,Lincoln Acres,4
+2022-01-01,Liverpool,2
+2022-01-01,London,19
+2022-01-01,Long Beach,3
+2022-01-01,Los Angeles,4
+2022-01-01,Lynnwood,4
+2022-01-01,Maidenhead,1
+2022-01-01,Malabar,4
+2022-01-01,Marysville,4
+2022-01-01,Matraville,4
+2022-01-01,Melbourne,6
+2022-01-01,Melton,6
+2022-01-01,Metchosin,7
+2022-01-01,Metz,2
+2022-01-01,Mill Valley,3
+2022-01-01,Milsons Point,4
+2022-01-01,Milton Keynes,3
+2022-01-01,Milwaukie,4
+2022-01-01,Morangis,1
+2022-01-01,Mühlheim,1
+2022-01-01,München,4
+2022-01-01,Münster,1
+2022-01-01,N. Vancouver,7
+2022-01-01,National City,4
+2022-01-01,Neunkirchen,2
+2022-01-01,Newcastle,4
+2022-01-01,Newcastle upon Tyne,3
+2022-01-01,Newport Beach,4
+2022-01-01,Newton,6
+2022-01-01,North Ryde,4
+2022-01-01,North Sydney,4
+2022-01-01,Novato,4
+2022-01-01,Oak Bay,6
+2022-01-01,Oakland,3
+2022-01-01,Offenbach,1
+2022-01-01,Olympia,4
+2022-01-01,Oregon City,4
+2022-01-01,Orleans,2
+2022-01-01,Orly,1
+2022-01-01,Oxford,4
+2022-01-01,Oxon,1
+2022-01-01,Paderborn,3
+2022-01-01,Palo Alto,3
+2022-01-01,Pantin,3
+2022-01-01,Paris,15
+2022-01-01,Paris La Defense,1
+2022-01-01,Perth,4
+2022-01-01,Peterborough,2
+2022-01-01,Poing,1
+2022-01-01,Port Hammond,8
+2022-01-01,Port Macquarie,6
+2022-01-01,Port Orchard,3
+2022-01-01,Portland,4
+2022-01-01,Puyallup,4
+2022-01-01,Reading,1
+2022-01-01,Redmond,4
+2022-01-01,Redwood City,3
+2022-01-01,Renton,3
+2022-01-01,Rhodes,4
+2022-01-01,Rockhampton,5
+2022-01-01,Roissy en Brie,1
+2022-01-01,Roncq,1
+2022-01-01,Roubaix,2
+2022-01-01,Royal Oak,8
+2022-01-01,Runcorn,2
+2022-01-01,Saarbrücken,1
+2022-01-01,Saarlouis,2
+2022-01-01,Saint Germain en Laye,2
+2022-01-01,Saint Ouen,3
+2022-01-01,Saint-Denis,2
+2022-01-01,Salem,4
+2022-01-01,Salzgitter,1
+2022-01-01,San Carlos,3
+2022-01-01,San Diego,3
+2022-01-01,San Francisco,2
+2022-01-01,San Gabriel,4
+2022-01-01,Santa Cruz,3
+2022-01-01,Santa Monica,4
+2022-01-01,Seaford,3
+2022-01-01,Seattle,4
+2022-01-01,Sedro Woolley,3
+2022-01-01,Sèvres,1
+2022-01-01,Shawnee,9
+2022-01-01,Silverwater,4
+2022-01-01,Solingen,2
+2022-01-01,Sooke,6
+2022-01-01,South Melbourne,4
+2022-01-01,Spokane,3
+2022-01-01,Spring Valley,3
+2022-01-01,Springwood,4
+2022-01-01,St. Leonards,4
+2022-01-01,Stoke-on-Trent,3
+2022-01-01,Stuttgart,2
+2022-01-01,Sulzbach Taunus,1
+2022-01-01,Sunbury,5
+2022-01-01,Suresnes,1
+2022-01-01,Sydney,5
+2022-01-01,Tacoma,4
+2022-01-01,Torrance,4
+2022-01-01,Townsville,6
+2022-01-01,Tremblay-en-France,3
+2022-01-01,Vancouver,6
+2022-01-01,Verrieres Le Buisson,2
+2022-01-01,Versailles,2
+2022-01-01,Victoria,8
+2022-01-01,Villeneuve-d'Ascq,3
+2022-01-01,W. Linn,3
+2022-01-01,W. York,1
+2022-01-01,Walla Walla,4
+2022-01-01,Warrington,4
+2022-01-01,Warrnambool,6
+2022-01-01,Watford,3
+2022-01-01,Werne,2
+2022-01-01,West Covina,3
+2022-01-01,West Sussex,1
+2022-01-01,Westminster,6
+2022-01-01,Wokingham,2
+2022-01-01,Wollongong,6
+2022-01-01,Woodburn,3
+2022-01-01,Woodland Hills,3
+2022-01-01,Woolston,2
+2022-01-01,Yakima,4
+2022-01-01,York,6
+2022-02-01,Ballard,6
+2022-02-01,Beaverton,17
+2022-02-01,Bellflower,14
+2022-02-01,Bellingham,16
+2022-02-01,Bendigo,12
+2022-02-01,Berkeley,15
+2022-02-01,Berks,3
+2022-02-01,Berkshire,4
+2022-02-01,Berlin,15
+2022-02-01,Beverly Hills,17
+2022-02-01,Billericay,5
+2022-02-01,Birmingham,3
+2022-02-01,Bobigny,4
+2022-02-01,Bonn,5
+2022-02-01,Bottrop,5
+2022-02-01,Boulogne-Billancourt,1
+2022-02-01,Boulogne-sur-Mer,1
+2022-02-01,Bracknell,3
+2022-02-01,Braunschweig,2
+2022-02-01,Bremerton,15
+2022-02-01,Brisbane,10
+2022-02-01,Burbank,13
+2022-02-01,Burien,19
+2022-02-01,Burlingame,18
+2022-02-01,Burnaby,4
+2022-02-01,Bury,5
+2022-02-01,Calgary,1
+2022-02-01,Caloundra,12
+2022-02-01,Cambridge,3
+2022-02-01,Cergy,4
+2022-02-01,Chatou,5
+2022-02-01,Cheltenham,5
+2022-02-01,Chula Vista,18
+2022-02-01,Cliffside,25
+2022-02-01,Cloverdale,9
+2022-02-01,Coffs Harbour,12
+2022-02-01,Colma,13
+2022-02-01,Colombes,5
+2022-02-01,Colomiers,2
+2022-02-01,Concord,19
+2022-02-01,Coronado,11
+2022-02-01,Corvallis,7
+2022-02-01,Courbevoie,3
+2022-02-01,Cranbourne,10
+2022-02-01,Croix,2
+2022-02-01,Daly City,7
+2022-02-01,Darlinghurst,9
+2022-02-01,Darmstadt,5
+2022-02-01,Downey,8
+2022-02-01,Drancy,5
+2022-02-01,Dresden,3
+2022-02-01,Duesseldorf,3
+2022-02-01,Dunkerque,5
+2022-02-01,East Brisbane,10
+2022-02-01,Edmonds,7
+2022-02-01,Eilenburg,3
+2022-02-01,El Cajon,9
+2022-02-01,Erlangen,4
+2022-02-01,Esher-Molesey,6
+2022-02-01,Essen,3
+2022-02-01,Everett,9
+2022-02-01,Findon,9
+2022-02-01,Frankfurt,7
+2022-02-01,Frankfurt am Main,5
+2022-02-01,Fremont,7
+2022-02-01,Gateshead,6
+2022-02-01,Geelong,13
+2022-02-01,Glendale,7
+2022-02-01,Gloucestershire,3
+2022-02-01,Gold Coast,12
+2022-02-01,Goulburn,10
+2022-02-01,Grevenbroich,2
+2022-02-01,Grossmont,8
+2022-02-01,Hamburg,12
+2022-02-01,Haney,16
+2022-02-01,Hannover,2
+2022-02-01,Hawthorne,8
+2022-02-01,Hervey Bay,12
+2022-02-01,High Wycombe,3
+2022-02-01,Hobart,13
+2022-02-01,Hof,4
+2022-02-01,Imperial Beach,7
+2022-02-01,Ingolstadt,5
+2022-02-01,Issaquah,8
+2022-02-01,Kassel,5
+2022-02-01,Kiel,3
+2022-02-01,Kirkby,6
+2022-02-01,Kirkland,7
+2022-02-01,La Jolla,6
+2022-02-01,Lake Oswego,6
+2022-02-01,Lakewood,7
+2022-02-01,Lancaster,3
+2022-02-01,Lane Cove,10
+2022-02-01,Langford,15
+2022-02-01,Langley,15
+2022-02-01,Lavender Bay,8
+2022-02-01,Lebanon,8
+2022-02-01,Leeds,6
+2022-02-01,Leipzig,2
+2022-02-01,Lemon Grove,9
+2022-02-01,Les Ulis,9
+2022-02-01,Lieusaint,2
+2022-02-01,Lille,4
+2022-02-01,Lincoln Acres,10
+2022-02-01,Liverpool,4
+2022-02-01,London,44
+2022-02-01,Long Beach,7
+2022-02-01,Los Angeles,8
+2022-02-01,Lynnwood,9
+2022-02-01,Maidenhead,3
+2022-02-01,Malabar,9
+2022-02-01,Marysville,6
+2022-02-01,Matraville,9
+2022-02-01,Melbourne,13
+2022-02-01,Melton,10
+2022-02-01,Metchosin,14
+2022-02-01,Metz,5
+2022-02-01,Mill Valley,7
+2022-02-01,Milsons Point,9
+2022-02-01,Milton Keynes,7
+2022-02-01,Milwaukie,8
+2022-02-01,Morangis,3
+2022-02-01,Mühlheim,2
+2022-02-01,München,9
+2022-02-01,Münster,3
+2022-02-01,N. Vancouver,17
+2022-02-01,National City,8
+2022-02-01,Neunkirchen,5
+2022-02-01,Newcastle,9
+2022-02-01,Newcastle upon Tyne,6
+2022-02-01,Newport Beach,8
+2022-02-01,Newton,10
+2022-02-01,North Ryde,8
+2022-02-01,North Sydney,10
+2022-02-01,Novato,8
+2022-02-01,Oak Bay,12
+2022-02-01,Oakland,7
+2022-02-01,Offenbach,3
+2022-02-01,Olympia,7
+2022-02-01,Oregon City,6
+2022-02-01,Orleans,5
+2022-02-01,Orly,2
+2022-02-01,Oxford,7
+2022-02-01,Oxon,3
+2022-02-01,Paderborn,8
+2022-02-01,Palo Alto,8
+2022-02-01,Pantin,6
+2022-02-01,Paris,37
+2022-02-01,Paris La Defense,3
+2022-02-01,Perth,7
+2022-02-01,Peterborough,5
+2022-02-01,Poing,2
+2022-02-01,Port Hammond,14
+2022-02-01,Port Macquarie,12
+2022-02-01,Port Orchard,7
+2022-02-01,Portland,8
+2022-02-01,Puyallup,7
+2022-02-01,Reading,3
+2022-02-01,Redmond,7
+2022-02-01,Redwood City,6
+2022-02-01,Renton,7
+2022-02-01,Rhodes,8
+2022-02-01,Rockhampton,12
+2022-02-01,Roissy en Brie,3
+2022-02-01,Roncq,2
+2022-02-01,Roubaix,5
+2022-02-01,Royal Oak,13
+2022-02-01,Runcorn,6
+2022-02-01,Saarbrücken,2
+2022-02-01,Saarlouis,4
+2022-02-01,Saint Germain en Laye,5
+2022-02-01,Saint Ouen,5
+2022-02-01,Saint-Denis,5
+2022-02-01,Salem,7
+2022-02-01,Salzgitter,2
+2022-02-01,San Carlos,7
+2022-02-01,San Diego,8
+2022-02-01,San Francisco,3
+2022-02-01,San Gabriel,7
+2022-02-01,Santa Cruz,8
+2022-02-01,Santa Monica,8
+2022-02-01,Seaford,8
+2022-02-01,Seattle,7
+2022-02-01,Sedro Woolley,7
+2022-02-01,Sèvres,3
+2022-02-01,Shawnee,15
+2022-02-01,Silverwater,9
+2022-02-01,Solingen,5
+2022-02-01,Sooke,12
+2022-02-01,South Melbourne,9
+2022-02-01,Spokane,7
+2022-02-01,Spring Valley,6
+2022-02-01,Springwood,8
+2022-02-01,St. Leonards,8
+2022-02-01,Stoke-on-Trent,5
+2022-02-01,Stuttgart,4
+2022-02-01,Sulzbach Taunus,3
+2022-02-01,Sunbury,12
+2022-02-01,Suresnes,3
+2022-02-01,Sydney,13
+2022-02-01,Tacoma,7
+2022-02-01,Torrance,9
+2022-02-01,Townsville,13
+2022-02-01,Tremblay-en-France,5
+2022-02-01,Vancouver,11
+2022-02-01,Verrieres Le Buisson,3
+2022-02-01,Versailles,5
+2022-02-01,Victoria,18
+2022-02-01,Villeneuve-d'Ascq,5
+2022-02-01,W. Linn,6
+2022-02-01,W. York,3
+2022-02-01,Walla Walla,7
+2022-02-01,Warrington,9
+2022-02-01,Warrnambool,12
+2022-02-01,Watford,5
+2022-02-01,Werne,5
+2022-02-01,West Covina,6
+2022-02-01,West Sussex,2
+2022-02-01,Westminster,12
+2022-02-01,Wokingham,3
+2022-02-01,Wollongong,11
+2022-02-01,Woodburn,8
+2022-02-01,Woodland Hills,7
+2022-02-01,Woolston,3
+2022-02-01,Yakima,8
+2022-02-01,York,12
+2022-03-01,Ballard,4
+2022-03-01,Beaverton,10
+2022-03-01,Bellflower,10
+2022-03-01,Bellingham,10
+2022-03-01,Bendigo,7
+2022-03-01,Berkeley,11
+2022-03-01,Berks,2
+2022-03-01,Berkshire,2
+2022-03-01,Berlin,13
+2022-03-01,Beverly Hills,11
+2022-03-01,Billericay,4
+2022-03-01,Birmingham,2
+2022-03-01,Bobigny,3
+2022-03-01,Bonn,4
+2022-03-01,Bottrop,3
+2022-03-01,Boulogne-Billancourt,1
+2022-03-01,Boulogne-sur-Mer,1
+2022-03-01,Bracknell,2
+2022-03-01,Braunschweig,2
+2022-03-01,Bremerton,8
+2022-03-01,Brisbane,8
+2022-03-01,Burbank,11
+2022-03-01,Burien,13
+2022-03-01,Burlingame,10
+2022-03-01,Burnaby,3
+2022-03-01,Bury,4
+2022-03-01,Calgary,1
+2022-03-01,Caloundra,8
+2022-03-01,Cambridge,2
+2022-03-01,Cergy,3
+2022-03-01,Chatou,4
+2022-03-01,Cheltenham,4
+2022-03-01,Chula Vista,11
+2022-03-01,Cliffside,22
+2022-03-01,Cloverdale,5
+2022-03-01,Coffs Harbour,9
+2022-03-01,Colma,11
+2022-03-01,Colombes,4
+2022-03-01,Colomiers,2
+2022-03-01,Concord,13
+2022-03-01,Coronado,7
+2022-03-01,Corvallis,5
+2022-03-01,Courbevoie,2
+2022-03-01,Cranbourne,7
+2022-03-01,Croix,2
+2022-03-01,Daly City,4
+2022-03-01,Darlinghurst,7
+2022-03-01,Darmstadt,3
+2022-03-01,Downey,6
+2022-03-01,Drancy,3
+2022-03-01,Dresden,2
+2022-03-01,Duesseldorf,2
+2022-03-01,Dunkerque,3
+2022-03-01,East Brisbane,6
+2022-03-01,Edmonds,5
+2022-03-01,Eilenburg,2
+2022-03-01,El Cajon,6
+2022-03-01,Erlangen,3
+2022-03-01,Esher-Molesey,4
+2022-03-01,Essen,2
+2022-03-01,Everett,5
+2022-03-01,Findon,6
+2022-03-01,Frankfurt,5
+2022-03-01,Frankfurt am Main,4
+2022-03-01,Fremont,4
+2022-03-01,Gateshead,3
+2022-03-01,Geelong,7
+2022-03-01,Glendale,5
+2022-03-01,Gloucestershire,2
+2022-03-01,Gold Coast,8
+2022-03-01,Goulburn,8
+2022-03-01,Grevenbroich,2
+2022-03-01,Grossmont,5
+2022-03-01,Hamburg,6
+2022-03-01,Haney,11
+2022-03-01,Hannover,2
+2022-03-01,Hawthorne,6
+2022-03-01,Hervey Bay,7
+2022-03-01,High Wycombe,2
+2022-03-01,Hobart,8
+2022-03-01,Hof,3
+2022-03-01,Imperial Beach,5
+2022-03-01,Ingolstadt,4
+2022-03-01,Issaquah,5
+2022-03-01,Kassel,4
+2022-03-01,Kiel,2
+2022-03-01,Kirkby,4
+2022-03-01,Kirkland,5
+2022-03-01,La Jolla,5
+2022-03-01,Lake Oswego,5
+2022-03-01,Lakewood,4
+2022-03-01,Lancaster,2
+2022-03-01,Lane Cove,6
+2022-03-01,Langford,11
+2022-03-01,Langley,11
+2022-03-01,Lavender Bay,6
+2022-03-01,Lebanon,5
+2022-03-01,Leeds,4
+2022-03-01,Leipzig,2
+2022-03-01,Lemon Grove,6
+2022-03-01,Les Ulis,6
+2022-03-01,Lieusaint,2
+2022-03-01,Lille,3
+2022-03-01,Lincoln Acres,6
+2022-03-01,Liverpool,2
+2022-03-01,London,30
+2022-03-01,Long Beach,5
+2022-03-01,Los Angeles,5
+2022-03-01,Lynnwood,6
+2022-03-01,Maidenhead,2
+2022-03-01,Malabar,5
+2022-03-01,Marysville,4
+2022-03-01,Matraville,5
+2022-03-01,Melbourne,8
+2022-03-01,Melton,7
+2022-03-01,Metchosin,9
+2022-03-01,Metz,4
+2022-03-01,Mill Valley,5
+2022-03-01,Milsons Point,5
+2022-03-01,Milton Keynes,4
+2022-03-01,Milwaukie,6
+2022-03-01,Morangis,2
+2022-03-01,Mühlheim,2
+2022-03-01,München,6
+2022-03-01,Münster,2
+2022-03-01,N. Vancouver,13
+2022-03-01,National City,5
+2022-03-01,Neunkirchen,4
+2022-03-01,Newcastle,6
+2022-03-01,Newcastle upon Tyne,4
+2022-03-01,Newport Beach,5
+2022-03-01,Newton,7
+2022-03-01,North Ryde,5
+2022-03-01,North Sydney,6
+2022-03-01,Novato,5
+2022-03-01,Oak Bay,9
+2022-03-01,Oakland,4
+2022-03-01,Offenbach,2
+2022-03-01,Olympia,4
+2022-03-01,Oregon City,5
+2022-03-01,Orleans,3
+2022-03-01,Orly,2
+2022-03-01,Oxford,7
+2022-03-01,Oxon,2
+2022-03-01,Paderborn,4
+2022-03-01,Palo Alto,5
+2022-03-01,Pantin,3
+2022-03-01,Paris,21
+2022-03-01,Paris La Defense,2
+2022-03-01,Perth,5
+2022-03-01,Peterborough,4
+2022-03-01,Poing,2
+2022-03-01,Port Hammond,10
+2022-03-01,Port Macquarie,8
+2022-03-01,Port Orchard,5
+2022-03-01,Portland,5
+2022-03-01,Puyallup,5
+2022-03-01,Reading,2
+2022-03-01,Redmond,5
+2022-03-01,Redwood City,5
+2022-03-01,Renton,5
+2022-03-01,Rhodes,6
+2022-03-01,Rockhampton,7
+2022-03-01,Roissy en Brie,2
+2022-03-01,Roncq,2
+2022-03-01,Roubaix,3
+2022-03-01,Royal Oak,9
+2022-03-01,Runcorn,3
+2022-03-01,Saarbrücken,1
+2022-03-01,Saarlouis,3
+2022-03-01,Saint Germain en Laye,3
+2022-03-01,Saint Ouen,3
+2022-03-01,Saint-Denis,3
+2022-03-01,Salem,4
+2022-03-01,Salzgitter,2
+2022-03-01,San Carlos,4
+2022-03-01,San Diego,5
+2022-03-01,San Francisco,2
+2022-03-01,San Gabriel,4
+2022-03-01,Santa Cruz,5
+2022-03-01,Santa Monica,5
+2022-03-01,Seaford,5
+2022-03-01,Seattle,5
+2022-03-01,Sedro Woolley,5
+2022-03-01,Sèvres,2
+2022-03-01,Shawnee,12
+2022-03-01,Silverwater,5
+2022-03-01,Solingen,3
+2022-03-01,Sooke,8
+2022-03-01,South Melbourne,5
+2022-03-01,Spokane,5
+2022-03-01,Spring Valley,5
+2022-03-01,Springwood,7
+2022-03-01,St. Leonards,6
+2022-03-01,Stoke-on-Trent,4
+2022-03-01,Stuttgart,3
+2022-03-01,Sulzbach Taunus,2
+2022-03-01,Sunbury,8
+2022-03-01,Suresnes,2
+2022-03-01,Sydney,7
+2022-03-01,Tacoma,5
+2022-03-01,Torrance,5
+2022-03-01,Townsville,7
+2022-03-01,Tremblay-en-France,3
+2022-03-01,Vancouver,8
+2022-03-01,Verrieres Le Buisson,2
+2022-03-01,Versailles,3
+2022-03-01,Victoria,10
+2022-03-01,Villeneuve-d'Ascq,3
+2022-03-01,W. Linn,4
+2022-03-01,W. York,2
+2022-03-01,Walla Walla,5
+2022-03-01,Warrington,5
+2022-03-01,Warrnambool,6
+2022-03-01,Watford,4
+2022-03-01,Werne,3
+2022-03-01,West Covina,5
+2022-03-01,West Sussex,2
+2022-03-01,Westminster,9
+2022-03-01,Wokingham,2
+2022-03-01,Wollongong,8
+2022-03-01,Woodburn,5
+2022-03-01,Woodland Hills,4
+2022-03-01,Woolston,2
+2022-03-01,Yakima,5
+2022-03-01,York,9
+2022-04-01,Ballard,4
+2022-04-01,Beaverton,10
+2022-04-01,Bellflower,10
+2022-04-01,Bellingham,11
+2022-04-01,Bendigo,7
+2022-04-01,Berkeley,11
+2022-04-01,Berks,2
+2022-04-01,Berkshire,2
+2022-04-01,Berlin,10
+2022-04-01,Beverly Hills,9
+2022-04-01,Billericay,4
+2022-04-01,Birmingham,2
+2022-04-01,Bobigny,3
+2022-04-01,Bonn,4
+2022-04-01,Bottrop,3
+2022-04-01,Boulogne-Billancourt,1
+2022-04-01,Boulogne-sur-Mer,1
+2022-04-01,Bracknell,2
+2022-04-01,Braunschweig,2
+2022-04-01,Bremerton,8
+2022-04-01,Brisbane,7
+2022-04-01,Burbank,9
+2022-04-01,Burien,9
+2022-04-01,Burlingame,11
+2022-04-01,Burnaby,3
+2022-04-01,Bury,4
+2022-04-01,Calgary,1
+2022-04-01,Caloundra,6
+2022-04-01,Cambridge,2
+2022-04-01,Cergy,3
+2022-04-01,Chatou,3
+2022-04-01,Cheltenham,3
+2022-04-01,Chula Vista,10
+2022-04-01,Cliffside,18
+2022-04-01,Cloverdale,6
+2022-04-01,Coffs Harbour,8
+2022-04-01,Colma,10
+2022-04-01,Colombes,3
+2022-04-01,Colomiers,2
+2022-04-01,Concord,10
+2022-04-01,Coronado,6
+2022-04-01,Corvallis,4
+2022-04-01,Courbevoie,2
+2022-04-01,Cranbourne,8
+2022-04-01,Croix,2
+2022-04-01,Daly City,4
+2022-04-01,Darlinghurst,6
+2022-04-01,Darmstadt,3
+2022-04-01,Downey,6
+2022-04-01,Drancy,3
+2022-04-01,Dresden,2
+2022-04-01,Duesseldorf,2
+2022-04-01,Dunkerque,3
+2022-04-01,East Brisbane,5
+2022-04-01,Edmonds,5
+2022-04-01,Eilenburg,2
+2022-04-01,El Cajon,5
+2022-04-01,Erlangen,3
+2022-04-01,Esher-Molesey,4
+2022-04-01,Essen,2
+2022-04-01,Everett,4
+2022-04-01,Findon,5
+2022-04-01,Frankfurt,5
+2022-04-01,Frankfurt am Main,4
+2022-04-01,Fremont,4
+2022-04-01,Gateshead,3
+2022-04-01,Geelong,7
+2022-04-01,Glendale,5
+2022-04-01,Gloucestershire,2
+2022-04-01,Gold Coast,7
+2022-04-01,Goulburn,6
+2022-04-01,Grevenbroich,2
+2022-04-01,Grossmont,6
+2022-04-01,Hamburg,6
+2022-04-01,Haney,10
+2022-04-01,Hannover,1
+2022-04-01,Hawthorne,6
+2022-04-01,Hervey Bay,7
+2022-04-01,High Wycombe,2
+2022-04-01,Hobart,8
+2022-04-01,Hof,3
+2022-04-01,Imperial Beach,5
+2022-04-01,Ingolstadt,4
+2022-04-01,Issaquah,5
+2022-04-01,Kassel,3
+2022-04-01,Kiel,2
+2022-04-01,Kirkby,4
+2022-04-01,Kirkland,4
+2022-04-01,La Jolla,4
+2022-04-01,Lake Oswego,4
+2022-04-01,Lakewood,5
+2022-04-01,Lancaster,2
+2022-04-01,Lane Cove,6
+2022-04-01,Langford,10
+2022-04-01,Langley,9
+2022-04-01,Lavender Bay,5
+2022-04-01,Lebanon,6
+2022-04-01,Leeds,4
+2022-04-01,Leipzig,2
+2022-04-01,Lemon Grove,6
+2022-04-01,Les Ulis,6
+2022-04-01,Lieusaint,2
+2022-04-01,Lille,3
+2022-04-01,Lincoln Acres,5
+2022-04-01,Liverpool,2
+2022-04-01,London,30
+2022-04-01,Long Beach,5
+2022-04-01,Los Angeles,4
+2022-04-01,Lynnwood,5
+2022-04-01,Maidenhead,2
+2022-04-01,Malabar,5
+2022-04-01,Marysville,5
+2022-04-01,Matraville,5
+2022-04-01,Melbourne,7
+2022-04-01,Melton,7
+2022-04-01,Metchosin,9
+2022-04-01,Metz,3
+2022-04-01,Mill Valley,5
+2022-04-01,Milsons Point,5
+2022-04-01,Milton Keynes,5
+2022-04-01,Milwaukie,5
+2022-04-01,Morangis,1
+2022-04-01,Mühlheim,1
+2022-04-01,München,5
+2022-04-01,Münster,2
+2022-04-01,N. Vancouver,11
+2022-04-01,National City,5
+2022-04-01,Neunkirchen,4
+2022-04-01,Newcastle,5
+2022-04-01,Newcastle upon Tyne,4
+2022-04-01,Newport Beach,4
+2022-04-01,Newton,5
+2022-04-01,North Ryde,4
+2022-04-01,North Sydney,5
+2022-04-01,Novato,5
+2022-04-01,Oak Bay,9
+2022-04-01,Oakland,5
+2022-04-01,Offenbach,2
+2022-04-01,Olympia,5
+2022-04-01,Oregon City,5
+2022-04-01,Orleans,3
+2022-04-01,Orly,2
+2022-04-01,Oxford,5
+2022-04-01,Oxon,2
+2022-04-01,Paderborn,5
+2022-04-01,Palo Alto,5
+2022-04-01,Pantin,3
+2022-04-01,Paris,21
+2022-04-01,Paris La Defense,1
+2022-04-01,Perth,5
+2022-04-01,Peterborough,3
+2022-04-01,Poing,2
+2022-04-01,Port Hammond,9
+2022-04-01,Port Macquarie,7
+2022-04-01,Port Orchard,4
+2022-04-01,Portland,4
+2022-04-01,Puyallup,4
+2022-04-01,Reading,2
+2022-04-01,Redmond,5
+2022-04-01,Redwood City,4
+2022-04-01,Renton,5
+2022-04-01,Rhodes,4
+2022-04-01,Rockhampton,6
+2022-04-01,Roissy en Brie,2
+2022-04-01,Roncq,1
+2022-04-01,Roubaix,3
+2022-04-01,Royal Oak,9
+2022-04-01,Runcorn,3
+2022-04-01,Saarbrücken,1
+2022-04-01,Saarlouis,3
+2022-04-01,Saint Germain en Laye,3
+2022-04-01,Saint Ouen,3
+2022-04-01,Saint-Denis,3
+2022-04-01,Salem,5
+2022-04-01,Salzgitter,1
+2022-04-01,San Carlos,4
+2022-04-01,San Diego,4
+2022-04-01,San Francisco,2
+2022-04-01,San Gabriel,5
+2022-04-01,Santa Cruz,5
+2022-04-01,Santa Monica,5
+2022-04-01,Seaford,5
+2022-04-01,Seattle,4
+2022-04-01,Sedro Woolley,4
+2022-04-01,Sèvres,2
+2022-04-01,Shawnee,9
+2022-04-01,Silverwater,5
+2022-04-01,Solingen,3
+2022-04-01,Sooke,8
+2022-04-01,South Melbourne,5
+2022-04-01,Spokane,4
+2022-04-01,Spring Valley,5
+2022-04-01,Springwood,6
+2022-04-01,St. Leonards,5
+2022-04-01,Stoke-on-Trent,3
+2022-04-01,Stuttgart,3
+2022-04-01,Sulzbach Taunus,2
+2022-04-01,Sunbury,7
+2022-04-01,Suresnes,1
+2022-04-01,Sydney,7
+2022-04-01,Tacoma,4
+2022-04-01,Torrance,5
+2022-04-01,Townsville,7
+2022-04-01,Tremblay-en-France,3
+2022-04-01,Vancouver,7
+2022-04-01,Verrieres Le Buisson,2
+2022-04-01,Versailles,3
+2022-04-01,Victoria,12
+2022-04-01,Villeneuve-d'Ascq,3
+2022-04-01,W. Linn,5
+2022-04-01,W. York,2
+2022-04-01,Walla Walla,5
+2022-04-01,Warrington,6
+2022-04-01,Warrnambool,6
+2022-04-01,Watford,4
+2022-04-01,Werne,3
+2022-04-01,West Covina,4
+2022-04-01,West Sussex,2
+2022-04-01,Westminster,7
+2022-04-01,Wokingham,2
+2022-04-01,Wollongong,7
+2022-04-01,Woodburn,4
+2022-04-01,Woodland Hills,5
+2022-04-01,Woolston,2
+2022-04-01,Yakima,6
+2022-04-01,York,7
+2022-05-01,Ballard,4
+2022-05-01,Beaverton,12
+2022-05-01,Bellflower,12
+2022-05-01,Bellingham,13
+2022-05-01,Bendigo,7
+2022-05-01,Berkeley,10
+2022-05-01,Berks,3
+2022-05-01,Berkshire,2
+2022-05-01,Berlin,12
+2022-05-01,Beverly Hills,12
+2022-05-01,Billericay,4
+2022-05-01,Birmingham,2
+2022-05-01,Bobigny,4
+2022-05-01,Bonn,4
+2022-05-01,Bottrop,3
+2022-05-01,Boulogne-Billancourt,1
+2022-05-01,Boulogne-sur-Mer,1
+2022-05-01,Bracknell,3
+2022-05-01,Braunschweig,2
+2022-05-01,Bremerton,10
+2022-05-01,Brisbane,7
+2022-05-01,Burbank,9
+2022-05-01,Burien,14
+2022-05-01,Burlingame,12
+2022-05-01,Burnaby,3
+2022-05-01,Bury,4
+2022-05-01,Calgary,1
+2022-05-01,Caloundra,9
+2022-05-01,Cambridge,2
+2022-05-01,Cergy,3
+2022-05-01,Chatou,4
+2022-05-01,Cheltenham,4
+2022-05-01,Chula Vista,10
+2022-05-01,Cliffside,21
+2022-05-01,Cloverdale,7
+2022-05-01,Coffs Harbour,9
+2022-05-01,Colma,10
+2022-05-01,Colombes,4
+2022-05-01,Colomiers,2
+2022-05-01,Concord,14
+2022-05-01,Coronado,8
+2022-05-01,Corvallis,4
+2022-05-01,Courbevoie,2
+2022-05-01,Cranbourne,7
+2022-05-01,Croix,2
+2022-05-01,Daly City,6
+2022-05-01,Darlinghurst,7
+2022-05-01,Darmstadt,3
+2022-05-01,Downey,6
+2022-05-01,Drancy,3
+2022-05-01,Dresden,2
+2022-05-01,Duesseldorf,2
+2022-05-01,Dunkerque,4
+2022-05-01,East Brisbane,6
+2022-05-01,Edmonds,6
+2022-05-01,Eilenburg,2
+2022-05-01,El Cajon,6
+2022-05-01,Erlangen,4
+2022-05-01,Esher-Molesey,3
+2022-05-01,Essen,2
+2022-05-01,Everett,6
+2022-05-01,Findon,6
+2022-05-01,Frankfurt,5
+2022-05-01,Frankfurt am Main,4
+2022-05-01,Fremont,4
+2022-05-01,Gateshead,4
+2022-05-01,Geelong,9
+2022-05-01,Glendale,6
+2022-05-01,Gloucestershire,2
+2022-05-01,Gold Coast,7
+2022-05-01,Goulburn,8
+2022-05-01,Grevenbroich,2
+2022-05-01,Grossmont,6
+2022-05-01,Hamburg,8
+2022-05-01,Haney,12
+2022-05-01,Hannover,2
+2022-05-01,Hawthorne,7
+2022-05-01,Hervey Bay,8
+2022-05-01,High Wycombe,2
+2022-05-01,Hobart,7
+2022-05-01,Hof,4
+2022-05-01,Imperial Beach,5
+2022-05-01,Ingolstadt,4
+2022-05-01,Issaquah,6
+2022-05-01,Kassel,4
+2022-05-01,Kiel,2
+2022-05-01,Kirkby,4
+2022-05-01,Kirkland,5
+2022-05-01,La Jolla,5
+2022-05-01,Lake Oswego,5
+2022-05-01,Lakewood,4
+2022-05-01,Lancaster,2
+2022-05-01,Lane Cove,7
+2022-05-01,Langford,9
+2022-05-01,Langley,12
+2022-05-01,Lavender Bay,5
+2022-05-01,Lebanon,7
+2022-05-01,Leeds,4
+2022-05-01,Leipzig,2
+2022-05-01,Lemon Grove,6
+2022-05-01,Les Ulis,7
+2022-05-01,Lieusaint,2
+2022-05-01,Lille,3
+2022-05-01,Lincoln Acres,5
+2022-05-01,Liverpool,2
+2022-05-01,London,34
+2022-05-01,Long Beach,6
+2022-05-01,Los Angeles,5
+2022-05-01,Lynnwood,5
+2022-05-01,Maidenhead,2
+2022-05-01,Malabar,5
+2022-05-01,Marysville,5
+2022-05-01,Matraville,5
+2022-05-01,Melbourne,9
+2022-05-01,Melton,7
+2022-05-01,Metchosin,12
+2022-05-01,Metz,3
+2022-05-01,Mill Valley,5
+2022-05-01,Milsons Point,5
+2022-05-01,Milton Keynes,5
+2022-05-01,Milwaukie,6
+2022-05-01,Morangis,2
+2022-05-01,Mühlheim,1
+2022-05-01,München,6
+2022-05-01,Münster,2
+2022-05-01,N. Vancouver,13
+2022-05-01,National City,6
+2022-05-01,Neunkirchen,4
+2022-05-01,Newcastle,6
+2022-05-01,Newcastle upon Tyne,4
+2022-05-01,Newport Beach,6
+2022-05-01,Newton,7
+2022-05-01,North Ryde,6
+2022-05-01,North Sydney,6
+2022-05-01,Novato,4
+2022-05-01,Oak Bay,8
+2022-05-01,Oakland,5
+2022-05-01,Offenbach,2
+2022-05-01,Olympia,6
+2022-05-01,Oregon City,5
+2022-05-01,Orleans,3
+2022-05-01,Orly,1
+2022-05-01,Oxford,6
+2022-05-01,Oxon,2
+2022-05-01,Paderborn,5
+2022-05-01,Palo Alto,6
+2022-05-01,Pantin,3
+2022-05-01,Paris,24
+2022-05-01,Paris La Defense,2
+2022-05-01,Perth,7
+2022-05-01,Peterborough,4
+2022-05-01,Poing,2
+2022-05-01,Port Hammond,11
+2022-05-01,Port Macquarie,9
+2022-05-01,Port Orchard,4
+2022-05-01,Portland,4
+2022-05-01,Puyallup,5
+2022-05-01,Reading,2
+2022-05-01,Redmond,5
+2022-05-01,Redwood City,4
+2022-05-01,Renton,5
+2022-05-01,Rhodes,6
+2022-05-01,Rockhampton,8
+2022-05-01,Roissy en Brie,2
+2022-05-01,Roncq,1
+2022-05-01,Roubaix,4
+2022-05-01,Royal Oak,8
+2022-05-01,Runcorn,4
+2022-05-01,Saarbrücken,1
+2022-05-01,Saarlouis,3
+2022-05-01,Saint Germain en Laye,3
+2022-05-01,Saint Ouen,4
+2022-05-01,Saint-Denis,3
+2022-05-01,Salem,6
+2022-05-01,Salzgitter,2
+2022-05-01,San Carlos,4
+2022-05-01,San Diego,6
+2022-05-01,San Francisco,3
+2022-05-01,San Gabriel,5
+2022-05-01,Santa Cruz,6
+2022-05-01,Santa Monica,6
+2022-05-01,Seaford,6
+2022-05-01,Seattle,5
+2022-05-01,Sedro Woolley,5
+2022-05-01,Sèvres,2
+2022-05-01,Shawnee,14
+2022-05-01,Silverwater,5
+2022-05-01,Solingen,4
+2022-05-01,Sooke,9
+2022-05-01,South Melbourne,5
+2022-05-01,Spokane,5
+2022-05-01,Spring Valley,6
+2022-05-01,Springwood,6
+2022-05-01,St. Leonards,6
+2022-05-01,Stoke-on-Trent,4
+2022-05-01,Stuttgart,3
+2022-05-01,Sulzbach Taunus,2
+2022-05-01,Sunbury,8
+2022-05-01,Suresnes,2
+2022-05-01,Sydney,8
+2022-05-01,Tacoma,6
+2022-05-01,Torrance,6
+2022-05-01,Townsville,8
+2022-05-01,Tremblay-en-France,3
+2022-05-01,Vancouver,8
+2022-05-01,Verrieres Le Buisson,2
+2022-05-01,Versailles,4
+2022-05-01,Victoria,13
+2022-05-01,Villeneuve-d'Ascq,4
+2022-05-01,W. Linn,4
+2022-05-01,W. York,2
+2022-05-01,Walla Walla,5
+2022-05-01,Warrington,6
+2022-05-01,Warrnambool,7
+2022-05-01,Watford,4
+2022-05-01,Werne,3
+2022-05-01,West Covina,5
+2022-05-01,West Sussex,2
+2022-05-01,Westminster,7
+2022-05-01,Wokingham,2
+2022-05-01,Wollongong,8
+2022-05-01,Woodburn,5
+2022-05-01,Woodland Hills,6
+2022-05-01,Woolston,2
+2022-05-01,Yakima,6
+2022-05-01,York,9
+2022-06-01,Ballard,8
+2022-06-01,Beaverton,24
+2022-06-01,Bellflower,25
+2022-06-01,Bellingham,24
+2022-06-01,Bendigo,16
+2022-06-01,Berkeley,19
+2022-06-01,Berks,5
+2022-06-01,Berkshire,4
+2022-06-01,Berlin,20
+2022-06-01,Beverly Hills,21
+2022-06-01,Billericay,7
+2022-06-01,Birmingham,5
+2022-06-01,Bobigny,7
+2022-06-01,Bonn,7
+2022-06-01,Bottrop,6
+2022-06-01,Boulogne-Billancourt,2
+2022-06-01,Boulogne-sur-Mer,2
+2022-06-01,Bracknell,5
+2022-06-01,Braunschweig,3
+2022-06-01,Bremerton,18
+2022-06-01,Brisbane,14
+2022-06-01,Burbank,23
+2022-06-01,Burien,27
+2022-06-01,Burlingame,25
+2022-06-01,Burnaby,6
+2022-06-01,Bury,7
+2022-06-01,Calgary,1
+2022-06-01,Caloundra,16
+2022-06-01,Cambridge,5
+2022-06-01,Cergy,6
+2022-06-01,Chatou,8
+2022-06-01,Cheltenham,8
+2022-06-01,Chula Vista,22
+2022-06-01,Cliffside,42
+2022-06-01,Cloverdale,14
+2022-06-01,Coffs Harbour,17
+2022-06-01,Colma,18
+2022-06-01,Colombes,7
+2022-06-01,Colomiers,4
+2022-06-01,Concord,21
+2022-06-01,Coronado,15
+2022-06-01,Corvallis,12
+2022-06-01,Courbevoie,4
+2022-06-01,Cranbourne,16
+2022-06-01,Croix,3
+2022-06-01,Daly City,10
+2022-06-01,Darlinghurst,13
+2022-06-01,Darmstadt,6
+2022-06-01,Downey,10
+2022-06-01,Drancy,6
+2022-06-01,Dresden,4
+2022-06-01,Duesseldorf,4
+2022-06-01,Dunkerque,7
+2022-06-01,East Brisbane,11
+2022-06-01,Edmonds,10
+2022-06-01,Eilenburg,4
+2022-06-01,El Cajon,12
+2022-06-01,Erlangen,8
+2022-06-01,Esher-Molesey,8
+2022-06-01,Essen,4
+2022-06-01,Everett,10
+2022-06-01,Findon,13
+2022-06-01,Frankfurt,9
+2022-06-01,Frankfurt am Main,8
+2022-06-01,Fremont,9
+2022-06-01,Gateshead,9
+2022-06-01,Geelong,18
+2022-06-01,Glendale,12
+2022-06-01,Gloucestershire,4
+2022-06-01,Gold Coast,16
+2022-06-01,Goulburn,13
+2022-06-01,Grevenbroich,3
+2022-06-01,Grossmont,9
+2022-06-01,Hamburg,14
+2022-06-01,Haney,24
+2022-06-01,Hannover,4
+2022-06-01,Hawthorne,14
+2022-06-01,Hervey Bay,17
+2022-06-01,High Wycombe,4
+2022-06-01,Hobart,16
+2022-06-01,Hof,7
+2022-06-01,Imperial Beach,11
+2022-06-01,Ingolstadt,8
+2022-06-01,Issaquah,12
+2022-06-01,Kassel,7
+2022-06-01,Kiel,4
+2022-06-01,Kirkby,7
+2022-06-01,Kirkland,9
+2022-06-01,La Jolla,11
+2022-06-01,Lake Oswego,9
+2022-06-01,Lakewood,8
+2022-06-01,Lancaster,4
+2022-06-01,Lane Cove,11
+2022-06-01,Langford,21
+2022-06-01,Langley,24
+2022-06-01,Lavender Bay,10
+2022-06-01,Lebanon,13
+2022-06-01,Leeds,8
+2022-06-01,Leipzig,3
+2022-06-01,Lemon Grove,12
+2022-06-01,Les Ulis,11
+2022-06-01,Lieusaint,3
+2022-06-01,Lille,6
+2022-06-01,Lincoln Acres,11
+2022-06-01,Liverpool,4
+2022-06-01,London,61
+2022-06-01,Long Beach,10
+2022-06-01,Los Angeles,9
+2022-06-01,Lynnwood,11
+2022-06-01,Maidenhead,4
+2022-06-01,Malabar,12
+2022-06-01,Marysville,9
+2022-06-01,Matraville,12
+2022-06-01,Melbourne,15
+2022-06-01,Melton,16
+2022-06-01,Metchosin,23
+2022-06-01,Metz,8
+2022-06-01,Mill Valley,9
+2022-06-01,Milsons Point,11
+2022-06-01,Milton Keynes,10
+2022-06-01,Milwaukie,10
+2022-06-01,Morangis,3
+2022-06-01,Mühlheim,4
+2022-06-01,München,11
+2022-06-01,Münster,4
+2022-06-01,N. Vancouver,25
+2022-06-01,National City,12
+2022-06-01,Neunkirchen,7
+2022-06-01,Newcastle,11
+2022-06-01,Newcastle upon Tyne,8
+2022-06-01,Newport Beach,11
+2022-06-01,Newton,15
+2022-06-01,North Ryde,11
+2022-06-01,North Sydney,13
+2022-06-01,Novato,9
+2022-06-01,Oak Bay,17
+2022-06-01,Oakland,11
+2022-06-01,Offenbach,4
+2022-06-01,Olympia,12
+2022-06-01,Oregon City,9
+2022-06-01,Orleans,8
+2022-06-01,Orly,3
+2022-06-01,Oxford,12
+2022-06-01,Oxon,4
+2022-06-01,Paderborn,11
+2022-06-01,Palo Alto,10
+2022-06-01,Pantin,7
+2022-06-01,Paris,48
+2022-06-01,Paris La Defense,4
+2022-06-01,Perth,13
+2022-06-01,Peterborough,7
+2022-06-01,Poing,4
+2022-06-01,Port Hammond,19
+2022-06-01,Port Macquarie,15
+2022-06-01,Port Orchard,9
+2022-06-01,Portland,9
+2022-06-01,Puyallup,10
+2022-06-01,Reading,5
+2022-06-01,Redmond,10
+2022-06-01,Redwood City,8
+2022-06-01,Renton,10
+2022-06-01,Rhodes,13
+2022-06-01,Rockhampton,13
+2022-06-01,Roissy en Brie,4
+2022-06-01,Roncq,2
+2022-06-01,Roubaix,7
+2022-06-01,Royal Oak,22
+2022-06-01,Runcorn,9
+2022-06-01,Saarbrücken,3
+2022-06-01,Saarlouis,6
+2022-06-01,Saint Germain en Laye,5
+2022-06-01,Saint Ouen,7
+2022-06-01,Saint-Denis,7
+2022-06-01,Salem,10
+2022-06-01,Salzgitter,3
+2022-06-01,San Carlos,9
+2022-06-01,San Diego,10
+2022-06-01,San Francisco,4
+2022-06-01,San Gabriel,9
+2022-06-01,Santa Cruz,10
+2022-06-01,Santa Monica,10
+2022-06-01,Seaford,11
+2022-06-01,Seattle,9
+2022-06-01,Sedro Woolley,10
+2022-06-01,Sèvres,4
+2022-06-01,Shawnee,26
+2022-06-01,Silverwater,11
+2022-06-01,Solingen,7
+2022-06-01,Sooke,15
+2022-06-01,South Melbourne,13
+2022-06-01,Spokane,10
+2022-06-01,Spring Valley,11
+2022-06-01,Springwood,14
+2022-06-01,St. Leonards,13
+2022-06-01,Stoke-on-Trent,7
+2022-06-01,Stuttgart,7
+2022-06-01,Sulzbach Taunus,4
+2022-06-01,Sunbury,15
+2022-06-01,Suresnes,3
+2022-06-01,Sydney,14
+2022-06-01,Tacoma,9
+2022-06-01,Torrance,11
+2022-06-01,Townsville,15
+2022-06-01,Tremblay-en-France,7
+2022-06-01,Vancouver,14
+2022-06-01,Verrieres Le Buisson,4
+2022-06-01,Versailles,6
+2022-06-01,Victoria,24
+2022-06-01,Villeneuve-d'Ascq,6
+2022-06-01,W. Linn,10
+2022-06-01,W. York,4
+2022-06-01,Walla Walla,10
+2022-06-01,Warrington,14
+2022-06-01,Warrnambool,14
+2022-06-01,Watford,7
+2022-06-01,Werne,7
+2022-06-01,West Covina,9
+2022-06-01,West Sussex,4
+2022-06-01,Westminster,17
+2022-06-01,Wokingham,5
+2022-06-01,Wollongong,14
+2022-06-01,Woodburn,11
+2022-06-01,Woodland Hills,10
+2022-06-01,Woolston,4
+2022-06-01,Yakima,12
+2022-06-01,York,16
+2022-07-01,Ballard,8
+2022-07-01,Beaverton,21
+2022-07-01,Bellflower,20
+2022-07-01,Bellingham,22
+2022-07-01,Bendigo,17
+2022-07-01,Berkeley,19
+2022-07-01,Berks,5
+2022-07-01,Berkshire,5
+2022-07-01,Berlin,20
+2022-07-01,Beverly Hills,20
+2022-07-01,Billericay,7
+2022-07-01,Birmingham,5
+2022-07-01,Bobigny,6
+2022-07-01,Bonn,7
+2022-07-01,Bottrop,6
+2022-07-01,Boulogne-Billancourt,1
+2022-07-01,Boulogne-sur-Mer,2
+2022-07-01,Bracknell,5
+2022-07-01,Braunschweig,4
+2022-07-01,Bremerton,17
+2022-07-01,Brisbane,13
+2022-07-01,Burbank,20
+2022-07-01,Burien,21
+2022-07-01,Burlingame,20
+2022-07-01,Burnaby,6
+2022-07-01,Bury,7
+2022-07-01,Calgary,1
+2022-07-01,Caloundra,14
+2022-07-01,Cambridge,5
+2022-07-01,Cergy,6
+2022-07-01,Chatou,7
+2022-07-01,Cheltenham,6
+2022-07-01,Chula Vista,19
+2022-07-01,Cliffside,34
+2022-07-01,Cloverdale,11
+2022-07-01,Coffs Harbour,18
+2022-07-01,Colma,19
+2022-07-01,Colombes,6
+2022-07-01,Colomiers,3
+2022-07-01,Concord,23
+2022-07-01,Coronado,14
+2022-07-01,Corvallis,9
+2022-07-01,Courbevoie,4
+2022-07-01,Cranbourne,13
+2022-07-01,Croix,4
+2022-07-01,Daly City,9
+2022-07-01,Darlinghurst,12
+2022-07-01,Darmstadt,5
+2022-07-01,Downey,10
+2022-07-01,Drancy,7
+2022-07-01,Dresden,4
+2022-07-01,Duesseldorf,4
+2022-07-01,Dunkerque,7
+2022-07-01,East Brisbane,11
+2022-07-01,Edmonds,9
+2022-07-01,Eilenburg,4
+2022-07-01,El Cajon,12
+2022-07-01,Erlangen,7
+2022-07-01,Esher-Molesey,8
+2022-07-01,Essen,4
+2022-07-01,Everett,11
+2022-07-01,Findon,9
+2022-07-01,Frankfurt,11
+2022-07-01,Frankfurt am Main,7
+2022-07-01,Fremont,10
+2022-07-01,Gateshead,9
+2022-07-01,Geelong,17
+2022-07-01,Glendale,11
+2022-07-01,Gloucestershire,3
+2022-07-01,Gold Coast,16
+2022-07-01,Goulburn,15
+2022-07-01,Grevenbroich,3
+2022-07-01,Grossmont,11
+2022-07-01,Hamburg,14
+2022-07-01,Haney,19
+2022-07-01,Hannover,4
+2022-07-01,Hawthorne,11
+2022-07-01,Hervey Bay,13
+2022-07-01,High Wycombe,4
+2022-07-01,Hobart,15
+2022-07-01,Hof,7
+2022-07-01,Imperial Beach,10
+2022-07-01,Ingolstadt,7
+2022-07-01,Issaquah,12
+2022-07-01,Kassel,7
+2022-07-01,Kiel,4
+2022-07-01,Kirkby,7
+2022-07-01,Kirkland,9
+2022-07-01,La Jolla,9
+2022-07-01,Lake Oswego,10
+2022-07-01,Lakewood,8
+2022-07-01,Lancaster,3
+2022-07-01,Lane Cove,12
+2022-07-01,Langford,21
+2022-07-01,Langley,22
+2022-07-01,Lavender Bay,9
+2022-07-01,Lebanon,10
+2022-07-01,Leeds,7
+2022-07-01,Leipzig,4
+2022-07-01,Lemon Grove,10
+2022-07-01,Les Ulis,11
+2022-07-01,Lieusaint,3
+2022-07-01,Lille,7
+2022-07-01,Lincoln Acres,12
+2022-07-01,Liverpool,4
+2022-07-01,London,64
+2022-07-01,Long Beach,12
+2022-07-01,Los Angeles,10
+2022-07-01,Lynnwood,12
+2022-07-01,Maidenhead,4
+2022-07-01,Malabar,9
+2022-07-01,Marysville,10
+2022-07-01,Matraville,11
+2022-07-01,Melbourne,17
+2022-07-01,Melton,15
+2022-07-01,Metchosin,21
+2022-07-01,Metz,8
+2022-07-01,Mill Valley,9
+2022-07-01,Milsons Point,10
+2022-07-01,Milton Keynes,9
+2022-07-01,Milwaukie,11
+2022-07-01,Morangis,3
+2022-07-01,Mühlheim,3
+2022-07-01,München,10
+2022-07-01,Münster,4
+2022-07-01,N. Vancouver,26
+2022-07-01,National City,10
+2022-07-01,Neunkirchen,7
+2022-07-01,Newcastle,11
+2022-07-01,Newcastle upon Tyne,8
+2022-07-01,Newport Beach,10
+2022-07-01,Newton,13
+2022-07-01,North Ryde,12
+2022-07-01,North Sydney,14
+2022-07-01,Novato,9
+2022-07-01,Oak Bay,19
+2022-07-01,Oakland,10
+2022-07-01,Offenbach,4
+2022-07-01,Olympia,10
+2022-07-01,Oregon City,8
+2022-07-01,Orleans,7
+2022-07-01,Orly,3
+2022-07-01,Oxford,11
+2022-07-01,Oxon,4
+2022-07-01,Paderborn,10
+2022-07-01,Palo Alto,10
+2022-07-01,Pantin,7
+2022-07-01,Paris,42
+2022-07-01,Paris La Defense,3
+2022-07-01,Perth,11
+2022-07-01,Peterborough,6
+2022-07-01,Poing,4
+2022-07-01,Port Hammond,19
+2022-07-01,Port Macquarie,14
+2022-07-01,Port Orchard,9
+2022-07-01,Portland,11
+2022-07-01,Puyallup,10
+2022-07-01,Reading,4
+2022-07-01,Redmond,10
+2022-07-01,Redwood City,9
+2022-07-01,Renton,11
+2022-07-01,Rhodes,10
+2022-07-01,Rockhampton,16
+2022-07-01,Roissy en Brie,3
+2022-07-01,Roncq,3
+2022-07-01,Roubaix,7
+2022-07-01,Royal Oak,16
+2022-07-01,Runcorn,7
+2022-07-01,Saarbrücken,3
+2022-07-01,Saarlouis,7
+2022-07-01,Saint Germain en Laye,6
+2022-07-01,Saint Ouen,8
+2022-07-01,Saint-Denis,5
+2022-07-01,Salem,10
+2022-07-01,Salzgitter,3
+2022-07-01,San Carlos,10
+2022-07-01,San Diego,11
+2022-07-01,San Francisco,4
+2022-07-01,San Gabriel,9
+2022-07-01,Santa Cruz,9
+2022-07-01,Santa Monica,11
+2022-07-01,Seaford,10
+2022-07-01,Seattle,10
+2022-07-01,Sedro Woolley,9
+2022-07-01,Sèvres,4
+2022-07-01,Shawnee,23
+2022-07-01,Silverwater,10
+2022-07-01,Solingen,7
+2022-07-01,Sooke,14
+2022-07-01,South Melbourne,10
+2022-07-01,Spokane,9
+2022-07-01,Spring Valley,9
+2022-07-01,Springwood,11
+2022-07-01,St. Leonards,12
+2022-07-01,Stoke-on-Trent,6
+2022-07-01,Stuttgart,8
+2022-07-01,Sulzbach Taunus,4
+2022-07-01,Sunbury,13
+2022-07-01,Suresnes,3
+2022-07-01,Sydney,14
+2022-07-01,Tacoma,9
+2022-07-01,Torrance,10
+2022-07-01,Townsville,15
+2022-07-01,Tremblay-en-France,8
+2022-07-01,Vancouver,14
+2022-07-01,Verrieres Le Buisson,3
+2022-07-01,Versailles,6
+2022-07-01,Victoria,25
+2022-07-01,Villeneuve-d'Ascq,7
+2022-07-01,W. Linn,9
+2022-07-01,W. York,4
+2022-07-01,Walla Walla,9
+2022-07-01,Warrington,13
+2022-07-01,Warrnambool,15
+2022-07-01,Watford,7
+2022-07-01,Werne,6
+2022-07-01,West Covina,9
+2022-07-01,West Sussex,4
+2022-07-01,Westminster,14
+2022-07-01,Wokingham,4
+2022-07-01,Wollongong,12
+2022-07-01,Woodburn,11
+2022-07-01,Woodland Hills,10
+2022-07-01,Woolston,4
+2022-07-01,Yakima,11
+2022-07-01,York,18
+2022-08-01,Ballard,5
+2022-08-01,Beaverton,12
+2022-08-01,Bellflower,12
+2022-08-01,Bellingham,14
+2022-08-01,Bendigo,10
+2022-08-01,Berkeley,12
+2022-08-01,Berks,3
+2022-08-01,Berkshire,3
+2022-08-01,Berlin,12
+2022-08-01,Beverly Hills,13
+2022-08-01,Billericay,4
+2022-08-01,Birmingham,3
+2022-08-01,Bobigny,4
+2022-08-01,Bonn,4
+2022-08-01,Bottrop,3
+2022-08-01,Boulogne-Billancourt,1
+2022-08-01,Boulogne-sur-Mer,1
+2022-08-01,Bracknell,3
+2022-08-01,Braunschweig,2
+2022-08-01,Bremerton,11
+2022-08-01,Brisbane,9
+2022-08-01,Burbank,12
+2022-08-01,Burien,12
+2022-08-01,Burlingame,14
+2022-08-01,Burnaby,4
+2022-08-01,Bury,5
+2022-08-01,Calgary,1
+2022-08-01,Caloundra,10
+2022-08-01,Cambridge,2
+2022-08-01,Cergy,4
+2022-08-01,Chatou,4
+2022-08-01,Cheltenham,5
+2022-08-01,Chula Vista,14
+2022-08-01,Cliffside,27
+2022-08-01,Cloverdale,8
+2022-08-01,Coffs Harbour,9
+2022-08-01,Colma,12
+2022-08-01,Colombes,4
+2022-08-01,Colomiers,2
+2022-08-01,Concord,14
+2022-08-01,Coronado,8
+2022-08-01,Corvallis,6
+2022-08-01,Courbevoie,3
+2022-08-01,Cranbourne,9
+2022-08-01,Croix,2
+2022-08-01,Daly City,5
+2022-08-01,Darlinghurst,7
+2022-08-01,Darmstadt,4
+2022-08-01,Downey,6
+2022-08-01,Drancy,3
+2022-08-01,Dresden,2
+2022-08-01,Duesseldorf,2
+2022-08-01,Dunkerque,4
+2022-08-01,East Brisbane,7
+2022-08-01,Edmonds,5
+2022-08-01,Eilenburg,2
+2022-08-01,El Cajon,7
+2022-08-01,Erlangen,4
+2022-08-01,Esher-Molesey,5
+2022-08-01,Essen,2
+2022-08-01,Everett,5
+2022-08-01,Findon,7
+2022-08-01,Frankfurt,6
+2022-08-01,Frankfurt am Main,5
+2022-08-01,Fremont,5
+2022-08-01,Gateshead,5
+2022-08-01,Geelong,9
+2022-08-01,Glendale,7
+2022-08-01,Gloucestershire,3
+2022-08-01,Gold Coast,8
+2022-08-01,Goulburn,8
+2022-08-01,Grevenbroich,2
+2022-08-01,Grossmont,6
+2022-08-01,Hamburg,9
+2022-08-01,Haney,11
+2022-08-01,Hannover,2
+2022-08-01,Hawthorne,8
+2022-08-01,Hervey Bay,9
+2022-08-01,High Wycombe,2
+2022-08-01,Hobart,10
+2022-08-01,Hof,5
+2022-08-01,Imperial Beach,7
+2022-08-01,Ingolstadt,4
+2022-08-01,Issaquah,7
+2022-08-01,Kassel,4
+2022-08-01,Kiel,2
+2022-08-01,Kirkby,4
+2022-08-01,Kirkland,5
+2022-08-01,La Jolla,5
+2022-08-01,Lake Oswego,5
+2022-08-01,Lakewood,4
+2022-08-01,Lancaster,2
+2022-08-01,Lane Cove,7
+2022-08-01,Langford,13
+2022-08-01,Langley,14
+2022-08-01,Lavender Bay,7
+2022-08-01,Lebanon,7
+2022-08-01,Leeds,4
+2022-08-01,Leipzig,2
+2022-08-01,Lemon Grove,7
+2022-08-01,Les Ulis,7
+2022-08-01,Lieusaint,2
+2022-08-01,Lille,3
+2022-08-01,Lincoln Acres,7
+2022-08-01,Liverpool,2
+2022-08-01,London,38
+2022-08-01,Long Beach,6
+2022-08-01,Los Angeles,7
+2022-08-01,Lynnwood,8
+2022-08-01,Maidenhead,3
+2022-08-01,Malabar,7
+2022-08-01,Marysville,6
+2022-08-01,Matraville,7
+2022-08-01,Melbourne,9
+2022-08-01,Melton,10
+2022-08-01,Metchosin,14
+2022-08-01,Metz,5
+2022-08-01,Mill Valley,5
+2022-08-01,Milsons Point,6
+2022-08-01,Milton Keynes,6
+2022-08-01,Milwaukie,7
+2022-08-01,Morangis,2
+2022-08-01,Mühlheim,2
+2022-08-01,München,6
+2022-08-01,Münster,3
+2022-08-01,N. Vancouver,12
+2022-08-01,National City,6
+2022-08-01,Neunkirchen,4
+2022-08-01,Newcastle,6
+2022-08-01,Newcastle upon Tyne,5
+2022-08-01,Newport Beach,5
+2022-08-01,Newton,9
+2022-08-01,North Ryde,7
+2022-08-01,North Sydney,7
+2022-08-01,Novato,7
+2022-08-01,Oak Bay,9
+2022-08-01,Oakland,7
+2022-08-01,Offenbach,2
+2022-08-01,Olympia,6
+2022-08-01,Oregon City,6
+2022-08-01,Orleans,5
+2022-08-01,Orly,2
+2022-08-01,Oxford,7
+2022-08-01,Oxon,2
+2022-08-01,Paderborn,7
+2022-08-01,Palo Alto,6
+2022-08-01,Pantin,5
+2022-08-01,Paris,29
+2022-08-01,Paris La Defense,2
+2022-08-01,Perth,7
+2022-08-01,Peterborough,4
+2022-08-01,Poing,2
+2022-08-01,Port Hammond,11
+2022-08-01,Port Macquarie,8
+2022-08-01,Port Orchard,6
+2022-08-01,Portland,5
+2022-08-01,Puyallup,6
+2022-08-01,Reading,3
+2022-08-01,Redmond,6
+2022-08-01,Redwood City,6
+2022-08-01,Renton,7
+2022-08-01,Rhodes,6
+2022-08-01,Rockhampton,9
+2022-08-01,Roissy en Brie,2
+2022-08-01,Roncq,1
+2022-08-01,Roubaix,4
+2022-08-01,Royal Oak,13
+2022-08-01,Runcorn,5
+2022-08-01,Saarbrücken,2
+2022-08-01,Saarlouis,4
+2022-08-01,Saint Germain en Laye,4
+2022-08-01,Saint Ouen,4
+2022-08-01,Saint-Denis,4
+2022-08-01,Salem,5
+2022-08-01,Salzgitter,2
+2022-08-01,San Carlos,6
+2022-08-01,San Diego,5
+2022-08-01,San Francisco,3
+2022-08-01,San Gabriel,5
+2022-08-01,Santa Cruz,7
+2022-08-01,Santa Monica,6
+2022-08-01,Seaford,6
+2022-08-01,Seattle,6
+2022-08-01,Sedro Woolley,6
+2022-08-01,Sèvres,2
+2022-08-01,Shawnee,13
+2022-08-01,Silverwater,7
+2022-08-01,Solingen,4
+2022-08-01,Sooke,11
+2022-08-01,South Melbourne,6
+2022-08-01,Spokane,5
+2022-08-01,Spring Valley,5
+2022-08-01,Springwood,6
+2022-08-01,St. Leonards,6
+2022-08-01,Stoke-on-Trent,4
+2022-08-01,Stuttgart,3
+2022-08-01,Sulzbach Taunus,3
+2022-08-01,Sunbury,9
+2022-08-01,Suresnes,2
+2022-08-01,Sydney,10
+2022-08-01,Tacoma,7
+2022-08-01,Torrance,6
+2022-08-01,Townsville,8
+2022-08-01,Tremblay-en-France,4
+2022-08-01,Vancouver,10
+2022-08-01,Verrieres Le Buisson,2
+2022-08-01,Versailles,4
+2022-08-01,Victoria,13
+2022-08-01,Villeneuve-d'Ascq,4
+2022-08-01,W. Linn,6
+2022-08-01,W. York,2
+2022-08-01,Walla Walla,6
+2022-08-01,Warrington,6
+2022-08-01,Warrnambool,9
+2022-08-01,Watford,4
+2022-08-01,Werne,3
+2022-08-01,West Covina,5
+2022-08-01,West Sussex,2
+2022-08-01,Westminster,8
+2022-08-01,Wokingham,3
+2022-08-01,Wollongong,8
+2022-08-01,Woodburn,5
+2022-08-01,Woodland Hills,6
+2022-08-01,Woolston,2
+2022-08-01,Yakima,6
+2022-08-01,York,9
+2022-09-01,Ballard,9
+2022-09-01,Beaverton,24
+2022-09-01,Bellflower,22
+2022-09-01,Bellingham,24
+2022-09-01,Bendigo,13
+2022-09-01,Berkeley,21
+2022-09-01,Berks,4
+2022-09-01,Berkshire,5
+2022-09-01,Berlin,24
+2022-09-01,Beverly Hills,20
+2022-09-01,Billericay,8
+2022-09-01,Birmingham,5
+2022-09-01,Bobigny,6
+2022-09-01,Bonn,7
+2022-09-01,Bottrop,7
+2022-09-01,Boulogne-Billancourt,1
+2022-09-01,Boulogne-sur-Mer,2
+2022-09-01,Bracknell,4
+2022-09-01,Braunschweig,4
+2022-09-01,Bremerton,20
+2022-09-01,Brisbane,13
+2022-09-01,Burbank,19
+2022-09-01,Burien,24
+2022-09-01,Burlingame,21
+2022-09-01,Burnaby,6
+2022-09-01,Bury,7
+2022-09-01,Calgary,1
+2022-09-01,Caloundra,14
+2022-09-01,Cambridge,4
+2022-09-01,Cergy,7
+2022-09-01,Chatou,7
+2022-09-01,Cheltenham,7
+2022-09-01,Chula Vista,20
+2022-09-01,Cliffside,42
+2022-09-01,Cloverdale,11
+2022-09-01,Coffs Harbour,17
+2022-09-01,Colma,17
+2022-09-01,Colombes,7
+2022-09-01,Colomiers,4
+2022-09-01,Concord,25
+2022-09-01,Coronado,12
+2022-09-01,Corvallis,10
+2022-09-01,Courbevoie,4
+2022-09-01,Cranbourne,17
+2022-09-01,Croix,3
+2022-09-01,Daly City,8
+2022-09-01,Darlinghurst,13
+2022-09-01,Darmstadt,7
+2022-09-01,Downey,12
+2022-09-01,Drancy,6
+2022-09-01,Dresden,4
+2022-09-01,Duesseldorf,4
+2022-09-01,Dunkerque,5
+2022-09-01,East Brisbane,10
+2022-09-01,Edmonds,10
+2022-09-01,Eilenburg,3
+2022-09-01,El Cajon,12
+2022-09-01,Erlangen,7
+2022-09-01,Esher-Molesey,7
+2022-09-01,Essen,4
+2022-09-01,Everett,9
+2022-09-01,Findon,9
+2022-09-01,Frankfurt,11
+2022-09-01,Frankfurt am Main,8
+2022-09-01,Fremont,8
+2022-09-01,Gateshead,8
+2022-09-01,Geelong,16
+2022-09-01,Glendale,13
+2022-09-01,Gloucestershire,4
+2022-09-01,Gold Coast,13
+2022-09-01,Goulburn,14
+2022-09-01,Grevenbroich,3
+2022-09-01,Grossmont,12
+2022-09-01,Hamburg,14
+2022-09-01,Haney,23
+2022-09-01,Hannover,4
+2022-09-01,Hawthorne,13
+2022-09-01,Hervey Bay,14
+2022-09-01,High Wycombe,4
+2022-09-01,Hobart,17
+2022-09-01,Hof,7
+2022-09-01,Imperial Beach,9
+2022-09-01,Ingolstadt,7
+2022-09-01,Issaquah,11
+2022-09-01,Kassel,6
+2022-09-01,Kiel,3
+2022-09-01,Kirkby,8
+2022-09-01,Kirkland,9
+2022-09-01,La Jolla,9
+2022-09-01,Lake Oswego,10
+2022-09-01,Lakewood,9
+2022-09-01,Lancaster,4
+2022-09-01,Lane Cove,10
+2022-09-01,Langford,17
+2022-09-01,Langley,25
+2022-09-01,Lavender Bay,9
+2022-09-01,Lebanon,10
+2022-09-01,Leeds,8
+2022-09-01,Leipzig,3
+2022-09-01,Lemon Grove,12
+2022-09-01,Les Ulis,11
+2022-09-01,Lieusaint,3
+2022-09-01,Lille,7
+2022-09-01,Lincoln Acres,11
+2022-09-01,Liverpool,4
+2022-09-01,London,58
+2022-09-01,Long Beach,9
+2022-09-01,Los Angeles,10
+2022-09-01,Lynnwood,12
+2022-09-01,Maidenhead,4
+2022-09-01,Malabar,10
+2022-09-01,Marysville,9
+2022-09-01,Matraville,11
+2022-09-01,Melbourne,17
+2022-09-01,Melton,14
+2022-09-01,Metchosin,23
+2022-09-01,Metz,6
+2022-09-01,Mill Valley,8
+2022-09-01,Milsons Point,11
+2022-09-01,Milton Keynes,8
+2022-09-01,Milwaukie,12
+2022-09-01,Morangis,3
+2022-09-01,Mühlheim,3
+2022-09-01,München,11
+2022-09-01,Münster,4
+2022-09-01,N. Vancouver,21
+2022-09-01,National City,10
+2022-09-01,Neunkirchen,7
+2022-09-01,Newcastle,10
+2022-09-01,Newcastle upon Tyne,7
+2022-09-01,Newport Beach,11
+2022-09-01,Newton,13
+2022-09-01,North Ryde,9
+2022-09-01,North Sydney,12
+2022-09-01,Novato,9
+2022-09-01,Oak Bay,15
+2022-09-01,Oakland,9
+2022-09-01,Offenbach,4
+2022-09-01,Olympia,9
+2022-09-01,Oregon City,11
+2022-09-01,Orleans,7
+2022-09-01,Orly,3
+2022-09-01,Oxford,13
+2022-09-01,Oxon,4
+2022-09-01,Paderborn,9
+2022-09-01,Palo Alto,9
+2022-09-01,Pantin,7
+2022-09-01,Paris,41
+2022-09-01,Paris La Defense,3
+2022-09-01,Perth,10
+2022-09-01,Peterborough,8
+2022-09-01,Poing,4
+2022-09-01,Port Hammond,22
+2022-09-01,Port Macquarie,16
+2022-09-01,Port Orchard,10
+2022-09-01,Portland,9
+2022-09-01,Puyallup,9
+2022-09-01,Reading,4
+2022-09-01,Redmond,9
+2022-09-01,Redwood City,8
+2022-09-01,Renton,9
+2022-09-01,Rhodes,10
+2022-09-01,Rockhampton,14
+2022-09-01,Roissy en Brie,4
+2022-09-01,Roncq,3
+2022-09-01,Roubaix,7
+2022-09-01,Royal Oak,21
+2022-09-01,Runcorn,7
+2022-09-01,Saarbrücken,4
+2022-09-01,Saarlouis,6
+2022-09-01,Saint Germain en Laye,6
+2022-09-01,Saint Ouen,7
+2022-09-01,Saint-Denis,6
+2022-09-01,Salem,10
+2022-09-01,Salzgitter,3
+2022-09-01,San Carlos,10
+2022-09-01,San Diego,11
+2022-09-01,San Francisco,4
+2022-09-01,San Gabriel,9
+2022-09-01,Santa Cruz,10
+2022-09-01,Santa Monica,9
+2022-09-01,Seaford,11
+2022-09-01,Seattle,9
+2022-09-01,Sedro Woolley,10
+2022-09-01,Sèvres,4
+2022-09-01,Shawnee,23
+2022-09-01,Silverwater,12
+2022-09-01,Solingen,6
+2022-09-01,Sooke,15
+2022-09-01,South Melbourne,12
+2022-09-01,Spokane,8
+2022-09-01,Spring Valley,9
+2022-09-01,Springwood,13
+2022-09-01,St. Leonards,12
+2022-09-01,Stoke-on-Trent,7
+2022-09-01,Stuttgart,7
+2022-09-01,Sulzbach Taunus,4
+2022-09-01,Sunbury,13
+2022-09-01,Suresnes,3
+2022-09-01,Sydney,15
+2022-09-01,Tacoma,11
+2022-09-01,Torrance,9
+2022-09-01,Townsville,13
+2022-09-01,Tremblay-en-France,7
+2022-09-01,Vancouver,15
+2022-09-01,Verrieres Le Buisson,4
+2022-09-01,Versailles,5
+2022-09-01,Victoria,26
+2022-09-01,Villeneuve-d'Ascq,6
+2022-09-01,W. Linn,9
+2022-09-01,W. York,4
+2022-09-01,Walla Walla,10
+2022-09-01,Warrington,12
+2022-09-01,Warrnambool,13
+2022-09-01,Watford,7
+2022-09-01,Werne,7
+2022-09-01,West Covina,9
+2022-09-01,West Sussex,3
+2022-09-01,Westminster,14
+2022-09-01,Wokingham,4
+2022-09-01,Wollongong,15
+2022-09-01,Woodburn,8
+2022-09-01,Woodland Hills,10
+2022-09-01,Woolston,4
+2022-09-01,Yakima,9
+2022-09-01,York,18
+2022-10-01,Ballard,5
+2022-10-01,Beaverton,13
+2022-10-01,Bellflower,14
+2022-10-01,Bellingham,16
+2022-10-01,Bendigo,9
+2022-10-01,Berkeley,12
+2022-10-01,Berks,3
+2022-10-01,Berkshire,3
+2022-10-01,Berlin,12
+2022-10-01,Beverly Hills,13
+2022-10-01,Billericay,5
+2022-10-01,Birmingham,3
+2022-10-01,Bobigny,4
+2022-10-01,Bonn,5
+2022-10-01,Bottrop,4
+2022-10-01,Boulogne-Billancourt,1
+2022-10-01,Boulogne-sur-Mer,1
+2022-10-01,Bracknell,3
+2022-10-01,Braunschweig,3
+2022-10-01,Bremerton,14
+2022-10-01,Brisbane,10
+2022-10-01,Burbank,14
+2022-10-01,Burien,15
+2022-10-01,Burlingame,13
+2022-10-01,Burnaby,4
+2022-10-01,Bury,5
+2022-10-01,Calgary,1
+2022-10-01,Caloundra,9
+2022-10-01,Cambridge,3
+2022-10-01,Cergy,4
+2022-10-01,Chatou,4
+2022-10-01,Cheltenham,5
+2022-10-01,Chula Vista,14
+2022-10-01,Cliffside,22
+2022-10-01,Cloverdale,7
+2022-10-01,Coffs Harbour,10
+2022-10-01,Colma,12
+2022-10-01,Colombes,5
+2022-10-01,Colomiers,2
+2022-10-01,Concord,15
+2022-10-01,Coronado,9
+2022-10-01,Corvallis,7
+2022-10-01,Courbevoie,2
+2022-10-01,Cranbourne,11
+2022-10-01,Croix,2
+2022-10-01,Daly City,6
+2022-10-01,Darlinghurst,9
+2022-10-01,Darmstadt,4
+2022-10-01,Downey,6
+2022-10-01,Drancy,4
+2022-10-01,Dresden,2
+2022-10-01,Duesseldorf,3
+2022-10-01,Dunkerque,4
+2022-10-01,East Brisbane,6
+2022-10-01,Edmonds,7
+2022-10-01,Eilenburg,3
+2022-10-01,El Cajon,7
+2022-10-01,Erlangen,5
+2022-10-01,Esher-Molesey,5
+2022-10-01,Essen,2
+2022-10-01,Everett,6
+2022-10-01,Findon,6
+2022-10-01,Frankfurt,7
+2022-10-01,Frankfurt am Main,4
+2022-10-01,Fremont,5
+2022-10-01,Gateshead,5
+2022-10-01,Geelong,9
+2022-10-01,Glendale,7
+2022-10-01,Gloucestershire,2
+2022-10-01,Gold Coast,10
+2022-10-01,Goulburn,8
+2022-10-01,Grevenbroich,2
+2022-10-01,Grossmont,6
+2022-10-01,Hamburg,8
+2022-10-01,Haney,14
+2022-10-01,Hannover,2
+2022-10-01,Hawthorne,7
+2022-10-01,Hervey Bay,9
+2022-10-01,High Wycombe,2
+2022-10-01,Hobart,11
+2022-10-01,Hof,5
+2022-10-01,Imperial Beach,7
+2022-10-01,Ingolstadt,5
+2022-10-01,Issaquah,8
+2022-10-01,Kassel,4
+2022-10-01,Kiel,3
+2022-10-01,Kirkby,4
+2022-10-01,Kirkland,6
+2022-10-01,La Jolla,7
+2022-10-01,Lake Oswego,6
+2022-10-01,Lakewood,5
+2022-10-01,Lancaster,2
+2022-10-01,Lane Cove,6
+2022-10-01,Langford,11
+2022-10-01,Langley,14
+2022-10-01,Lavender Bay,6
+2022-10-01,Lebanon,7
+2022-10-01,Leeds,5
+2022-10-01,Leipzig,2
+2022-10-01,Lemon Grove,8
+2022-10-01,Les Ulis,7
+2022-10-01,Lieusaint,2
+2022-10-01,Lille,3
+2022-10-01,Lincoln Acres,8
+2022-10-01,Liverpool,3
+2022-10-01,London,35
+2022-10-01,Long Beach,7
+2022-10-01,Los Angeles,6
+2022-10-01,Lynnwood,6
+2022-10-01,Maidenhead,3
+2022-10-01,Malabar,8
+2022-10-01,Marysville,6
+2022-10-01,Matraville,7
+2022-10-01,Melbourne,11
+2022-10-01,Melton,10
+2022-10-01,Metchosin,12
+2022-10-01,Metz,4
+2022-10-01,Mill Valley,6
+2022-10-01,Milsons Point,8
+2022-10-01,Milton Keynes,6
+2022-10-01,Milwaukie,6
+2022-10-01,Morangis,2
+2022-10-01,Mühlheim,2
+2022-10-01,München,7
+2022-10-01,Münster,2
+2022-10-01,N. Vancouver,13
+2022-10-01,National City,7
+2022-10-01,Neunkirchen,5
+2022-10-01,Newcastle,6
+2022-10-01,Newcastle upon Tyne,6
+2022-10-01,Newport Beach,6
+2022-10-01,Newton,8
+2022-10-01,North Ryde,7
+2022-10-01,North Sydney,8
+2022-10-01,Novato,6
+2022-10-01,Oak Bay,12
+2022-10-01,Oakland,6
+2022-10-01,Offenbach,3
+2022-10-01,Olympia,7
+2022-10-01,Oregon City,7
+2022-10-01,Orleans,5
+2022-10-01,Orly,2
+2022-10-01,Oxford,8
+2022-10-01,Oxon,3
+2022-10-01,Paderborn,6
+2022-10-01,Palo Alto,7
+2022-10-01,Pantin,4
+2022-10-01,Paris,25
+2022-10-01,Paris La Defense,3
+2022-10-01,Perth,8
+2022-10-01,Peterborough,5
+2022-10-01,Poing,3
+2022-10-01,Port Hammond,15
+2022-10-01,Port Macquarie,9
+2022-10-01,Port Orchard,5
+2022-10-01,Portland,6
+2022-10-01,Puyallup,6
+2022-10-01,Reading,3
+2022-10-01,Redmond,6
+2022-10-01,Redwood City,7
+2022-10-01,Renton,7
+2022-10-01,Rhodes,6
+2022-10-01,Rockhampton,11
+2022-10-01,Roissy en Brie,2
+2022-10-01,Roncq,2
+2022-10-01,Roubaix,4
+2022-10-01,Royal Oak,11
+2022-10-01,Runcorn,4
+2022-10-01,Saarbrücken,2
+2022-10-01,Saarlouis,4
+2022-10-01,Saint Germain en Laye,4
+2022-10-01,Saint Ouen,5
+2022-10-01,Saint-Denis,3
+2022-10-01,Salem,7
+2022-10-01,Salzgitter,2
+2022-10-01,San Carlos,5
+2022-10-01,San Diego,6
+2022-10-01,San Francisco,3
+2022-10-01,San Gabriel,7
+2022-10-01,Santa Cruz,7
+2022-10-01,Santa Monica,7
+2022-10-01,Seaford,7
+2022-10-01,Seattle,6
+2022-10-01,Sedro Woolley,6
+2022-10-01,Sèvres,3
+2022-10-01,Shawnee,14
+2022-10-01,Silverwater,7
+2022-10-01,Solingen,5
+2022-10-01,Sooke,10
+2022-10-01,South Melbourne,8
+2022-10-01,Spokane,7
+2022-10-01,Spring Valley,7
+2022-10-01,Springwood,7
+2022-10-01,St. Leonards,8
+2022-10-01,Stoke-on-Trent,4
+2022-10-01,Stuttgart,4
+2022-10-01,Sulzbach Taunus,3
+2022-10-01,Sunbury,11
+2022-10-01,Suresnes,2
+2022-10-01,Sydney,9
+2022-10-01,Tacoma,7
+2022-10-01,Torrance,6
+2022-10-01,Townsville,10
+2022-10-01,Tremblay-en-France,5
+2022-10-01,Vancouver,9
+2022-10-01,Verrieres Le Buisson,2
+2022-10-01,Versailles,4
+2022-10-01,Victoria,14
+2022-10-01,Villeneuve-d'Ascq,4
+2022-10-01,W. Linn,5
+2022-10-01,W. York,3
+2022-10-01,Walla Walla,6
+2022-10-01,Warrington,7
+2022-10-01,Warrnambool,10
+2022-10-01,Watford,4
+2022-10-01,Werne,4
+2022-10-01,West Covina,6
+2022-10-01,West Sussex,2
+2022-10-01,Westminster,10
+2022-10-01,Wokingham,2
+2022-10-01,Wollongong,8
+2022-10-01,Woodburn,7
+2022-10-01,Woodland Hills,7
+2022-10-01,Woolston,2
+2022-10-01,Yakima,6
+2022-10-01,York,11
+2022-11-01,Ballard,4
+2022-11-01,Beaverton,16
+2022-11-01,Bellflower,12
+2022-11-01,Bellingham,14
+2022-11-01,Bendigo,9
+2022-11-01,Berkeley,15
+2022-11-01,Berks,3
+2022-11-01,Berkshire,3
+2022-11-01,Berlin,15
+2022-11-01,Beverly Hills,14
+2022-11-01,Billericay,5
+2022-11-01,Birmingham,3
+2022-11-01,Bobigny,4
+2022-11-01,Bonn,5
+2022-11-01,Bottrop,4
+2022-11-01,Boulogne-Billancourt,1
+2022-11-01,Boulogne-sur-Mer,1
+2022-11-01,Bracknell,3
+2022-11-01,Braunschweig,2
+2022-11-01,Bremerton,13
+2022-11-01,Brisbane,10
+2022-11-01,Burbank,13
+2022-11-01,Burien,15
+2022-11-01,Burlingame,15
+2022-11-01,Burnaby,4
+2022-11-01,Bury,5
+2022-11-01,Calgary,1
+2022-11-01,Caloundra,9
+2022-11-01,Cambridge,3
+2022-11-01,Cergy,4
+2022-11-01,Chatou,5
+2022-11-01,Cheltenham,5
+2022-11-01,Chula Vista,15
+2022-11-01,Cliffside,26
+2022-11-01,Cloverdale,7
+2022-11-01,Coffs Harbour,11
+2022-11-01,Colma,10
+2022-11-01,Colombes,5
+2022-11-01,Colomiers,2
+2022-11-01,Concord,15
+2022-11-01,Coronado,8
+2022-11-01,Corvallis,6
+2022-11-01,Courbevoie,2
+2022-11-01,Cranbourne,10
+2022-11-01,Croix,2
+2022-11-01,Daly City,5
+2022-11-01,Darlinghurst,9
+2022-11-01,Darmstadt,4
+2022-11-01,Downey,7
+2022-11-01,Drancy,4
+2022-11-01,Dresden,3
+2022-11-01,Duesseldorf,2
+2022-11-01,Dunkerque,4
+2022-11-01,East Brisbane,7
+2022-11-01,Edmonds,7
+2022-11-01,Eilenburg,2
+2022-11-01,El Cajon,7
+2022-11-01,Erlangen,4
+2022-11-01,Esher-Molesey,5
+2022-11-01,Essen,3
+2022-11-01,Everett,7
+2022-11-01,Findon,7
+2022-11-01,Frankfurt,7
+2022-11-01,Frankfurt am Main,5
+2022-11-01,Fremont,6
+2022-11-01,Gateshead,5
+2022-11-01,Geelong,9
+2022-11-01,Glendale,8
+2022-11-01,Gloucestershire,2
+2022-11-01,Gold Coast,10
+2022-11-01,Goulburn,8
+2022-11-01,Grevenbroich,2
+2022-11-01,Grossmont,8
+2022-11-01,Hamburg,8
+2022-11-01,Haney,14
+2022-11-01,Hannover,2
+2022-11-01,Hawthorne,7
+2022-11-01,Hervey Bay,10
+2022-11-01,High Wycombe,2
+2022-11-01,Hobart,11
+2022-11-01,Hof,5
+2022-11-01,Imperial Beach,7
+2022-11-01,Ingolstadt,4
+2022-11-01,Issaquah,8
+2022-11-01,Kassel,4
+2022-11-01,Kiel,2
+2022-11-01,Kirkby,5
+2022-11-01,Kirkland,6
+2022-11-01,La Jolla,7
+2022-11-01,Lake Oswego,7
+2022-11-01,Lakewood,5
+2022-11-01,Lancaster,2
+2022-11-01,Lane Cove,7
+2022-11-01,Langford,11
+2022-11-01,Langley,16
+2022-11-01,Lavender Bay,7
+2022-11-01,Lebanon,8
+2022-11-01,Leeds,4
+2022-11-01,Leipzig,2
+2022-11-01,Lemon Grove,8
+2022-11-01,Les Ulis,8
+2022-11-01,Lieusaint,2
+2022-11-01,Lille,3
+2022-11-01,Lincoln Acres,8
+2022-11-01,Liverpool,3
+2022-11-01,London,37
+2022-11-01,Long Beach,7
+2022-11-01,Los Angeles,6
+2022-11-01,Lynnwood,8
+2022-11-01,Maidenhead,2
+2022-11-01,Malabar,7
+2022-11-01,Marysville,6
+2022-11-01,Matraville,8
+2022-11-01,Melbourne,11
+2022-11-01,Melton,9
+2022-11-01,Metchosin,12
+2022-11-01,Metz,4
+2022-11-01,Mill Valley,6
+2022-11-01,Milsons Point,8
+2022-11-01,Milton Keynes,5
+2022-11-01,Milwaukie,7
+2022-11-01,Morangis,3
+2022-11-01,Mühlheim,2
+2022-11-01,München,7
+2022-11-01,Münster,2
+2022-11-01,N. Vancouver,16
+2022-11-01,National City,6
+2022-11-01,Neunkirchen,5
+2022-11-01,Newcastle,8
+2022-11-01,Newcastle upon Tyne,5
+2022-11-01,Newport Beach,6
+2022-11-01,Newton,8
+2022-11-01,North Ryde,8
+2022-11-01,North Sydney,7
+2022-11-01,Novato,6
+2022-11-01,Oak Bay,10
+2022-11-01,Oakland,5
+2022-11-01,Offenbach,3
+2022-11-01,Olympia,6
+2022-11-01,Oregon City,7
+2022-11-01,Orleans,4
+2022-11-01,Orly,2
+2022-11-01,Oxford,8
+2022-11-01,Oxon,2
+2022-11-01,Paderborn,6
+2022-11-01,Palo Alto,7
+2022-11-01,Pantin,4
+2022-11-01,Paris,28
+2022-11-01,Paris La Defense,2
+2022-11-01,Perth,6
+2022-11-01,Peterborough,4
+2022-11-01,Poing,2
+2022-11-01,Port Hammond,12
+2022-11-01,Port Macquarie,8
+2022-11-01,Port Orchard,7
+2022-11-01,Portland,6
+2022-11-01,Puyallup,7
+2022-11-01,Reading,2
+2022-11-01,Redmond,6
+2022-11-01,Redwood City,6
+2022-11-01,Renton,7
+2022-11-01,Rhodes,6
+2022-11-01,Rockhampton,8
+2022-11-01,Roissy en Brie,3
+2022-11-01,Roncq,2
+2022-11-01,Roubaix,5
+2022-11-01,Royal Oak,10
+2022-11-01,Runcorn,5
+2022-11-01,Saarbrücken,2
+2022-11-01,Saarlouis,4
+2022-11-01,Saint Germain en Laye,4
+2022-11-01,Saint Ouen,4
+2022-11-01,Saint-Denis,4
+2022-11-01,Salem,7
+2022-11-01,Salzgitter,2
+2022-11-01,San Carlos,7
+2022-11-01,San Diego,7
+2022-11-01,San Francisco,3
+2022-11-01,San Gabriel,6
+2022-11-01,Santa Cruz,6
+2022-11-01,Santa Monica,7
+2022-11-01,Seaford,6
+2022-11-01,Seattle,6
+2022-11-01,Sedro Woolley,6
+2022-11-01,Sèvres,2
+2022-11-01,Shawnee,14
+2022-11-01,Silverwater,7
+2022-11-01,Solingen,4
+2022-11-01,Sooke,11
+2022-11-01,South Melbourne,8
+2022-11-01,Spokane,5
+2022-11-01,Spring Valley,6
+2022-11-01,Springwood,6
+2022-11-01,St. Leonards,8
+2022-11-01,Stoke-on-Trent,4
+2022-11-01,Stuttgart,5
+2022-11-01,Sulzbach Taunus,2
+2022-11-01,Sunbury,10
+2022-11-01,Suresnes,2
+2022-11-01,Sydney,10
+2022-11-01,Tacoma,6
+2022-11-01,Torrance,6
+2022-11-01,Townsville,9
+2022-11-01,Tremblay-en-France,5
+2022-11-01,Vancouver,9
+2022-11-01,Verrieres Le Buisson,2
+2022-11-01,Versailles,4
+2022-11-01,Victoria,15
+2022-11-01,Villeneuve-d'Ascq,4
+2022-11-01,W. Linn,6
+2022-11-01,W. York,2
+2022-11-01,Walla Walla,7
+2022-11-01,Warrington,8
+2022-11-01,Warrnambool,8
+2022-11-01,Watford,4
+2022-11-01,Werne,5
+2022-11-01,West Covina,6
+2022-11-01,West Sussex,3
+2022-11-01,Westminster,9
+2022-11-01,Wokingham,2
+2022-11-01,Wollongong,10
+2022-11-01,Woodburn,7
+2022-11-01,Woodland Hills,6
+2022-11-01,Woolston,3
+2022-11-01,Yakima,7
+2022-11-01,York,10
+2022-12-01,Ballard,8
+2022-12-01,Beaverton,27
+2022-12-01,Bellflower,22
+2022-12-01,Bellingham,25
+2022-12-01,Bendigo,14
+2022-12-01,Berkeley,24
+2022-12-01,Berks,5
+2022-12-01,Berkshire,5
+2022-12-01,Berlin,25
+2022-12-01,Beverly Hills,26
+2022-12-01,Billericay,9
+2022-12-01,Birmingham,5
+2022-12-01,Bobigny,8
+2022-12-01,Bonn,8
+2022-12-01,Bottrop,8
+2022-12-01,Boulogne-Billancourt,2
+2022-12-01,Boulogne-sur-Mer,2
+2022-12-01,Bracknell,4
+2022-12-01,Braunschweig,4
+2022-12-01,Bremerton,24
+2022-12-01,Brisbane,16
+2022-12-01,Burbank,22
+2022-12-01,Burien,30
+2022-12-01,Burlingame,25
+2022-12-01,Burnaby,7
+2022-12-01,Bury,8
+2022-12-01,Calgary,1
+2022-12-01,Caloundra,18
+2022-12-01,Cambridge,5
+2022-12-01,Cergy,8
+2022-12-01,Chatou,7
+2022-12-01,Cheltenham,8
+2022-12-01,Chicago,1
+2022-12-01,Chula Vista,21
+2022-12-01,Cliffside,49
+2022-12-01,Cloverdale,14
+2022-12-01,Coffs Harbour,20
+2022-12-01,Colma,23
+2022-12-01,Colombes,6
+2022-12-01,Colomiers,4
+2022-12-01,Concord,22
+2022-12-01,Coronado,13
+2022-12-01,Corvallis,12
+2022-12-01,Courbevoie,4
+2022-12-01,Cranbourne,20
+2022-12-01,Croix,4
+2022-12-01,Daly City,11
+2022-12-01,Darlinghurst,16
+2022-12-01,Darmstadt,7
+2022-12-01,Downey,12
+2022-12-01,Drancy,7
+2022-12-01,Dresden,4
+2022-12-01,Duesseldorf,5
+2022-12-01,Dunkerque,8
+2022-12-01,East Brisbane,13
+2022-12-01,Edmonds,13
+2022-12-01,Eilenburg,4
+2022-12-01,El Cajon,12
+2022-12-01,Erlangen,7
+2022-12-01,Esher-Molesey,8
+2022-12-01,Essen,5
+2022-12-01,Everett,11
+2022-12-01,Findon,13
+2022-12-01,Frankfurt,10
+2022-12-01,Frankfurt am Main,7
+2022-12-01,Fremont,9
+2022-12-01,Gateshead,8
+2022-12-01,Geelong,19
+2022-12-01,Glendale,15
+2022-12-01,Gloucestershire,4
+2022-12-01,Gold Coast,18
+2022-12-01,Goulburn,15
+2022-12-01,Grevenbroich,4
+2022-12-01,Grossmont,12
+2022-12-01,Hamburg,17
+2022-12-01,Haney,21
+2022-12-01,Hannover,4
+2022-12-01,Hawthorne,15
+2022-12-01,Hervey Bay,16
+2022-12-01,High Wycombe,4
+2022-12-01,Hobart,20
+2022-12-01,Hof,9
+2022-12-01,Imperial Beach,11
+2022-12-01,Ingolstadt,9
+2022-12-01,Issaquah,12
+2022-12-01,Kassel,6
+2022-12-01,Kiel,4
+2022-12-01,Kirkby,7
+2022-12-01,Kirkland,12
+2022-12-01,La Jolla,10
+2022-12-01,Lake Oswego,10
+2022-12-01,Lakewood,11
+2022-12-01,Lancaster,5
+2022-12-01,Lane Cove,13
+2022-12-01,Langford,23
+2022-12-01,Langley,25
+2022-12-01,Lavender Bay,14
+2022-12-01,Lebanon,12
+2022-12-01,Leeds,9
+2022-12-01,Leipzig,4
+2022-12-01,Lemon Grove,13
+2022-12-01,Les Ulis,14
+2022-12-01,Lieusaint,3
+2022-12-01,Lille,6
+2022-12-01,Lincoln Acres,12
+2022-12-01,Liverpool,5
+2022-12-01,London,66
+2022-12-01,Long Beach,11
+2022-12-01,Los Angeles,10
+2022-12-01,Lynnwood,11
+2022-12-01,Maidenhead,5
+2022-12-01,Malabar,13
+2022-12-01,Marysville,10
+2022-12-01,Matraville,14
+2022-12-01,Melbourne,16
+2022-12-01,Melton,16
+2022-12-01,Metchosin,21
+2022-12-01,Metz,8
+2022-12-01,Mill Valley,11
+2022-12-01,Milsons Point,15
+2022-12-01,Milton Keynes,8
+2022-12-01,Milwaukie,11
+2022-12-01,Morangis,4
+2022-12-01,Mühlheim,3
+2022-12-01,München,13
+2022-12-01,Münster,4
+2022-12-01,N. Vancouver,28
+2022-12-01,National City,14
+2022-12-01,Neunkirchen,9
+2022-12-01,Newcastle,13
+2022-12-01,Newcastle upon Tyne,8
+2022-12-01,Newport Beach,11
+2022-12-01,Newton,15
+2022-12-01,North Ryde,13
+2022-12-01,North Sydney,13
+2022-12-01,Novato,11
+2022-12-01,Oak Bay,18
+2022-12-01,Oakland,10
+2022-12-01,Offenbach,5
+2022-12-01,Olympia,13
+2022-12-01,Oregon City,10
+2022-12-01,Orleans,8
+2022-12-01,Orly,3
+2022-12-01,Oxford,15
+2022-12-01,Oxon,5
+2022-12-01,Paderborn,10
+2022-12-01,Palo Alto,12
+2022-12-01,Pantin,8
+2022-12-01,Paris,48
+2022-12-01,Paris La Defense,3
+2022-12-01,Perth,14
+2022-12-01,Peterborough,9
+2022-12-01,Poing,4
+2022-12-01,Port Hammond,22
+2022-12-01,Port Macquarie,18
+2022-12-01,Port Orchard,12
+2022-12-01,Portland,11
+2022-12-01,Puyallup,10
+2022-12-01,Reading,5
+2022-12-01,Redmond,12
+2022-12-01,Redwood City,11
+2022-12-01,Renton,10
+2022-12-01,Rhodes,14
+2022-12-01,Rockhampton,18
+2022-12-01,Roissy en Brie,5
+2022-12-01,Roncq,3
+2022-12-01,Roubaix,7
+2022-12-01,Royal Oak,21
+2022-12-01,Runcorn,8
+2022-12-01,Saarbrücken,3
+2022-12-01,Saarlouis,7
+2022-12-01,Saint Germain en Laye,6
+2022-12-01,Saint Ouen,7
+2022-12-01,Saint-Denis,8
+2022-12-01,Salem,10
+2022-12-01,Salzgitter,4
+2022-12-01,San Carlos,9
+2022-12-01,San Diego,11
+2022-12-01,San Francisco,5
+2022-12-01,San Gabriel,10
+2022-12-01,Santa Cruz,10
+2022-12-01,Santa Monica,10
+2022-12-01,Seaford,11
+2022-12-01,Seattle,12
+2022-12-01,Sedro Woolley,12
+2022-12-01,Sèvres,4
+2022-12-01,Shawnee,24
+2022-12-01,Silverwater,11
+2022-12-01,Solingen,7
+2022-12-01,Sooke,19
+2022-12-01,South Melbourne,13
+2022-12-01,Spokane,12
+2022-12-01,Spring Valley,10
+2022-12-01,Springwood,13
+2022-12-01,St. Leonards,11
+2022-12-01,Stoke-on-Trent,8
+2022-12-01,Stuttgart,7
+2022-12-01,Sulzbach Taunus,4
+2022-12-01,Sunbury,15
+2022-12-01,Suresnes,4
+2022-12-01,Sydney,16
+2022-12-01,Tacoma,11
+2022-12-01,Torrance,11
+2022-12-01,Townsville,19
+2022-12-01,Tremblay-en-France,8
+2022-12-01,Vancouver,19
+2022-12-01,Verrieres Le Buisson,5
+2022-12-01,Versailles,8
+2022-12-01,Victoria,22
+2022-12-01,Villeneuve-d'Ascq,8
+2022-12-01,W. Linn,10
+2022-12-01,W. York,5
+2022-12-01,Walla Walla,12
+2022-12-01,Warrington,13
+2022-12-01,Warrnambool,15
+2022-12-01,Watford,8
+2022-12-01,Werne,8
+2022-12-01,West Covina,12
+2022-12-01,West Sussex,4
+2022-12-01,Westminster,17
+2022-12-01,Wokingham,4
+2022-12-01,Wollongong,18
+2022-12-01,Woodburn,10
+2022-12-01,Woodland Hills,11
+2022-12-01,Woolston,4
+2022-12-01,Yakima,13
+2022-12-01,York,19

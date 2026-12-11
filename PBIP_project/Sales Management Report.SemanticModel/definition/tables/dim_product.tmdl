@@ -2,103 +2,94 @@
 table dim_product
 	lineageTag: 93ec00d8-ead8-4dbc-8356-de1569213a5b
 
-	/// Unique product key. Target of the product_key columns in both fact tables.
 	column product_key
 		dataType: int64
 		formatString: 0
-		lineageTag: 8f7cfca1-7fd3-40f2-9ab0-ae1f1f70c8ac
+		lineageTag: 20a6ff5e-aa90-4ec1-9862-7575bbde9233
 		summarizeBy: none
-		sourceColumn: ProductKey
+		sourceColumn: product_key
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Business product code from the source system.
 	column product_code
 		dataType: string
-		lineageTag: bb8094c4-c3cf-4bf3-b554-11d55e31c107
+		lineageTag: 9fe65d91-4093-43cf-8906-d844bace148a
 		summarizeBy: none
-		sourceColumn: Product Code
+		sourceColumn: product_code
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Product name incl. colour and size. Not unique: 504 names for 606 keys.
+	/// Product name incl. colour and size. Not unique: one name can have several product_key values (product versions). Rank and chart by name, not by key.
 	column product_name
 		dataType: string
-		lineageTag: 79bb107f-3533-4ff7-9e21-474eb815577d
+		lineageTag: 20033e42-e823-46d5-be07-0bbd0584f35e
 		summarizeBy: none
-		sourceColumn: Product Name
+		sourceColumn: product_name
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Product colour.
 	column product_color
 		dataType: string
-		lineageTag: f1d64447-41ed-4143-8aee-7269933305ed
+		lineageTag: 7bfa9bda-b193-4605-9bc2-2e04034f679a
 		summarizeBy: none
-		sourceColumn: Product Color
+		sourceColumn: product_color
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Product size.
 	column product_size
 		dataType: string
-		lineageTag: 846b4322-9d26-46f1-a0ae-37a9ca9744d1
+		lineageTag: bd07da37-3acb-466c-b34e-008f5d3e12f3
 		summarizeBy: none
-		sourceColumn: Product Size
+		sourceColumn: product_size
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Product line code: M, R, S or T.
 	column product_line
 		dataType: string
-		lineageTag: a1bd6dcc-ddbe-45ce-8d53-145f2192119b
+		lineageTag: 5e2cb107-e492-4f98-aca3-3de565e508da
 		summarizeBy: none
-		sourceColumn: Product Line
+		sourceColumn: product_line
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Product model name.
 	column product_model_name
 		dataType: string
-		lineageTag: b259d899-e0ac-4d7b-b23c-9f347011376b
+		lineageTag: c694cbe0-b97d-43dd-aad0-f148554013ca
 		summarizeBy: none
-		sourceColumn: Product Model Name
+		sourceColumn: product_model_name
 
 		annotation SummarizationSetBy = Automatic
 
-	/// English product description.
 	column product_description
 		dataType: string
-		lineageTag: a010f1b8-24cf-45d6-98c0-fdff066e8bf5
+		lineageTag: 2ef51ae3-c2a7-484a-88ae-c9e77fbce1bd
 		summarizeBy: none
-		sourceColumn: Product Description
+		sourceColumn: product_description
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Product subcategory. Blank for products without one.
 	column product_subcategory
 		dataType: string
-		lineageTag: 78afe432-2e55-439a-965c-9a7c56fa50fa
+		lineageTag: 9b822df8-d768-46cf-bfa1-4f92428b9ac8
 		summarizeBy: none
-		sourceColumn: Subcatergory
+		sourceColumn: product_subcategory
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Product category: Accessories, Bikes, Clothing or Components. Blank for products without one.
 	column product_category
 		dataType: string
-		lineageTag: 39c18514-3554-4111-9994-2fa50ddd9862
+		lineageTag: 4912fea1-8df8-447c-bb20-424b73675ede
 		summarizeBy: none
-		sourceColumn: Product Category
+		sourceColumn: product_category
 
 		annotation SummarizationSetBy = Automatic
 
-	/// Product status: Current or Outdate (the source query truncates 'Outdated').
+	/// Product status: Current, or Outdated where the source status is empty.
 	column product_status
 		dataType: string
-		lineageTag: ed1682d7-fd7b-45e0-9344-b907caab30f7
+		lineageTag: da100be8-f5ef-459c-b57c-c3db4159e83f
 		summarizeBy: none
-		sourceColumn: Product Status
+		sourceColumn: product_status
 
 		annotation SummarizationSetBy = Automatic
 
@@ -106,10 +97,9 @@ table dim_product
 		mode: import
 		source =
 				let
-				    Source = Sql.Database("WIKTOR\SQLEXPRESS", "AdventureWorksDW2019", [Query="SELECT #(lf)#(tab)prod.ProductKey, #(lf)#(tab)prod.ProductAlternateKey AS [Product Code], #(lf)#(tab)prod.EnglishProductName AS [Product Name],#(lf)#(tab)prod.Color AS [Product Color], #(lf)#(tab)prod.Size AS [Product Size], #(lf)#(tab)prod.ProductLine AS [Product Line],#(lf)#(tab)prod.ModelName AS [Product Model Name], #(lf)#(tab)prod.EnglishDescription AS [Product Description],#(lf)#(tab)sub.EnglishProductSubcategoryName AS [Sub Catergory],#(lf)#(tab)cat.EnglishProductCategoryName AS  [Product Category],#(lf)#(tab)ISNULL (prod.Status, 'Outdated') AS [Product Status]#(lf)FROM #(lf)#(tab)DimProduct AS prod#(lf)LEFT JOIN #(lf)#(tab)DimProductSubcategory AS sub ON prod.ProductSubcategoryKey = sub.ProductSubcategoryKey#(lf)LEFT JOIN #(lf)#(tab)DimProductCategory AS cat ON sub.ProductCategoryKey = cat.ProductCategoryKey#(lf)ORDER BY #(lf)#(tab)prod.ProductKey"]),
-				    #"Renamed Columns" = Table.RenameColumns(Source,{{"Sub Catergory", "Subcatergory"}})
+				    Source = Sql.Database("localhost\SQLEXPRESS", "AdventureWorksDW2019", [Query = "SELECT #(lf)#(tab)prod.ProductKey AS product_key, #(lf)#(tab)prod.ProductAlternateKey AS product_code, #(lf)#(tab)prod.EnglishProductName AS product_name,#(lf)#(tab)prod.Color AS product_color, #(lf)#(tab)prod.Size AS product_size, #(lf)#(tab)prod.ProductLine AS product_line,#(lf)#(tab)prod.ModelName AS product_model_name, #(lf)#(tab)prod.EnglishDescription AS product_description,#(lf)#(tab)sub.EnglishProductSubcategoryName AS product_subcategory,#(lf)#(tab)cat.EnglishProductCategoryName AS  product_category,#(lf)#(tab)COALESCE(prod.Status, 'Outdated') AS product_status#(lf)FROM #(lf)#(tab)[dbo].[DimProduct] AS prod#(lf)LEFT JOIN #(lf)#(tab)[dbo].[DimProductSubcategory] AS sub ON prod.ProductSubcategoryKey = sub.ProductSubcategoryKey#(lf)LEFT JOIN #(lf)#(tab)[dbo].[DimProductCategory] AS cat ON sub.ProductCategoryKey = cat.ProductCategoryKey", CreateNavigationProperties = false])
 				in
-				    #"Renamed Columns"
+				    Source
 
 	annotation PBI_NavigationStepName = Navigation
 

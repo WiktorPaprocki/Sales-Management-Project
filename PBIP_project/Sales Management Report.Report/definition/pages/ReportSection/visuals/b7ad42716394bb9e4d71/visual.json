@@ -53,7 +53,7 @@
               },
               "queryRef": "dim_calendar.year_hierarchy.quarter",
               "nativeQueryRef": "year_hierarchy quarter",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -99,6 +99,67 @@
         }
       }
     },
+    "expansionStates": [
+      {
+        "roles": [
+          "Values"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "dim_calendar.year_hierarchy.year"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_calendar"
+                    }
+                  },
+                  "Property": "year"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dim_calendar.year_hierarchy.quarter"
+            ],
+            "isCollapsed": true,
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "dim_calendar.year_hierarchy.month_name"
+            ],
+            "isCollapsed": true
+          },
+          {
+            "queryRefs": [
+              "dim_calendar.year_hierarchy.day"
+            ],
+            "isCollapsed": true
+          }
+        ],
+        "root": {
+          "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "2022L"
+                  }
+                }
+              ],
+              "isToggled": true
+            }
+          ]
+        }
+      }
+    ],
     "objects": {
       "data": [
         {
@@ -411,82 +472,6 @@
           ]
         },
         "howCreated": "Exclude"
-      },
-      {
-        "name": "a922b7e286383099c5a0",
-        "field": {
-          "HierarchyLevel": {
-            "Expression": {
-              "Hierarchy": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "dim_calendar"
-                  }
-                },
-                "Hierarchy": "year_hierarchy"
-              }
-            },
-            "Level": "year"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "2479a5142a7bcef44241",
-        "field": {
-          "HierarchyLevel": {
-            "Expression": {
-              "Hierarchy": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "dim_calendar"
-                  }
-                },
-                "Hierarchy": "year_hierarchy"
-              }
-            },
-            "Level": "quarter"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "12a94891c5408ef9606e",
-        "field": {
-          "HierarchyLevel": {
-            "Expression": {
-              "Hierarchy": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "dim_calendar"
-                  }
-                },
-                "Hierarchy": "year_hierarchy"
-              }
-            },
-            "Level": "month_name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "93804745eb6682a17604",
-        "field": {
-          "HierarchyLevel": {
-            "Expression": {
-              "Hierarchy": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "dim_calendar"
-                  }
-                },
-                "Hierarchy": "year_hierarchy"
-              }
-            },
-            "Level": "day"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

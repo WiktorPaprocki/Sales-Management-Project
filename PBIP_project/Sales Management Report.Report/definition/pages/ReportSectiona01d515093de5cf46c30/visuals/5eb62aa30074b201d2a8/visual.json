@@ -4,10 +4,10 @@
   "position": {
     "x": 1536.6666666666667,
     "y": 5,
-    "z": 14000,
+    "z": 10000,
     "height": 48.333333333333336,
     "width": 370,
-    "tabOrder": 14000
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -23,11 +23,11 @@
                       "Entity": "param_metric"
                     }
                   },
-                  "Property": "parameter"
+                  "Property": "Label"
                 }
               },
-              "queryRef": "param_metric.parameter",
-              "nativeQueryRef": "parameter"
+              "queryRef": "param_metric.Label",
+              "nativeQueryRef": "Label"
             }
           ]
         }
@@ -64,7 +64,7 @@
                                   "Source": "p"
                                 }
                               },
-                              "Property": "parameter_fields"
+                              "Property": "Label"
                             }
                           }
                         ],
@@ -72,60 +72,10 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''_measures''[Number of Orders]'"
+                                "Value": "'by Number of Orders'"
                               }
                             }
                           ]
-                        ]
-                      }
-                    },
-                    "Annotations": {
-                      "filterExpressionMetadata": {
-                        "expressions": [
-                          {
-                            "Column": {
-                              "Expression": {
-                                "SourceRef": {
-                                  "Entity": "param_metric"
-                                }
-                              },
-                              "Property": "parameter"
-                            }
-                          }
-                        ],
-                        "decomposedIdentities": {
-                          "values": [
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'''_measures''[Number of Orders]'"
-                                    }
-                                  }
-                                ]
-                              }
-                            ]
-                          ],
-                          "columns": [
-                            {
-                              "value": {
-                                "Column": {
-                                  "Expression": {
-                                    "SourceRef": {
-                                      "Entity": "param_metric"
-                                    }
-                                  },
-                                  "Property": "parameter_fields"
-                                }
-                              }
-                            }
-                          ]
-                        },
-                        "valueMap": [
-                          {
-                            "0": "by Number of Orders"
-                          }
                         ]
                       }
                     }
@@ -567,7 +517,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "7b79cff1de003f7ecff6",
+        "name": "95cd90c8890b984cc9c4",
         "field": {
           "Column": {
             "Expression": {
@@ -575,7 +525,7 @@
                 "Entity": "param_metric"
               }
             },
-            "Property": "parameter"
+            "Property": "Label"
           }
         },
         "type": "Categorical"

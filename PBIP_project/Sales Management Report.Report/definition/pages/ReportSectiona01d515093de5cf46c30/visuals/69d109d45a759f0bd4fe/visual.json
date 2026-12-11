@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "69d109d45a759f0bd4fe",
   "position": {
-    "x": 265,
-    "y": 213.33333333333334,
+    "x": 265.07752460563569,
+    "y": 231.94283402993125,
     "z": 2000,
-    "height": 855,
-    "width": 861.66666666666674,
+    "height": 835.89787588708987,
+    "width": 810.29379680586374,
     "tabOrder": 2000
   },
   "visual": {
@@ -46,8 +46,8 @@
                 }
               },
               "queryRef": "_measures.Number of Orders",
-              "nativeQueryRef": "by Number of Orders",
-              "displayName": "by Number of Orders"
+              "nativeQueryRef": "Number of Orders",
+              "displayName": "Number of Orders"
             }
           ],
           "fieldParameters": [
@@ -500,7 +500,8 @@
         "howCreated": "User"
       },
       {
-        "name": "155a145877f5d75a9e4d",
+        "name": "230a496a71ad3a3165f2",
+        "ordinal": 3,
         "field": {
           "Column": {
             "Expression": {
@@ -512,6 +513,148 @@
           }
         },
         "type": "Categorical"
+      },
+      {
+        "name": "5bdd1c1758ca3ee8db21",
+        "ordinal": 4,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_measures"
+              }
+            },
+            "Property": "Total Sales Value"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "37a0f66edb429ea0683e",
+        "ordinal": 5,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "param_metric"
+              }
+            },
+            "Property": "parameter"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "p",
+              "Entity": "param_metric",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "p"
+                          }
+                        },
+                        "Property": "parameter_fields"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'''_measures''[Number of Orders]'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'''_measures''[Total Sales Value]'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              },
+              "Annotations": {
+                "filterExpressionMetadata": {
+                  "expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "param_metric"
+                          }
+                        },
+                        "Property": "parameter"
+                      }
+                    }
+                  ],
+                  "decomposedIdentities": {
+                    "values": [
+                      [
+                        {
+                          "0": [
+                            {
+                              "Literal": {
+                                "Value": "'''_measures''[Number of Orders]'"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "0": [
+                            {
+                              "Literal": {
+                                "Value": "'''_measures''[Total Sales Value]'"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    ],
+                    "columns": [
+                      {
+                        "value": {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "param_metric"
+                              }
+                            },
+                            "Property": "parameter_fields"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "valueMap": [
+                    {
+                      "0": "Number of Orders"
+                    },
+                    {
+                      "0": "Sales Value"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
       }
     ],
     "filterSortOrder": "Custom"

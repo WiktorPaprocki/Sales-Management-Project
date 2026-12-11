@@ -1,4 +1,4 @@
-/// Unique list of customer cities (VALUES of dim_customer[customer_city]). Use it for city slicers: it filters both sales and budget.
+/// Unique list of customer cities (VALUES of dim_customer[customer_city]). Use it for city slicers: it filters sales, sales budget and orders budget.
 table dim_customer_city
 	lineageTag: 683a31a7-4d50-4736-bb56-2b9a21b8a287
 

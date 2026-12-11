@@ -2,26 +2,22 @@
 table _measures
 	lineageTag: b4004f13-c73a-4677-a1a7-0df7e11cc8dc
 
-	/// Total budget: SUM of fact_budget[budget_amount]. Budget exists for 2022 only, at month x city x product grain.
-	measure 'Total Budget' = SUM(fact_budget[budget_amount])
+	/// Total budget: SUM of fact_budget[budget_amount]. Budget exists for 2021 and 2022 only, at month x city x product grain.
+	measure 'Sales Budget' = SUM(fact_budget[budget_amount])
 		formatString: #,0.00
-		displayFolder: Sales
+		displayFolder: Sales Value
 		lineageTag: a014e6ee-00d2-4de2-98bf-1d2346af47da
 
 	/// Total sales value: SUM of fact_internet_sales[sales_amount]. Base measure for KPIs, rankings and budget comparison.
 	measure 'Total Sales Value' = SUM(fact_internet_sales[sales_amount])
 		formatString: #,0.00
-		displayFolder: Sales
+		displayFolder: Sales Value
 		lineageTag: c98c2e45-eb35-43b2-8315-2549453a8c83
 
-	/// Absolute variance: Total Sales Value minus Total Budget. Blank when the selected period has no budget.
-	measure 'Sales vs Budget Variance' =
-			IF (
-			    NOT ISBLANK ( [Total Budget] ),
-			    [Total Sales Value] - [Total Budget]
-			)
+	/// Absolute variance: sales minus budget, counting sales only in months that have a budget (2021-2022). Blank when the selected period has no budget.
+	measure 'Sales vs Budget Variance' = IF(NOT ISBLANK([Sales Budget]), [Sales in Budget Period] - [Sales Budget])
 		formatString: #,0.00
-		displayFolder: Sales
+		displayFolder: Sales Value
 		lineageTag: 003286d6-be00-4ab6-8cf4-49b592f13e39
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
@@ -29,7 +25,7 @@ table _measures
 	/// Number of unique orders: distinct count of fact_internet_sales[sales_order_number]. One order can have several lines.
 	measure 'Number of Orders' = DISTINCTCOUNT(fact_internet_sales[sales_order_number])
 		formatString: #,0
-		displayFolder: Sales
+		displayFolder: Orders
 		lineageTag: fec47e7c-1d63-4c02-a3cf-4ac254d32a18
 
 	/// Number of customers with at least one order in the current filter context: distinct count of fact_internet_sales[customer_key].
@@ -47,13 +43,6 @@ table _measures
 			)
 		displayFolder: Titles
 		lineageTag: 41f9c9d2-160c-42c7-a490-cf185b5e096f
-
-	/// Alias of Selected Metric Value, used for conditional colour gradients.
-	measure 'Gradient Value' = [Selected Metric Value]
-		displayFolder: Other
-		lineageTag: d1fdd3a3-7c6c-4c7e-9952-def5843f6169
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	/// Dynamic title of the Top 10 products chart; follows the metric selector.
 	measure 'Top 10 Products Title' =
@@ -78,10 +67,10 @@ table _measures
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	/// Rank of a product (dim_product row) by Top N Value within the current selection, descending. Use as a visual filter 'less than or equal to 10' for a Top 10 chart.
+	/// Rank of a product name by Top N Value within the current selection, descending. Ranks names (not keys), because one product name can have several product_key values. Use with dim_product[product_name] on the axis and a visual filter 'less than or equal to 10' for a Top 10 chart.
 	measure 'Product Rank' =
 			RANKX (
-			    ALLSELECTED ( dim_product ),
+			    ALLSELECTED ( dim_product[product_name] ),
 			    [Top N Value],
 			    ,
 			    DESC,
@@ -137,7 +126,7 @@ table _measures
 			IF (
 			    [Selected Metric Order] = 1,
 			    "Total Sales Value",
-			    "Total Number of Orders"
+			    "Orders (a category can repeat)"
 			)
 		displayFolder: Titles
 		lineageTag: f4677e03-de30-45cb-a035-312976d5b59a
@@ -149,27 +138,154 @@ table _measures
 		displayFolder: Other
 		lineageTag: 8da65cc7-c48d-42ca-a184-67ece0647694
 
-	/// Budget attainment: Total Sales Value / Total Budget. 100% means the budget is met exactly.
-	measure 'Budget Attainment %' = DIVIDE ( [Total Sales Value], [Total Budget] )
+	/// Budget attainment: sales / Total Budget, counting sales only in months that have a budget (2021-2022). 100% means the budget is met exactly.
+	measure 'Budget Attainment %' = DIVIDE([Sales in Budget Period], [Sales Budget])
 		formatString: 0.0%
-		displayFolder: Sales
+		displayFolder: Sales Value
 		lineageTag: 9f711471-edcd-4f7a-9db0-76bd5134e724
 
 	/// Relative variance: (Total Sales Value - Total Budget) / Total Budget. Positive means sales above budget.
-	measure 'Sales vs Budget Variance %' = DIVIDE ( [Sales vs Budget Variance], [Total Budget] )
+	measure 'Sales vs Budget Variance %' = DIVIDE ( [Sales vs Budget Variance], [Sales Budget] )
 		formatString: +0.0%;-0.0%;0.0%
-		displayFolder: Sales
+		displayFolder: Sales Value
 		lineageTag: d1c24720-df94-43a2-a847-0d0ad6d7bf1f
 
-	/// Month-over-month change in Number of Orders: (orders - orders in the previous month) / orders in the previous month. Blank when there is no previous month in the data (January 2022).
-	measure 'Number of Orders vs Previous Month' =
-			VAR PreviousMonthOrders =
-			    CALCULATE ( [Number of Orders], DATEADD ( dim_calendar[date], -1, MONTH ) )
-			RETURN
-			    IF ( NOT ISBLANK ( PreviousMonthOrders ), DIVIDE ( [Number of Orders] - PreviousMonthOrders, PreviousMonthOrders ) )
+	/// Month-over-month change in Number of Orders: (orders - orders in the previous month) / orders in the previous month. Blank when there is no previous month in the data (January 2021).
+	measure 'Number of Orders vs Previous Month' = vs_previous_month([Number of Orders])
 		formatString: +0.0%;-0.0%;0.0%
-		displayFolder: Sales
+		displayFolder: Time Intelligence
 		lineageTag: cc598d93-5fff-43a2-b5e5-2b9d94a3193d
+
+	/// Total Sales Value for the same period one year earlier. Blank when the previous period is not fully covered by the data (e.g. 2021, the first year).
+	measure 'Sales Previous Year' = previous_year([Total Sales Value])
+		formatString: #,0.00
+		displayFolder: Time Intelligence
+		lineageTag: 39f8574a-7e3c-4be6-97f7-df101c480df6
+
+	/// Year-over-year change of Total Sales Value in percent: (sales - sales PY) / sales PY. Blank when there is no previous-year value.
+	measure 'Sales vs Previous Year' = vs_previous_year([Total Sales Value])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: 0aba1a63-3d70-4c73-b17e-6ed395f56bc6
+
+	/// Number of Orders for the same period one year earlier. Blank when the previous period is not fully covered by the data.
+	measure 'Number of Orders Previous Year' = previous_year([Number of Orders])
+		formatString: #,0
+		displayFolder: Time Intelligence
+		lineageTag: e43d79ab-0c04-407f-abea-f1f79e84df2f
+
+	/// Year-over-year change of Number of Orders in percent. Blank when there is no previous-year value.
+	measure 'Number of Orders vs Previous Year' = vs_previous_year([Number of Orders])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: 5de90cdc-ebf3-4a03-8b4d-9c79b7c828a9
+
+	/// Month-over-month change of Total Sales Value in percent. Use with a month axis; blank for the first month in the data.
+	measure 'Sales vs Previous Month' = vs_previous_month([Total Sales Value])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: 22de7bd4-f86f-4072-955f-a1b019f236d6
+
+	/// Cumulative sales from 1 January of the year to the end of the current period. On a month axis it gives a running total within the year.
+	measure 'Sales YTD' = TOTALYTD([Total Sales Value], dim_calendar[date])
+		formatString: #,0.00
+		displayFolder: Time Intelligence
+		lineageTag: b355c3b5-7507-43b6-b42d-cd323ae23910
+
+	/// Year-to-date growth in percent versus the same year-to-date period one year earlier.
+	measure 'Sales YTD vs Previous Year' = vs_previous_year([Sales YTD])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: 31c4b6cb-97a7-4679-849a-1ebceb100553
+
+	/// Hidden helper. Total Sales Value counted only for months that have a budget, so sales and budget cover the same period when the selection spans periods without budget (budget exists for 2021-2022 only).
+	measure 'Sales in Budget Period' = SUMX(VALUES(dim_calendar[year_month_sort]), IF(NOT ISBLANK([Sales Budget]), [Total Sales Value]))
+		formatString: #,0.00
+		isHidden
+		displayFolder: Sales Value
+		lineageTag: cd4372ca-d2f2-442e-a711-5a1c25e67a6c
+
+	/// Dynamic title of the line chart by month; follows the group of the selected param_metric option (by Number of Orders or by Sales Value).
+	measure 'Line Chart Title' =
+			IF(
+			    SELECTEDVALUE(param_metric[Label]) = "by Number of Orders",
+			    "Number of Orders by Month",
+			    "Number of Sales by Month"
+			)
+		displayFolder: Titles
+		lineageTag: 9095fe7e-0648-41ef-b1d2-17e8a50a1a6c
+
+	/// Orders budget: SUM of fact_budget_orders[budget_orders], at month x customer city grain, for 2021 and 2022 only. Blank when any product or category filter is active, because the budget has no product breakdown and an order can contain several products.
+	measure 'Orders Budget' = IF(NOT ISFILTERED(dim_product), SUM(fact_budget_orders[budget_orders]))
+		formatString: #,0
+		displayFolder: Orders
+		lineageTag: bd77a26d-b31c-4dad-99a3-f0cc7078d621
+
+	/// Hidden helper. Number of Orders counted only for months that have an orders budget, so orders and budget cover the same period when the selection spans periods without budget (budget exists for 2021-2022 only). Summing monthly values is correct because each order has a single order date.
+	measure 'Orders in Budget Period' = SUMX(VALUES(dim_calendar[year_month_sort]), IF(NOT ISBLANK([Orders Budget]), [Number of Orders]))
+		formatString: #,0
+		isHidden
+		displayFolder: Orders
+		lineageTag: 6f62184b-cacc-427a-a8ed-eba287e9ba8e
+
+	/// Absolute variance: number of orders minus orders budget, counting orders only in months that have a budget (2021-2022). Blank when the selected period has no budget or a product/category filter is active.
+	measure 'Orders vs Budget Variance' = IF(NOT ISBLANK([Orders Budget]), [Orders in Budget Period] - [Orders Budget])
+		formatString: +#,0;-#,0;0
+		displayFolder: Orders
+		lineageTag: 27064d24-670f-4a2f-8906-e3d460ef80c5
+
+	/// Relative variance: (Number of Orders - Orders Budget) / Orders Budget. Positive means orders above budget. Blank when the selected period has no budget or a product/category filter is active.
+	measure 'Orders vs Budget Variance %' = DIVIDE([Orders vs Budget Variance], [Orders Budget])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Orders
+		lineageTag: d7a26b03-cf3d-4d25-b439-1e2a72f6329e
+
+	/// Year-over-year change of Orders Budget in percent: (budget - budget PY) / budget PY. Blank for 2021 (no previous year) and when a product or category filter is active.
+	measure 'Orders Budget vs Previous Year' = vs_previous_year([Orders Budget])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: 92bc8ad1-d004-40a0-a0e1-daacc326c3cd
+
+	/// Change of Orders vs Budget Variance % versus the same period one year earlier, in percentage points: variance % - variance % PY. Positive means orders performed better against budget than a year ago. Blank for 2021 and when a product or category filter is active.
+	measure 'Orders vs Budget Variance vs Previous Year' = difference_vs_previous_year([Orders vs Budget Variance %])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: 070e64ad-4df2-4363-af3c-eb67d9fb721d
+
+	/// Year-over-year change of Sales Budget in percent: (budget - budget PY) / budget PY. Blank for 2021 (no previous year).
+	measure 'Sales Budget vs Previous Year' = vs_previous_year([Sales Budget])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: c24a9ffe-3ede-49b5-99d8-5f50a24d7c2a
+
+	/// Change of Sales vs Budget Variance % versus the same period one year earlier, in percentage points: variance % - variance % PY. Positive means sales performed better against budget than a year ago. Blank for 2021.
+	measure 'Sales vs Budget Variance vs Previous Year' = difference_vs_previous_year([Sales vs Budget Variance %])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: a26d7c22-305c-461f-8ec3-ca44a1f69627
+
+	/// Year-over-year change of Number of Customers in percent. Blank when there is no previous-year value (2021).
+	measure 'Number of Customers vs Previous Year' = vs_previous_year([Number of Customers])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: 9acbdad0-1ffd-489d-88b6-d525a277f93c
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Average number of orders per customer: Number of Orders / Number of Customers. Returns 0 when there are no customers in the selection.
+	measure 'Average Number of Orders per Customer' = DIVIDE([Number of Orders], [Number of Customers], 0)
+		displayFolder: Customers
+		lineageTag: 39b152f4-8478-4da8-a49e-b9598624c557
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Year-over-year change of Average Number of Orders per Customer in percent. Blank when there is no previous-year value (2021).
+	measure 'Average Orders per Customer vs Previous Year' = vs_previous_year([Average Number of Orders per Customer])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+		lineageTag: 6db6ebc8-9acc-46c9-81cc-1649ce503cf3
+
+		annotation PBI_FormatHint = {"isCustom":true}
 
 	partition _Measures = m
 		mode: import
