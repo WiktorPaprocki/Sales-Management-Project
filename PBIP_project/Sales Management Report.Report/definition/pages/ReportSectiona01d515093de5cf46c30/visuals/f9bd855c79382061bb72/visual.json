@@ -4,10 +4,10 @@
   "position": {
     "x": 6.3636363636363633,
     "y": 478.18181818181813,
-    "z": 14001,
+    "z": 11000,
     "height": 92.72727272727272,
     "width": 249.99999999999997,
-    "tabOrder": 14001
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "slicer",
@@ -200,23 +200,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "8e2b6b75e0cd8c7b26c8",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_customer_city"
-              }
-            },
-            "Property": "customer_city"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

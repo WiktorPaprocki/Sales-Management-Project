@@ -36,12 +36,30 @@ table param_metric
 
 		annotation SummarizationSetBy = User
 
+	column Label =
+			
+			IF(
+			    CONTAINSSTRING(param_metric[parameter], "Number"),
+			    "by Number of Orders",
+			    "by Sales Value"
+			)
+		lineageTag: 84b35d3a-7ac7-4a68-98a9-b7e977a53a3d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Parameter = calculated
 		mode: import
 		source =
 				{
-				    ("by Number of Orders", NAMEOF('_measures'[Number of Orders]), 0),
-				    ("by Sales Value", NAMEOF('_measures'[Total Sales Value]), 1)
+				    ("Number of Orders", NAMEOF('_measures'[Number of Orders]), 0),
+				    ("Sales Value", NAMEOF('_measures'[Total Sales Value]), 1),
+				    ("Number of Orders Previous Year", NAMEOF('_measures'[Number of Orders Previous Year]), 2),
+				    ("Sales Value Previous Year", NAMEOF('_measures'[Sales Previous Year]), 3),
+				    ("Sales Value Budget", NAMEOF('_measures'[Sales Budget]), 4),
+				    ("Number of Orders Budget", NAMEOF('_measures'[Orders Budget]), 5),
+				    ("Number of Orders vs Budget", NAMEOF('_measures'[Orders vs Budget Variance]), 6),
+				    ("Sales Value vs Budget", NAMEOF('_measures'[Sales vs Budget Variance]), 7)
 				}
 
 	annotation PBI_Id = a1373ea8b50c495ababc2b18e91bf1fa

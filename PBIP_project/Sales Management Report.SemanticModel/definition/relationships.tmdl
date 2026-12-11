@@ -1,43 +1,51 @@
-relationship 05934867-d660-4758-8b06-97c97cc891db
-	joinOnDateBehavior: datePartOnly
-	fromColumn: dim_customer.date_first_purchase
-	toColumn: LocalDateTable_cc21b63b-562a-402b-9d7f-5b7bb3291157.Date
-
-relationship b329f63c-f8cd-4e06-b4a0-11f0172a7e64
-	joinOnDateBehavior: datePartOnly
-	fromColumn: fact_internet_sales.due_date
-	toColumn: LocalDateTable_08954fda-66cb-4d04-a49c-1be8c31b4ba7.Date
-
-relationship 1224edbc-a1ea-4167-91e3-951603adc92a
-	joinOnDateBehavior: datePartOnly
-	fromColumn: fact_internet_sales.ship_date
-	toColumn: LocalDateTable_7c7e39c2-901f-40da-95e6-ce3844c6929b.Date
-
-relationship 6c033c0f-178d-cd61-50ba-660b6e2b6678
-	fromColumn: fact_internet_sales.customer_key
-	toColumn: dim_customer.customer_key
-
-relationship b70cf0d1-dace-c27d-76eb-d89b80d060d0
-	fromColumn: fact_internet_sales.product_key
-	toColumn: dim_product.product_key
-
-relationship 08d658b6-9a0d-9b3e-1513-2cceaefbc9d3
-	fromColumn: fact_internet_sales.order_date
-	toColumn: dim_calendar.date
-
-relationship AutoDetected_40ec2fcc-c833-48b2-a9bd-75384d89a4d3
-	fromColumn: fact_budget.product_key
-	toColumn: dim_product.product_key
-
 relationship 5316f128-85f7-5845-b219-45b8318ecb54
 	fromColumn: fact_budget.budget_date
 	toColumn: dim_calendar.date
 
-relationship 6d2d903a-cfd5-31da-c10e-7529c04d60ab
+relationship ebd19d5b-3342-4afe-b07f-f0e7c4364518
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_customer.date_first_purchase
+	toColumn: LocalDateTable_eace19d4-05b8-41b7-9ecd-383973bcfd41.Date
+
+relationship e36097c4-d078-46e3-877d-a34cda8f3c13
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_internet_sales.due_date
+	toColumn: LocalDateTable_701cdd52-6d0d-478f-ab8c-53e3ed84954e.Date
+
+relationship c74a5ddd-9745-4d53-b701-2c36871bc149
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_internet_sales.ship_date
+	toColumn: LocalDateTable_44565441-b48b-477f-89fa-82ba5b5788c8.Date
+
+relationship AutoDetected_e8386da4-8d0c-4973-b596-e956c493efbb
+	fromColumn: fact_internet_sales.customer_key
+	toColumn: dim_customer.customer_key
+
+relationship AutoDetected_3e9a093d-4a34-48a4-8791-b6c1112131b0
+	fromColumn: fact_internet_sales.product_key
+	toColumn: dim_product.product_key
+
+relationship AutoDetected_224cdd49-bca0-44fc-b028-ab7fc9d40895
+	fromColumn: fact_budget.product_key
+	toColumn: dim_product.product_key
+
+relationship 5ae2f8de-60f2-e9ff-fe46-f65f80fd174a
+	fromColumn: fact_internet_sales.order_date
+	toColumn: dim_calendar.date
+
+relationship b8c9c6ba-5187-7279-fcb5-d2ef72a4265e
 	fromColumn: dim_customer.customer_city
 	toColumn: dim_customer_city.customer_city
 
-relationship 49cba69b-bc85-09cd-2205-d914f6af1293
+relationship 3b9797ba-2578-ed18-e593-159156925ad0
 	fromColumn: fact_budget.customer_city
+	toColumn: dim_customer_city.customer_city
+
+relationship 96ff885a-5236-2a4d-a415-79b597aefcd2
+	fromColumn: fact_budget_orders.budget_date
+	toColumn: dim_calendar.date
+
+relationship de15e5d2-da79-0fc7-1e80-4d7dc6955aa1
+	fromColumn: fact_budget_orders.customer_city
 	toColumn: dim_customer_city.customer_city
 

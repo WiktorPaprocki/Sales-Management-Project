@@ -1,0 +1,52 @@
+/// Value of any scalar expression (e.g. a measure) for the same period one year earlier, via SAMEPERIODLASTYEAR on dim_calendar[date]. Returns blank when the previous period is not fully inside the calendar, so a missing year is never compared with a partial one.
+function previous_year =
+		(expression : Scalar Expr) =>
+				IF(
+					EDATE(MIN(dim_calendar[date]), -12) >= CALCULATE(
+						MIN(dim_calendar[date]),
+						REMOVEFILTERS(dim_calendar)
+					),
+					CALCULATE(
+						expression,
+						SAMEPERIODLASTYEAR(dim_calendar[date])
+					)
+				)
+	lineageTag: 5394c34b-c0fc-4f67-9fe5-95468a2c4162
+
+/// Percentage change of any scalar expression versus the same period one year earlier: (current - previous year) / previous year. Blank when there is no previous-year value.
+function vs_previous_year =
+		(expression : Scalar Expr) =>
+				VAR prior_value = previous_year(expression)
+				RETURN
+					IF(
+						NOT ISBLANK(prior_value),
+						DIVIDE(expression - prior_value, prior_value)
+					)
+	lineageTag: a5af6bdb-4a16-4210-b57d-381b06f15aa2
+
+/// Percentage change of any scalar expression versus the previous month: (current - previous month) / previous month. Blank when there is no previous month in the calendar.
+function vs_previous_month =
+		(expression : Scalar Expr) =>
+				VAR prior_value = CALCULATE(
+					expression,
+					DATEADD(dim_calendar[date], -1, MONTH)
+				)
+				RETURN
+					IF(
+						NOT ISBLANK(prior_value),
+						DIVIDE(expression - prior_value, prior_value)
+					)
+	lineageTag: 686eccbf-934b-4df9-b3bd-a0a6d18cb2d8
+
+/// Absolute difference of any scalar expression versus the same period one year earlier: current - previous year. Meant for ratios (e.g. variance %), where the result is in percentage points. Blank when either value is blank.
+function difference_vs_previous_year =
+		(expression : Scalar Expr) =>
+		    VAR prior_value = previous_year(expression)
+		    VAR current_value = expression
+		    RETURN
+		        IF(
+		            NOT ISBLANK(prior_value) && NOT ISBLANK(current_value),
+		            current_value - prior_value
+		        )
+	lineageTag: 760c05e8-508a-4d83-9eb6-df4384436b01
+

@@ -68,8 +68,13 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "303640-2008490618015930921.png",
-          "path": "303640-2008490618015930921.png",
+          "name": "303640-2005026731951752681.png",
+          "path": "303640-2005026731951752681.png",
+          "type": "Image"
+        },
+        {
+          "name": "303640-2006769075814783522.png",
+          "path": "303640-2006769075814783522.png",
           "type": "Image"
         },
         {
@@ -78,8 +83,13 @@
           "type": "CustomTheme"
         },
         {
-          "name": "line-style-icon-sales-budget-28630913476130595.webp",
-          "path": "line-style-icon-sales-budget-28630913476130595.webp",
+          "name": "line-style-icon-sales-budget-207011359383643856.webp",
+          "path": "line-style-icon-sales-budget-207011359383643856.webp",
+          "type": "Image"
+        },
+        {
+          "name": "line-style-icon-sales-budget-22898595762642364.webp",
+          "path": "line-style-icon-sales-budget-22898595762642364.webp",
           "type": "Image"
         },
         {
@@ -93,13 +103,13 @@
           "type": "Image"
         },
         {
-          "name": "pngtree-budget-line-icon-png-i4638040329681712.png",
-          "path": "pngtree-budget-line-icon-png-i4638040329681712.png",
+          "name": "pngtree-budget-line-icon-png-i30879437348168515.png",
+          "path": "pngtree-budget-line-icon-png-i30879437348168515.png",
           "type": "Image"
         },
         {
-          "name": "purchase-order-completed-shopp7024421925223722.png",
-          "path": "purchase-order-completed-shopp7024421925223722.png",
+          "name": "pngtree-budget-line-icon-png-i47912058091722065.png",
+          "path": "pngtree-budget-line-icon-png-i47912058091722065.png",
           "type": "Image"
         }
       ]

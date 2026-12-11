@@ -1,4 +1,4 @@
-/// Date dimension, one row per day, generated from the first to the last order month. Marked as the date table; filters fact_internet_sales (order_date) and fact_budget (budget_date).
+/// Date dimension, one row per day, generated from the first to the last order month. Marked as the date table; filters fact_internet_sales (order_date), fact_budget (budget_date) and fact_budget_orders (budget_date).
 table dim_calendar
 	lineageTag: 24443d9d-60c8-41c5-b5c9-df11d3f0da07
 	dataCategory: Time

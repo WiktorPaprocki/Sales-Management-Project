@@ -46,8 +46,8 @@
                 }
               },
               "queryRef": "_measures.Number of Orders",
-              "nativeQueryRef": "by Number of Orders",
-              "displayName": "by Number of Orders"
+              "nativeQueryRef": "Number of Orders",
+              "displayName": "Number of Orders"
             }
           ],
           "fieldParameters": [
@@ -524,7 +524,132 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "1c44630c7c49544d619b",
+        "name": "a93a60901b9f163675b0",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "param_metric"
+              }
+            },
+            "Property": "parameter"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "p",
+              "Entity": "param_metric",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "p"
+                          }
+                        },
+                        "Property": "parameter_fields"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'''_measures''[Number of Orders]'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'''_measures''[Total Sales Value]'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              },
+              "Annotations": {
+                "filterExpressionMetadata": {
+                  "expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "param_metric"
+                          }
+                        },
+                        "Property": "parameter"
+                      }
+                    }
+                  ],
+                  "decomposedIdentities": {
+                    "values": [
+                      [
+                        {
+                          "0": [
+                            {
+                              "Literal": {
+                                "Value": "'''_measures''[Number of Orders]'"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "0": [
+                            {
+                              "Literal": {
+                                "Value": "'''_measures''[Total Sales Value]'"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    ],
+                    "columns": [
+                      {
+                        "value": {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "param_metric"
+                              }
+                            },
+                            "Property": "parameter_fields"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "valueMap": [
+                    {
+                      "0": "Number of Orders"
+                    },
+                    {
+                      "0": "Sales Value"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      },
+      {
+        "name": "f47756db1b046e7ae34c",
         "field": {
           "Column": {
             "Expression": {

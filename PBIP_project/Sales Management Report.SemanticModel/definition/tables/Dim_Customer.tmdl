@@ -1,91 +1,6 @@
-/// Customer dimension, one row per customer. Source: AdventureWorksDW2019, DimCustomerCleaned joined to DimGeography. Filters fact_internet_sales.
+/// Customer dimension, one row per customer. Source: AdventureWorksDW2019, customer data joined to DimGeography for the city. Filters fact_internet_sales.
 table dim_customer
 	lineageTag: 1df2caee-097e-4017-95a3-e26e46e050da
-
-	/// Unique customer key. Target of fact_internet_sales[customer_key].
-	column customer_key
-		dataType: int64
-		lineageTag: 01c10e6f-9b71-42ae-a4b6-e7a8622b8757
-		summarizeBy: none
-		sourceColumn: CustomerKey
-
-		changedProperty = DataType
-
-		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
-	/// Customer first name.
-	column first_name
-		dataType: string
-		lineageTag: b122171b-9d8e-4097-b31d-d723b0cf4f87
-		summarizeBy: none
-		sourceColumn: First Name
-
-		annotation SummarizationSetBy = Automatic
-
-	/// Customer last name.
-	column last_name
-		dataType: string
-		lineageTag: cc553b70-693a-402f-a044-3b7ec2c61efc
-		summarizeBy: none
-		sourceColumn: Last Name
-
-		annotation SummarizationSetBy = Automatic
-
-	/// First and last name. Not unique (83 repeated names); use customer_label on chart axes.
-	column full_name
-		dataType: string
-		lineageTag: 4e747ad1-4316-4bd4-8e4a-4cbf1a480888
-		summarizeBy: none
-		sourceColumn: Full Name
-
-		annotation SummarizationSetBy = Automatic
-
-	/// Date of the customer's first purchase.
-	column date_first_purchase
-		dataType: dateTime
-		formatString: General Date
-		lineageTag: a84c4e63-15b0-4394-a19c-3f810fe2662e
-		summarizeBy: none
-		sourceColumn: DateFirstPurchase
-
-		variation Variation
-			isDefault
-			relationship: 05934867-d660-4758-8b06-97c97cc891db
-			defaultHierarchy: LocalDateTable_cc21b63b-562a-402b-9d7f-5b7bb3291157.'Date Hierarchy'
-
-		annotation SummarizationSetBy = Automatic
-
-	/// Customer yearly income in currency units (10,000-170,000). A customer attribute; do not sum across customers.
-	column yearly_income
-		dataType: double
-		lineageTag: c53a4a02-0653-4d0e-b5e9-f89a15696994
-		summarizeBy: sum
-		sourceColumn: YearlyIncome
-
-		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
-	/// Commute distance band: 0-1, 1-2, 2-5, 5-10 or 10+ Miles.
-	column commute_distance
-		dataType: string
-		lineageTag: 71418749-32b4-4798-85fc-24f85eb8d62c
-		summarizeBy: none
-		sourceColumn: CommuteDistance
-
-		annotation SummarizationSetBy = Automatic
-
-	/// City of the customer. For slicers use dim_customer_city[customer_city], which also filters the budget.
-	column customer_city
-		dataType: string
-		lineageTag: d17e2bf7-e166-4bdd-8198-a42c37225a0e
-		dataCategory: City
-		summarizeBy: none
-		sourceColumn: Customer City
-
-		annotation SummarizationSetBy = Automatic
 
 	/// Chart label: full_name, with customer_key in parentheses when several customers share the name. Unique per customer.
 	column customer_label =
@@ -101,11 +16,84 @@ table dim_customer
 		lineageTag: 31c1e502-1880-494c-8254-fe42cb8640a5
 		summarizeBy: none
 
+	column customer_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 865738bb-771e-4dbf-b9a7-56967b30a384
+		summarizeBy: none
+		sourceColumn: customer_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column first_name
+		dataType: string
+		lineageTag: d2fac234-26cd-483b-bea8-6c2b5e334b58
+		summarizeBy: none
+		sourceColumn: first_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_name
+		dataType: string
+		lineageTag: 49f1e630-1ada-44a3-b323-3eb5bb7a15c2
+		summarizeBy: none
+		sourceColumn: last_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column full_name
+		dataType: string
+		lineageTag: 78f99f20-32bc-4333-aa6e-5fdf2d32133b
+		summarizeBy: none
+		sourceColumn: full_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_first_purchase
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 6aa621b9-d456-4aa4-9314-3f5895d4af74
+		summarizeBy: none
+		sourceColumn: date_first_purchase
+
+		variation Variation
+			isDefault
+			relationship: ebd19d5b-3342-4afe-b07f-f0e7c4364518
+			defaultHierarchy: LocalDateTable_eace19d4-05b8-41b7-9ecd-383973bcfd41.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column yearly_income
+		dataType: double
+		lineageTag: 319a7822-5b50-4e03-9792-2fd3532f60d1
+		summarizeBy: sum
+		sourceColumn: yearly_income
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column commute_distance
+		dataType: string
+		lineageTag: 1dd4f6f9-b584-4f1e-a185-1cbc6b431dbb
+		summarizeBy: none
+		sourceColumn: commute_distance
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_city
+		dataType: string
+		lineageTag: 8780b091-356d-4908-8c76-ffd2aedf8452
+		summarizeBy: none
+		sourceColumn: customer_city
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Dim_Customer = m
 		mode: import
 		source =
 				let
-				    Source = Sql.Database("WIKTOR\SQLEXPRESS", "AdventureWorksDW2019", [Query="SELECT #(lf)#(tab)cust.customerkey AS CustomerKey, #(lf)#(tab)cust.firstname AS [First Name], #(lf)#(tab)cust.lastname AS [Last Name], #(lf)#(tab)cust.firstname + ' ' + cust.lastname AS [Full Name], #(lf)#(tab)cust.datefirstpurchase AS DateFirstPurchase, #(lf)#(tab)YearlyIncome,#(lf)#(tab)CommuteDistance,#(lf)#(tab)geo.city AS [Customer City]#(lf)FROM #(lf)#(tab)DimCustomerCleaned AS cust#(lf)LEFT JOIN #(lf)#(tab)DimGeography AS geo ON cust.geographyKey = geo.geographyKey#(lf)ORDER BY #(lf)#(tab)CustomerKey "])
+				    Source = Sql.Database("localhost\SQLEXPRESS", "AdventureWorksDW2019", [Query = "SELECT #(lf)#(tab)*#(lf)FROM #(lf)#(tab)[dbo].[v_dim_customer]", CreateNavigationProperties = false])
 				in
 				    Source
 

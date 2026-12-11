@@ -1,8 +1,8 @@
-/// Budget fact for 2022, one row per month x customer city x product. Loaded from fact_budget.csv; total 16,170,000.
+/// Budget fact for 2021 and 2022, one row per month x customer city x product. Loaded from fact_budget.csv; total 22,040,000 (2021: 5,870,000; 2022: 16,170,000).
 table fact_budget
 	lineageTag: 2298fe25-bf65-4d16-8f44-5b6afc298768
 
-	/// First day of the budget month (2022). Relationship to dim_calendar[date].
+	/// First day of the budget month (2021-01-01 to 2022-12-01). Relationship to dim_calendar[date].
 	column budget_date
 		dataType: dateTime
 		formatString: Long Date
