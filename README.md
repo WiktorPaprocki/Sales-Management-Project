@@ -137,7 +137,7 @@ Highlights:
 - Slicers for date, city, product, category and subcategory
 
 ## Documentation
-- [Technical documentation](docs/Sales%20Management%20Report%20Documentation.docx): data sources, SQL views, data model, data dictionary, all measures, UDFs, conventions, limitations and troubleshooting
+- [Technical documentation](Sales%20Management%20Report%20Documentation.docx): data sources, SQL views, data model, data dictionary, all measures, UDFs, conventions, limitations and troubleshooting
 - [User guide](docs/Sales%20Report%20User%20Guide.docx): how to navigate the report, use the filters and the metric selector, and read the numbers
 
 The technical documentation and the user guide were drafted with Claude Desktop (Anthropic) connected to semantic model and then reviewed, adjusted and edited by me.
