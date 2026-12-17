@@ -120,6 +120,8 @@ Repeated time intelligence logic is written once as DAX user-defined functions (
 - `difference_vs_previous_year`: difference versus the previous year, in percentage points for ratios
 
 The finished report has two pages:
+### Video
+https://github.com/user-attachments/assets/58d8cdc7-b03a-4f9a-8315-79f235b92f99
 
 ### 1. Sales Overview
 ![Sales Overview (by Number of Orders)](https://github.com/user-attachments/assets/3d5f2050-6803-40fd-a083-5f2ccf4a56a7)
